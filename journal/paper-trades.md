@@ -9341,3 +9341,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:57):**
   - SPY put on a 5-min close < 728.83 (day low) on ≥ 1.0× volume, with VWAP clearly falling (price below it for 3+ bars); stop 730.97; target S1 722.24 (≥ 1.5R).
   - SPY call: none (no 1.5R target below R2 that the stop allows).
+
+**11:57 check (replay 11:42–11:56): nothing fired.**
+- SPY closes 730.51 / 730.65 / 731.54 (low 730.18); no close < 728.83. Volume ≈ 0.14M (light). QQQ 655.2–656.9.
+- **Squeeze (F):** SPY 730.18–732.50 since 11:25 (2.32 wide, 35 min) → an F range from 12:10 if it holds.
+- **ARMED (to 12:12):**
+  - F call on a 5-min close > 732.50 (from 12:10, range ≥ 45 min) within the band on ≥ 1.0× volume, QQQ > 658.09; stop 731.34 (mid); target ≥ 1.5R (734.24; pre-market high 734.57 ok).
+  - F put on a 5-min close < 730.18 (from 12:10) within the band on ≥ 1.0×, QQQ < 655.15; stop 731.34; target 728.44 (≥ 1.5R; day low 728.83 first).
+  - Premium ≤ $100 (day budget $134).
