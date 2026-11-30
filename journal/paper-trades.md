@@ -9314,3 +9314,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:12):**
   - SPY call on a 5-min close > 733.47 (ORB high) within the band on ≥ 1.0× volume, QQQ > 658.30; stop 730.64; premium ≤ $100.
   - SPY put on a 5-min close < 728.83 on ≥ 1.0× volume with VWAP falling.
+
+**11:12 check (replay 10:57–11:11): nothing fired.**
+- SPY 5-min closes 731.46 / 731.08 / 731.40 (range 730.04–732.61); no close beyond 733.47 / 728.83. Volume 0.12–0.19M (light). QQQ 655.3–658.2.
+- **Squeeze (F):** SPY 730.04–732.61 since 10:40 (2.57 wide, 35 min): just over $2.50; watch for a tighten.
+- **ARMED (to 11:27):**
+  - F/E call on a 5-min close > 732.61 within $0.30 (≤ $0.75 with QQQ > 658.15) on ≥ 1.0× volume; stop 730.45; premium ≤ $100.
+  - F/E put on a 5-min close < 730.04 on ≥ 1.0× volume with VWAP falling; stop 731.78.
