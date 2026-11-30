@@ -9411,3 +9411,5 @@ Market data and analysis only, not investment advice.
 **2:12 check:** flat; done for the day (two losses). Nothing armed. EOD at 3:47.
 
 **2:27 check:** flat; done for the day (two losses). Nothing armed. EOD at 3:47.
+
+**2:42 check:** flat; done for the day (two losses); past 2:30, so no entries anyway. EOD at 3:47.
