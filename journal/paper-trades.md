@@ -9379,3 +9379,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 1:12):**
   - SPY E call on a 5-min close > 734.57 within $0.30 on ≥ 1.0× volume, QQQ > 660.66; stop 732.81 (breakout bar low); target 738.28 (20-day SMA) ≈ 1.9R ✓; premium ≤ $100.
   - SPY B call on a pullback within $0.15 of VWAP (≈ 731.8) that closes green; stop 730.9; target 734.5.
+
+**1:12 check (replay 12:57–1:11): nothing fired.**
+- **E call (> 734.57):** the 1:05 bar closed 734.59 (in band; QQQ 660.77 > 660.66) on 125k vs a 144k average = **0.87×** → no. Earlier closes 734.41 / 734.12 were under the line (high 734.97).
+- No VWAP pullback (low 733.79). SPY is holding a new range of 733.8–735.0 above the old day high.
+- **ARMED (to 1:27):**
+  - SPY E call on a 5-min close > 734.97 within $0.30 on ≥ 1.0× volume, QQQ > 661.44; stop 733.79; target 738.28 (≈ 2.5R) ✓; premium ≤ $100.
+  - SPY B call on a pullback within $0.15 of VWAP that closes green; stop $0.90 below; target 734.9.
