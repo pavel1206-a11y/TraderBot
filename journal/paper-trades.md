@@ -9372,3 +9372,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:57):**
   - SPY put on a 5-min close < 731.96 on ≥ 1.0× volume with VWAP falling; stop 732.90; target 730.18 (≥ 1.5R).
   - SPY call: no 1.5R line under R2 (as before).
+
+**12:57 check (replay 12:42–12:56): breakout up, no line armed for it.**
+- The 12:50 bar ran 732.81 → **734.50** (+$1.7, through the day high 733.52) on 181k (≈ 1.3×); QQQ 660.55 (new high). No call line was armed (R/R ≤ 1.5 below R2), and the close was $0.98 past the day high (past the band) → missed by rule.
+- SPY now tests the pre-market high 734.57 / R2 735.23.
+- **ARMED (to 1:12):**
+  - SPY E call on a 5-min close > 734.57 within $0.30 on ≥ 1.0× volume, QQQ > 660.66; stop 732.81 (breakout bar low); target 738.28 (20-day SMA) ≈ 1.9R ✓; premium ≤ $100.
+  - SPY B call on a pullback within $0.15 of VWAP (≈ 731.8) that closes green; stop 730.9; target 734.5.
