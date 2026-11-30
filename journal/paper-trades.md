@@ -9332,3 +9332,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42; R/R ≥ 1.5 checked):**
   - SPY call on a 5-min close > 733.52 within the band on ≥ 1.0× volume, QQQ > 659.40; stop 732.06 (bar low, risk ≈ $1.5) → target 735.23 (R2) ≈ 1.1R… fails, **not armed**.
   - SPY put on a 5-min close < 731.16 on ≥ 1.0× volume, VWAP falling; stop 732.70; target 728.83 (day low) ≈ 1.5R → armed.
+
+**11:42 check (replay 11:27–11:41): put trigger met, blocked by 0DTE checklist item 1.**
+- **11:25 bar:** closed 731.14 (< 731.16, in band) on 192k vs 168k = **1.14×**: the trigger was met.
+  - But VWAP (≈ 731.4) is flat, and price has crossed it a dozen times since 9:30. Checklist item 1 ("chopping across VWAP = no trade") fails → **no trade.**
+  - Play-forward: 731.23 / 730.80 (low 730.51); stop 732.70 and target 728.83 both untouched (≈ flat).
+- **Day:** a narrow chop day (728.83–733.52, $4.7 range) above the PDH. #64 −$41; A2 put shadow ≈ −$65.
+- **ARMED (to 11:57):**
+  - SPY put on a 5-min close < 728.83 (day low) on ≥ 1.0× volume, with VWAP clearly falling (price below it for 3+ bars); stop 730.97; target S1 722.24 (≥ 1.5R).
+  - SPY call: none (no 1.5R target below R2 that the stop allows).
