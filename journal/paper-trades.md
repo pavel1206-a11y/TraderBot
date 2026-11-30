@@ -9287,3 +9287,13 @@ Market data and analysis only, not investment advice.
   - A2 put: a 1-min close < 730.53 + hold by 10:15 → put $1.25–1.75 (≤ $134 day budget → contract ≤ $1.34), stop 732.10. Flag: right after a stopped call (no-revenge rule); log as shadow if the premium exceeds the day budget.
   - SPY E put on a 5-min close < 730.28 within the band on ≥ 1.0× volume with VWAP turning down (target the PDH 729.15).
   - QQQ confirms at 654.06.
+
+**10:27 check (replay 10:12–10:26): A2 put signal → shadow only.**
+- **A2 put:** 10:13 1-min close 730.49 < 730.53, held at 10:14 (729.95) → signal inside the window.
+  - **Not counted:** it came 4 minutes after #64 was stopped (no-revenge rule), and a $1.25–1.75 put is near the $134 day budget left. Shadow from SPY 729.95, stop 732.10.
+  - SPY bounced to 731.86 (10:21), and is now 729.98: shadow ≈ flat, open to 11:00.
+- **E put (< 730.28):** the 10:10–10:14 5-min bar closed 729.95 on ≈ 0.22M (well under 1.0×) → no.
+- SPY chops 729.7–731.9 just above the PDH 729.15; QQQ 653.6–656.6. Both A2 sides fail again on an inside-range day.
+- **ARMED (to 10:42):**
+  - SPY E put on a 5-min close < 729.15 (PDH) within the band on ≥ 1.0× volume, VWAP falling, QQQ < 653.63; premium ≤ $100.
+  - SPY B/C call on a PDH sweep-and-reclaim: a 5-min close back above 729.15 after a poke below it, green, on ≥ 1.0× volume (owner's PDH setup).
