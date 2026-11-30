@@ -9306,3 +9306,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:57):**
   - SPY call (B/C/E) on a 5-min close > 731.86 within the band on ≥ 1.0× volume, QQQ > 656.59; stop 729.47 (the reclaim bar low); premium ≤ $100 (day budget $134).
   - SPY put on a 5-min close < 728.83 on ≥ 1.0× volume with VWAP falling; stop 730.67.
+
+**10:57 check (replay 10:42–10:56): nothing fired.**
+- **Call (> 731.86):** the 10:50 bar closed 732.03 (in band) on 120k vs ≈ 200k average (≈ 0.6×) → no. Volume keeps fading (0.12–0.15M bars).
+- **A2 put shadow:** stopped in the 10:50 bar (high 732.23 > 732.10), ≈ −$65 shadow (estimate; SPY −$2.15 against the put).
+- SPY 732.03 / QQQ 657.65 are drifting up inside the 728.8–733.5 day range. **Squeeze (F):** 729.47–732.23 since 10:35 (2.76 wide) → not yet ≤ $2.50.
+- **ARMED (to 11:12):**
+  - SPY call on a 5-min close > 733.47 (ORB high) within the band on ≥ 1.0× volume, QQQ > 658.30; stop 730.64; premium ≤ $100.
+  - SPY put on a 5-min close < 728.83 on ≥ 1.0× volume with VWAP falling.
