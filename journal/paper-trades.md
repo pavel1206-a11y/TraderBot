@@ -9297,3 +9297,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:42):**
   - SPY E put on a 5-min close < 729.15 (PDH) within the band on ≥ 1.0× volume, VWAP falling, QQQ < 653.63; premium ≤ $100.
   - SPY B/C call on a PDH sweep-and-reclaim: a 5-min close back above 729.15 after a poke below it, green, on ≥ 1.0× volume (owner's PDH setup).
+
+**10:42 check (replay 10:27–10:41): nothing fired (near miss).**
+- **PDH sweep-and-reclaim call:** the 10:30 bar poked to 728.83 (< PDH 729.15) and closed 729.81 but red. The 10:35 bar closed **green at 731.24** above the PDH on 202k vs a 208k average = **0.97×** (needs 1.0×) → no, as written. QQQ also swept its 653.63 low (653.39) and reclaimed (656.49).
+- **E put (< 729.15):** no 5-min close below it.
+- **A2 put shadow:** SPY 731.24 vs entry 729.95, stop 732.10 not hit (high 731.73) → shadow losing; out by 11:00.
+- The squeeze is building: SPY 728.83–733.47 all morning; inside the 730.5–731.9 core.
+- **ARMED (to 10:57):**
+  - SPY call (B/C/E) on a 5-min close > 731.86 within the band on ≥ 1.0× volume, QQQ > 656.59; stop 729.47 (the reclaim bar low); premium ≤ $100 (day budget $134).
+  - SPY put on a 5-min close < 728.83 on ≥ 1.0× volume with VWAP falling; stop 730.67.
