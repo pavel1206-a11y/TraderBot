@@ -9407,3 +9407,5 @@ Market data and analysis only, not investment advice.
 - **Two losses today → done for the day** (playbook: two losses = done). No more lines armed. EOD at 3:47.
 
 **1:57 check:** no open positions; done for the day after two losses, so nothing armed. EOD at 3:47.
+
+**2:12 check:** flat; done for the day (two losses). Nothing armed. EOD at 3:47.
