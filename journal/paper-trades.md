@@ -9241,3 +9241,16 @@ Market data and analysis only, not investment advice.
 - A-grade trades profitable ✗: A-grade ORB 0W/2L (retired); A2 counted 0W/3L.
 - **Not passed:** keep paper trading.
 - Owner decisions open: rescore A / judge on A2, the swoop stop (wick − $0.10 in use, pending), swoops-only A2 (backtest supports, 10-signal trial proposed).
+
+## 2026-11-30 (Mon)
+
+**Pre-market brief (8:36):**
+- SPY PDH $729.15 / PDL $719.61 (11/27 half day; close 728.32). Pre $730.05, **$0.90 above PDH**. Pre-market H/L 734.57 / 729.32.
+- QQQ PDH $651.34 / PDL $636.72 (close 650.99). Pre $654.09, **$2.75 above PDH**. Pre-market H/L 659.78 / 650.50.
+- **Pivots (11/27 H/L/C):**
+  - SPY P 725.69, R1 731.77, R2 735.23, S1 722.24.
+  - QQQ P 646.35, R1 655.98, R2 660.97, S1 641.36.
+- **SMAs:** SPY 20d 738.28 / 50d 757.20; QQQ 20d 663.51 / 50d 705.73. Both are still below the 20-day.
+- **Bias:** none / lean bullish (third up day; the overnight high 734.6 faded to 730). A PDH sweep (729.15) and reclaim is the owner's long setup; losing 729 opens a fill to the pivot 725.7.
+- **Events:** none confirmed (not checked against a live calendar). ISM Manufacturing usually prints the first business day of the month (likely Tue 12/1).
+- **Budgets reset:** daily $175, weekly $250. A2 $1.25–1.75, entries 9:45–10:15, swoop stop = wick ∓ $0.10 (pending owner). ORB / A2 range = the 9:30–9:45 candle.
