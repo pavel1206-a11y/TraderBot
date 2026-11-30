@@ -9398,3 +9398,10 @@ Market data and analysis only, not investment advice.
 - **MANAGE / ARMED (to 1:42):**
   - #65: stop SPY 733.79; target 738.28; trail after +1.5R (SPY 737.07).
   - No new lines (one open position; the day budget left after #65's risk is ≈ $46).
+
+**1:42 check: #65 STOPPED.**
+- SPY faded from 734.7: the 1:30 1-min bar's low of 733.79 touched the stop (then 733.46 at 1:31). The 736C was ≈ $0.46 there (1:30 bar 0.45–0.58, close 0.47) → **#65 −$42** (0.46 − 0.88).
+- SPY 733.83 now (low 732.57); the breakout failed back into the old range.
+- **Scoreboard:** **64 trades, 30W/34L, −$52.02.** A2 counted 4 (0W/4L, −$212); E: #65 −$42.
+- **Day −$83** ($92 left of $175); **week −$83** ($167 left).
+- **Two losses today → done for the day** (playbook: two losses = done). No more lines armed. EOD at 3:47.
