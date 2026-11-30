@@ -9386,3 +9386,15 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 1:27):**
   - SPY E call on a 5-min close > 734.97 within $0.30 on ≥ 1.0× volume, QQQ > 661.44; stop 733.79; target 738.28 (≈ 2.5R) ✓; premium ≤ $100.
   - SPY B call on a pullback within $0.15 of VWAP that closes green; stop $0.90 below; target 734.9.
+
+**1:27 check: E CALL #65 (armed, replayed): OPEN.**
+- **Trigger:** the 1:15 5-min bar closed **735.10** ($0.13 past 734.97, in band) on 209k vs a 141k average = **1.49×** (≥ 1.0× ✓); QQQ 661.48 > 661.44 ✓.
+- **Checks:** VWAP (≈ 732.6) rising since 12:50 with price above it (item 1 ✓). Higher lows 731.97 → 732.81 → 733.59 (item 2 ✓). No event (item 3 ✓). Premium ≤ $100 and the day budget $134 (item 4 ✓).
+- **Score card:** B (trend + level break + volume + QQQ confirm; no A2 alignment).
+- **#65:** SPY 11/30 **736C @ $0.88** (1:19 close $0.87 + $0.01; $88).
+  - Stop SPY 733.79 (swing low). Target SPY 738.28 (20-day SMA) = 2.4R. Trail at +1.5R per E rules. Out by 3:30 at the latest.
+- **Now (1:27):** SPY 734.5 (low 734.29), 736C **$0.59 (−$29)**; the stop is not hit.
+- **Scoreboard (open excluded):** 63 trades, 30W/33L, −$10.02. Day −$41; week −$41.
+- **MANAGE / ARMED (to 1:42):**
+  - #65: stop SPY 733.79; target 738.28; trail after +1.5R (SPY 737.07).
+  - No new lines (one open position; the day budget left after #65's risk is ≈ $46).
