@@ -9264,3 +9264,12 @@ Market data and analysis only, not investment advice.
   - **A2 call:** a 1-min close above the final 9:45 high that holds. $1.25–1.75 SPY/SPXW call; stop = range mid − $0.10; half at +50%, trail, out by 11:00.
   - **A2 put:** a 1-min close below the 9:45 low that holds; stop = mid + $0.10. Next level: the PDH 729.15 (sweep/reclaim watch).
   - **Swoop:** a wick past a mark with the first closed candle back inside going the other way → the other direction; stop = wick ∓ $0.10. QQQ/SPX confirm only.
+
+**9:57 check (replay 9:45–9:56): nothing fired.**
+- **Final marks (9:30–9:45):** SPY H 733.47 / L 730.53 (mid 732.00); QQQ H 658.30 / L 654.21.
+- After 9:45, SPY stayed inside (731.14–733.16) and QQQ too (655.24–657.93): no cross, no wick past a mark → no A2.
+- An inside-range open above the PDH 729.15; volume is light.
+- **ARMED (to 10:12; A2 window ends 10:15):**
+  - A2 call: a 1-min close > 733.47 + hold → $1.25–1.75 call, stop 731.90 (mid − $0.10).
+  - A2 put: a 1-min close < 730.53 + hold → put, stop 732.10 (mid + $0.10).
+  - Swoop: a wick past 733.47 / 730.53 with the first closed candle back inside the other way → reverse; stop = wick ∓ $0.10. QQQ confirms at 658.30 / 654.21.
