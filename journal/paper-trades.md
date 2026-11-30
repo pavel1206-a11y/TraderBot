@@ -9321,3 +9321,14 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:27):**
   - F/E call on a 5-min close > 732.61 within $0.30 (≤ $0.75 with QQQ > 658.15) on ≥ 1.0× volume; stop 730.45; premium ≤ $100.
   - F/E put on a 5-min close < 730.04 on ≥ 1.0× volume with VWAP falling; stop 731.78.
+
+**11:27 check (replay 11:12–11:26): call trigger met, blocked by R/R.**
+- **11:10 bar:** closed 732.65 ($0.04 past 732.61) on 114k vs a 165k average (0.69×) → no.
+- **11:15 bar:** closed 732.98 ($0.37 past, extended band) on **355k = 2.2×** with QQQ 658.75 > 658.15 → the trigger conditions were **met**.
+  - But the reward/risk rule (section 10) fails: stop 730.45 means risk $2.53, and the next strong levels (the 733.47 ORB high, the 734.57 pre-market high, R2 735.23) give ≤ 0.9R.
+  - **No trade.** My arming error: the line should have carried the R/R check, and it would not have been armed.
+  - Play-forward: the 11:20 bar fell back to 732.06 (high 733.21); not stopped, and no target in reach.
+- **Squeeze:** SPY 730.04–733.52 since 10:40 (3.5 wide) → no F.
+- **ARMED (to 11:42; R/R ≥ 1.5 checked):**
+  - SPY call on a 5-min close > 733.52 within the band on ≥ 1.0× volume, QQQ > 659.40; stop 732.06 (bar low, risk ≈ $1.5) → target 735.23 (R2) ≈ 1.1R… fails, **not armed**.
+  - SPY put on a 5-min close < 731.16 on ≥ 1.0× volume, VWAP falling; stop 732.70; target 728.83 (day low) ≈ 1.5R → armed.
