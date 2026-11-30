@@ -9273,3 +9273,17 @@ Market data and analysis only, not investment advice.
   - A2 call: a 1-min close > 733.47 + hold → $1.25–1.75 call, stop 731.90 (mid − $0.10).
   - A2 put: a 1-min close < 730.53 + hold → put, stop 732.10 (mid + $0.10).
   - Swoop: a wick past 733.47 / 730.53 with the first closed candle back inside the other way → reverse; stop = wick ∓ $0.10. QQQ confirms at 658.30 / 654.21.
+
+**10:12 check: A2 SWOOP CALL #64 (armed, replayed) → STOPPED.**
+- **Signal:** the 10:00 1-min bar wicked to **730.47** (below the 730.53 range low) and closed **green at 731.29**, back inside → swoop → calls. QQQ did not poke its low (654.37 vs 654.21) at 10:00, so there was no confirmation; it poked at 10:10 instead.
+- **#64:** SPY 11/30 **733C @ $1.51** (10:00 close $1.50 + $0.01; in the $1.25–1.75 band; $151 ≤ $175; budgets day $175 / week $250).
+  - Stop SPY 730.37 (wick − $0.10). +50% target $2.27; high $1.83 (10:03), not reached.
+  - **Stopped in the 10:10 bar** (SPY low 730.28); 733C ≈ $1.10 there (bar low 1.07 / close 1.23) → **−$41**.
+- A second wick at 10:10 (730.28 → closed 731.00, green) is the same direction and was not re-entered (one per direction).
+- **A2 put:** no 1-min close below 730.53 yet (closes 731.00 / 730.78 / 730.77); the window ends 10:15.
+- **Scoreboard:** **63 trades, 30W/33L, −$10.02.** A2 counted: **4, 0W/4L, −$212.** Day −$41 ($134 left); week −$41 ($209 left).
+- **Note:** both swoop wicks today were shallow (−$0.06 and −$0.25 past the mark). A $0.10 stop under a $0.06 wick sits inside normal noise. Swoop record is now 2–2.
+- **ARMED (to 10:27):**
+  - A2 put: a 1-min close < 730.53 + hold by 10:15 → put $1.25–1.75 (≤ $134 day budget → contract ≤ $1.34), stop 732.10. Flag: right after a stopped call (no-revenge rule); log as shadow if the premium exceeds the day budget.
+  - SPY E put on a 5-min close < 730.28 within the band on ≥ 1.0× volume with VWAP turning down (target the PDH 729.15).
+  - QQQ confirms at 654.06.
