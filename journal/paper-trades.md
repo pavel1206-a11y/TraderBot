@@ -9366,3 +9366,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:42):**
   - SPY call on a 5-min close > 733.52 (day high) within $0.30 on ≥ 1.0×, QQQ > 659.51; stop 732.27; target 735.23 (R2) = 1.4R at 733.82 ✗ → **not armed** (at most 733.52–733.55 gives ≥ 1.5R; too thin).
   - SPY put on a 5-min close < 732.27 on ≥ 1.0× with VWAP falling; stop 733.30; target 730.18 (≥ 1.5R ✓).
+
+**12:42 check (replay 12:27–12:41): nothing fired.**
+- The 12:30 bar closed 732.14 (< 732.27, in band) on 98k (≈ 0.7×) with VWAP flat → no put. SPY 732.74, QQQ 658.69. A dull lunch range of 731.97–733.29 on light volume.
+- **ARMED (to 12:57):**
+  - SPY put on a 5-min close < 731.96 on ≥ 1.0× volume with VWAP falling; stop 732.90; target 730.18 (≥ 1.5R).
+  - SPY call: no 1.5R line under R2 (as before).
