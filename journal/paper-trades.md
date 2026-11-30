@@ -9357,3 +9357,12 @@ Market data and analysis only, not investment advice.
   - F call on a 5-min close > 732.56 within $0.30 (≤ $0.75 with QQQ > 658.22) on ≥ 1.0× volume; stop 731.37 (mid); target 734.57 (pre-market high, ≥ 1.5R ✓).
   - F put on a 5-min close < 730.18 within the band on ≥ 1.0×, QQQ < 655.15; stop 731.37; target 728.83 → 1.1R ✗ → target S1 722.24 only if VWAP is falling; otherwise not armed.
   - Premium ≤ $100 (day budget $134).
+
+**12:27 check (replay 12:12–12:26): F call trigger met, R/R at the fill fails → no trade.**
+- **12:10 bar:** closed 733.07, $0.51 past 732.56 (extended band) on 160k vs 149k = **1.08×**, with QQQ 659.17 > 658.22 → the trigger was met.
+  - At the actual close, R/R = (734.57 − 733.07) / (733.07 − 731.37) = **0.88R** (the measured move 734.94 gives 1.1R), below the 1.5R floor → **no trade.**
+  - Lesson: extended-band fills eat the R/R on narrow ranges; arm F lines with the 1.5R check done at the band's far edge, not the range edge.
+- Play-forward: SPY 732.82 / 733.08 (high 733.29, low 732.27): neither the stop nor the target reached; it stalls under the 733.47 ORB high.
+- **ARMED (to 12:42):**
+  - SPY call on a 5-min close > 733.52 (day high) within $0.30 on ≥ 1.0×, QQQ > 659.51; stop 732.27; target 735.23 (R2) = 1.4R at 733.82 ✗ → **not armed** (at most 733.52–733.55 gives ≥ 1.5R; too thin).
+  - SPY put on a 5-min close < 732.27 on ≥ 1.0× with VWAP falling; stop 733.30; target 730.18 (≥ 1.5R ✓).
