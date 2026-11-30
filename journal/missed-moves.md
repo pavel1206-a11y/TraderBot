@@ -458,3 +458,12 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 9:47–10:05 | −$3.0 (722.4 → 719.62) | The A2 swoop call failed; the 9:59 put cross held | A2 put | Fired; **shadow only** (the day/week budget was below a $150–175 premium after #63). It reversed and the shadow was stopped (−$120), so the skip was right. |
 | 10:05–10:35 | +$6.0 (719.62 → 725.60) | A reclaim of the opening-range midpoint; QQQ led (> 640.43 at 10:20) | E call | 10:20 close $0.67 past 722.98 on 0.54×; 10:35 $1.56 past on 0.91× (no-chase). Low-volume holiday grind. |
 | 11:30–11:55 | +$3.9 (724.11 → 728.00) | A break of the 724.1–726.6 range | F/E call | After the 11:30 half-day entry cutoff; 11:45 close $0.39 past on ≈ 0.75×. |
+
+### 2026-11-30
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:50–10:30 | −$4.3 (733.16 → 728.83) | A2 swoop call failed; a 1-min close < ORB low 730.53 by 10:14 | A2 put | Fired, but **shadow only** (no-revenge rule after #64). Entry 729.95 was late in the leg, and the 10:50 bounce to 732.23 stopped it (≈ −$65), so the skip was right. |
+| 10:30–10:55 | +$3.8 (728.83 → 732.61) | PDH 729.15 sweep-and-reclaim; QQQ swept its low and reclaimed too | E/B call (PDH reclaim) | 10:35 close 731.24 on **0.97×** (bar 1.0×) → blocked by 3%. Watch item only, one day. |
+| 11:55–12:55 | +$4.6 (730.33 → 734.97) | A quiet higher-low grind, then the 12:50 break of the 733.52 day high on ≈ 1.3×; QQQ new high | F/E call | No call line armed (R/R < 1.5 to R2 at arming), and the 12:50 close was $0.98 past the high (beyond the $0.75 band). The late E entry (#65, 1:20) caught the fade instead. |
+

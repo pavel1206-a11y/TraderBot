@@ -204,3 +204,9 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **Change 8:** no qualifying extended-band signal (best 0.54×). Holiday volume makes today a poor test; not counted.
 - **Change 7:** neutral (stopped before +50%).
 - No new changes; holiday sessions are excluded from tuning evidence.
+
+### 2026-11-30 EOD observations (no changes)
+- **A2:** two more losses (#64 swoop call −$41; put shadow ≈ −$65). Counted A2 is now 0W/4L (−$212). The **swoop record is 2W/2L** (11/18 W, 11/25 W, 11/27 L, 11/30 L). Today's swoop came off a shallow low wick, and the $0.10-past-wick stop sat inside the noise. Still waiting on the owner's call on the swoop stop; no change until then.
+- **Process lesson (R/R at arming):** two lines (11:15 call, 12:10 F call) were armed without the R/R check and then blocked at the fill. From now on, check R/R at the **far edge of the close band** when arming, not only at the fill.
+- **Watch (no change):** the 10:35 PDH reclaim missed the 1.0× volume bar at 0.97× and ran $3.8. One day isn't evidence; I'll count near-misses (0.9–1.0×) in the 12/9 change-8 review.
+- **Change 8** (extended band at 1.0×): no signal today; review 12/9.

@@ -9413,3 +9413,9 @@ Market data and analysis only, not investment advice.
 **2:27 check:** flat; done for the day (two losses). Nothing armed. EOD at 3:47.
 
 **2:42 check:** flat; done for the day (two losses); past 2:30, so no entries anyway. EOD at 3:47.
+
+**3:47 EOD (2026-11-30).**
+- **Trades:** #64 A2 swoop call 733C @ $1.51 → stopped 10:10, **−$41**. #65 E call 736C @ $0.88 → stopped 1:30, **−$42**. Shadows: A2 put (10:14, no-revenge) stopped ≈ −$65. No open positions.
+- **Day −$83** ($92 left of $175); **week −$83** ($167 left of $250).
+- **Scoreboard:** **64 trades, 30W/34L, −$52.02.** A2 counted: **4, 0W/4L, −$212.** A2 shadows since 11/17: 12, ≈ +$57.
+- **Note:** A2 range 730.53–733.47 (mid 732.00). A swoop call off the low wick was stopped as SPY dropped to 728.83 by 10:30. The put cross that followed was right in direction but whipped back past its stop (high 732.23) before 11:00. The day then ground up 728.83 → 735.27 in chop around VWAP. The one clean leg (12:50 breakout) closed past the band and wasn't armed, and the E call taken after it caught the fade. Swoops now 2W/2L.
