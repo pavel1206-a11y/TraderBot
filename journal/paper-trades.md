@@ -9254,3 +9254,13 @@ Market data and analysis only, not investment advice.
 - **Bias:** none / lean bullish (third up day; the overnight high 734.6 faded to 730). A PDH sweep (729.15) and reclaim is the owner's long setup; losing 729 opens a fill to the pivot 725.7.
 - **Events:** none confirmed (not checked against a live calendar). ISM Manufacturing usually prints the first business day of the month (likely Tue 12/1).
 - **Budgets reset:** daily $175, weekly $250. A2 $1.25–1.75, entries 9:45–10:15, swoop stop = wick ∓ $0.10 (pending owner). ORB / A2 range = the 9:30–9:45 candle.
+
+**9:42 check (opening range forming, 9:30–9:39 bars):**
+- SPY H 733.47 / L 730.76 (last 731.04): holding above the PDH 729.15; R1 731.77 is in the middle of the range.
+- QQQ H 658.30 / L 654.21 (last 656.05), above the PDH 651.34.
+- SPX H 7,350.54 / L 7,325.65 (last 7,327.42).
+- A narrow, two-sided range so far (SPY $2.71).
+- **WATCH / ARMED (9:45–10:15; marks final at 9:45):**
+  - **A2 call:** a 1-min close above the final 9:45 high that holds. $1.25–1.75 SPY/SPXW call; stop = range mid − $0.10; half at +50%, trail, out by 11:00.
+  - **A2 put:** a 1-min close below the 9:45 low that holds; stop = mid + $0.10. Next level: the PDH 729.15 (sweep/reclaim watch).
+  - **Swoop:** a wick past a mark with the first closed candle back inside going the other way → the other direction; stop = wick ∓ $0.10. QQQ/SPX confirm only.
