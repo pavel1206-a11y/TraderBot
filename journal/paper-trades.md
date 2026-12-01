@@ -9472,3 +9472,20 @@ Market data and analysis only, not investment advice.
   - Manage the 738C shadow: stop 735.42; half at $2.60, then trail one 5-min bar.
   - No new A2 lines: one trade per direction, both used.
   - E/F: none (R/R fails below R2 739.41; recheck after 10:00).
+
+**10:12 check (replay 9:58–10:12).**
+- **A2 call shadow: STOPPED.**
+  - SPY topped at 738.60 (9:59), then dropped through 10:00 (possible ISM), from 738.26 to 736.82 in the 10:00 bar.
+  - The 10:10 bar's low of 735.33 hit the 735.42 stop. 738C ≈ $0.83 there → shadow **≈ −$90**. The +50% half target ($2.60) was never reached (high $2.14).
+  - Not counted (no-revenge).
+- SPY 735.98 is back **inside** the opening range (734.42–736.62) and below the PDH 735.74 area. QQQ 663.08 is still above its 662.51 high but fading.
+- **A2:** the window closes at 10:15 and both directions are used, so A2 is done for today.
+- **E/F/B/C:** no entry.
+  - SPY is around a flat VWAP (≈ 736.5) after a failed breakout: chop, item 1 fails.
+  - No squeeze range yet. The 4H candle is still green but has given back most of the gain.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. A2 shadows since 11/17: 13, ≈ −$33.
+- **Budget:** day −$11 ($164 left); week −$94 ($156 left).
+- **ARMED (to 10:27):**
+  - E put: a 5-min close 734.12–734.42 (≤ $0.30 below the ORB low) on ≥ 1.0× the 10-bar average, with VWAP falling. Stop 735.20. Target pivot 732.50. R/R at 734.12 = 1.62/1.08 = 1.5 ✓.
+  - E call: none (a break of 738.60 has < 1.5R to R2 739.41).
+  - QQQ confirms below 662.51 (its ORB high) for puts.
