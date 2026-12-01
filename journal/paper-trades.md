@@ -9591,3 +9591,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 1:12):**
   - F put: as before, only if VWAP turns down; it's unlikely now.
   - WATCH: a 5-min close > 740.20 on ≥ 1.0× with QQQ > 668.58 → score a call, target 742.50.
+
+**1:12 check (replay 12:57–1:11).** Nothing fired. SPY 738.77 with a 738.05–739.24 range, very thin volume (63–85k). QQQ 667.66.
+- **Squeeze (F):** tightened to 737.66–739.24 for the last 45 min ($1.58).
+- **F call:** a close > 739.24 runs straight into 739.31–739.90 → < 1.5R.
+- **F put:** a close 737.36–737.66 → stop 738.45 (mid). Target 734.42. R/R = 2.94/1.09 = 2.7 ✓, but VWAP (≈ 738.0) is still rising → item 1 fails unless it turns.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 1:27):**
+  - F put: a 5-min close 737.36–737.66 on ≥ 1.0×, VWAP turning down, QQQ < 667.06. Stop 738.45. Target 734.42.
+  - WATCH: a close > 740.20 on ≥ 1.0× (calls).
