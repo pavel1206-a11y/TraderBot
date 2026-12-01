@@ -9583,3 +9583,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:57):**
   - F put: same as 12:27 (a 5-min close 737.00–737.30 on ≥ 1.0×, QQQ < 665.95, VWAP turning down). Stop 738.30. Target 734.42.
   - F call: none (a break of 739.31 runs into 739.61–739.90).
+
+**12:57 check (replay 12:42–12:56).** F put not fired (low 738.09). SPY is stair-stepping up to 739.00 (higher lows) on light volume (64k → 126k). QQQ 668.21 made a new day high at 668.58. VWAP ≈ 737.9, rising.
+- **Squeeze (F):** 737.30–739.31; SPY is at the top edge again.
+- **Calls:** still < 1.5R into 739.61–739.90.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 1:12):**
+  - F put: as before, only if VWAP turns down; it's unlikely now.
+  - WATCH: a 5-min close > 740.20 on ≥ 1.0× with QQQ > 668.58 → score a call, target 742.50.
