@@ -9562,3 +9562,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:12):**
   - E/F call: a 5-min close 740.20–740.50 on ≥ 1.0× the 10-bar average, with QQQ > 668.38. Stop 739.10. Target 742.50. R/R at 740.50 = 2.00/1.40 = 1.4 ✗ → **not armed**.
   - WATCH: a close < 736.24 on ≥ 1.0× with VWAP falling.
+
+**12:12 check (replay 11:57–12:11).** Nothing fired. SPY was rejected at 739.31 and is at 737.98. Volume is thin (78k last bar). QQQ 666.49.
+- **Squeeze (F):** 737.12–739.61 is still holding (since 10:45, $2.49). R/R fails both ways, unchanged.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 12:27):**
+  - None.
+  - WATCH: a close > 740.20 or < 736.24 on ≥ 1.0×.
