@@ -210,3 +210,10 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **Process lesson (R/R at arming):** two lines (11:15 call, 12:10 F call) were armed without the R/R check and then blocked at the fill. From now on, check R/R at the **far edge of the close band** when arming, not only at the fill.
 - **Watch (no change):** the 10:35 PDH reclaim missed the 1.0× volume bar at 0.97× and ran $3.8. One day isn't evidence; I'll count near-misses (0.9–1.0×) in the 12/9 change-8 review.
 - **Change 8** (extended band at 1.0×): no signal today; review 12/9.
+
+### 2026-12-01 EOD observations (no changes)
+- **A2:** #66 swoop put −$11 and the call-cross shadow ≈ −$90. Counted A2 is 0W/5L (−$223); the **swoop record is 2W/3L**.
+  - Today's swoop was a $0.01 poke over the mark. **Proposal for the owner:** require the poke to clear the mark by a minimum (e.g., $0.05) before it counts as a swoop. Untested; I'll backtest it before any change.
+- **R/R filter:** it blocked three call breakouts into the 739.76–739.90 highs (10:55, 11:00–12:00, 2:00). Two faded and the 10:55 one made only $0.08 more before reversing. Keep.
+- **Two near-misses on the 1.0× volume bar:** today's 0.89× (10:10 put, also past the band) and 0.90× (10:30 VWAP reclaim, +$3.1 after); 11/30 had 0.97× (+$3.8). These count toward the change-8 volume review on 12/9.
+- **ISM 10:00 (unverified):** the reversal at 10:00 stopped the A2 call shadow. Event filter idea: no A2 entries in the 5 minutes before a scheduled 10:00 release. That's CLAUDE.md 0DTE item 3 territory → owner's call.

@@ -467,3 +467,11 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:30–10:55 | +$3.8 (728.83 → 732.61) | PDH 729.15 sweep-and-reclaim; QQQ swept its low and reclaimed too | E/B call (PDH reclaim) | 10:35 close 731.24 on **0.97×** (bar 1.0×) → blocked by 3%. Watch item only, one day. |
 | 11:55–12:55 | +$4.6 (730.33 → 734.97) | A quiet higher-low grind, then the 12:50 break of the 733.52 day high on ≈ 1.3×; QQQ new high | F/E call | No call line armed (R/R < 1.5 to R2 at arming), and the 12:50 close was $0.98 past the high (beyond the $0.75 band). The late E entry (#65, 1:20) caught the fade instead. |
 
+### 2026-12-01
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:45–9:59 | +$4.2 (734.42 → 738.60) | A2 high cross at 9:48–9:49, after a 1-cent poke "swoop" at 9:45; QQQ through its high | A2 call | Fired, but **shadow only** (no-revenge after #66). Stopped at 10:10 (≈ −$90), so the skip was right. |
+| 10:00–10:15 | −$5.2 (738.60 → 733.44) | The 10:00 drop (possible ISM) through the ORB low | A2 put / E put | A2 put already used by #66 (one per direction). E put: the 10:10 close was $0.52 past the 734.42 low (past the band) on 0.89× → no. |
+| 10:15–10:55 | +$6.2 (733.44 → 739.61) | A V-reversal; VWAP reclaimed at 10:30 on 0.90×; QQQ led | E/B call | VWAP-reclaim volume 0.90× (needs 1.0×), and the chop rule applied (4 VWAP crosses). 10:55 F breakout: R/R < 1.5 into 739.76–739.90, so not armed. |
+

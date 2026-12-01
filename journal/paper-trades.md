@@ -9633,3 +9633,13 @@ Market data and analysis only, not investment advice.
 **2:27 check (replay 2:12–2:26).** No lines armed. SPY 739.24, with a 738.77–739.67 range. Calls still sit under 739.76–739.90 (R/R < 1.5), and there is no put setup above a rising VWAP. No entries after 2:30. Scoreboard unchanged, 65 trades, −$63.02. Day −$11.
 
 **2:42 check:** flat, past the 2:30 entry cutoff, nothing open. EOD at 3:47.
+
+**3:47 EOD (2026-12-01).**
+- **Trades:** #66 A2 swoop put, 735P @ $1.39 → stopped 9:46, **−$11**.
+  - Shadow: A2 call cross, 738C @ $1.73 → stopped 10:10, ≈ −$90 (no-revenge).
+  - No open positions.
+- **Day −$11** ($164 left of $175); **week −$94** ($156 left of $250).
+- **Scoreboard:** **65 trades, 30W/35L, −$63.02.** A2 counted: **5, 0W/5L, −$223.** A2 shadows since 11/17: 13, ≈ −$33.
+- **Note:**
+  - A2 range 734.42–736.62 (mid 735.52). A 1-cent poke over the high at 9:45 counted as a swoop put and was stopped a minute later. The 9:48–9:49 call cross was right for 10 minutes (738.60), then the 10:00 drop (possible ISM) stopped the shadow.
+  - After that: a V from 733.44 back to 739.61, then a 3-hour squeeze (737.3–739.6) pinned under the 739.76–739.90 highs. Every call breakout failed the R/R filter, and the 2:00 poke faded, so the filter saved money there.
