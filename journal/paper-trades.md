@@ -9489,3 +9489,16 @@ Market data and analysis only, not investment advice.
   - E put: a 5-min close 734.12–734.42 (≤ $0.30 below the ORB low) on ≥ 1.0× the 10-bar average, with VWAP falling. Stop 735.20. Target pivot 732.50. R/R at 734.12 = 1.62/1.08 = 1.5 ✓.
   - E call: none (a break of 738.60 has < 1.5R to R2 739.41).
   - QQQ confirms below 662.51 (its ORB high) for puts.
+
+**10:27 check (replay 10:12–10:26).**
+- **E put line: not fired.**
+  - The 10:10 5-min bar closed 733.90, $0.52 below the ORB low 734.42. That's past the $0.30 band, and it was on 0.89× the prior-bar average (278k vs ≈ 314k).
+  - The extended band ($0.31–0.75) needs ≥ 1.0× plus QQQ closing through its own level, so it doesn't qualify either.
+  - The 10:15 / 10:20 bars closed back above, at 734.75 / 734.78. Day low 733.44.
+- SPY 734.78 is under a VWAP (≈ 736) that has turned down. QQQ 661.30, back below its ORB high 662.51.
+- **F:** no squeeze range yet. The 4H candle has gone red (open 735.56).
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 10:42):**
+  - E put: a 5-min close 733.14–733.44 (≤ $0.30 under the day low) on ≥ 1.0× the 10-bar average, with VWAP falling. Stop 735.00. Target S1 729.26. R/R at 733.14 = 3.88/1.86 = 2.1 ✓.
+  - QQQ confirms below 659.50 (its ORB low).
+  - Calls: none (below VWAP, and < 1.5R to R2).
