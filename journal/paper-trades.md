@@ -9433,3 +9433,16 @@ Market data and analysis only, not investment advice.
 - **Events:** the news feed is down (Alpha Vantage premium limit). It's the first business day of the month, so the ISM Manufacturing PMI is probably at 10:00 ET (unverified), inside the A2 window. Treat 10:00 as event risk for 0DTE item 3.
 - **A2:** mark the 9:30–9:45 candle high/low (SPX/SPY/QQQ). Entries 9:45–10:15, contract $1.25–1.75.
 - **Budget:** week −$83 ($167 left of $250). Day $175.
+
+**9:42 check (opening range forming, 9:30–9:41).**
+- **Ranges so far:**
+  - SPY 734.42–736.62 (mid 735.52), now 735.59.
+  - QQQ 659.50–662.51, now 661.40.
+  - SPX 7360.68–7382.94, now 7371.55.
+- The PDHs (SPY 735.74, QQQ 661.76) sit **inside** the forming range. SPY poked above the PDH at the open and fell back. PDLs 728.83 / 653.39 are far below.
+- **WATCH / ARMED for 9:45–10:12 (final marks at 9:45):**
+  - A2 call: a 1-min close above the 9:30–9:45 high plus a hold → call at $1.25–1.75; stop the mid − $0.10.
+  - A2 put: a 1-min close below the low plus a hold → put; stop the mid + $0.10.
+  - A2 swoop: a wick past a mark that closes back inside → the other way; stop the wick ∓ $0.10.
+  - Exits: half at +50%, trail the rest, out by 11:00.
+  - QQQ confirms. Possible ISM at 10:00 (unverified): don't enter on the 9:59–10:01 bars.
