@@ -9446,3 +9446,29 @@ Market data and analysis only, not investment advice.
   - A2 swoop: a wick past a mark that closes back inside → the other way; stop the wick ∓ $0.10.
   - Exits: half at +50%, trail the rest, out by 11:00.
   - QQQ confirms. Possible ISM at 10:00 (unverified): don't enter on the 9:59–10:01 bars.
+
+**9:57 check (replay 9:42–9:57, 1-min bars).**
+- **Final A2 marks (9:30–9:45):**
+  - SPY 734.42–736.62, mid 735.52.
+  - QQQ 659.50–662.51.
+  - SPX 7360.68–7382.94.
+- **#66 A2 swoop put: STOPPED (armed, replayed).**
+  - Signal: the 9:45 1-min bar poked to 736.63 (+$0.01 past the high) and closed back inside at 736.45. QQQ closed 662.575 above its high, then closed back inside at 9:46.
+  - Entry: 735P @ $1.39 (9:45 close 1.37 + $0.02). Stop: wick + $0.10 = 736.73.
+  - Exit: the 9:46 bar ran to 736.90 → stop hit; 735P ≈ $1.28 → **−$11**.
+  - Note: a 1-cent poke is the thinnest possible swoop. The cleaner 9:46 poke (736.90, close 736.18; 735P @ $1.49, stop 737.00) was also stopped, in the 9:48 bar (≈ −$29). Either way the swoop lost.
+- **A2 call cross: SHADOW (no-revenge after #66, same as 11/30).**
+  - Signal: 9:48 close 737.11 > 736.62; 9:49 close 737.65 holds. QQQ is through its high too (664.74).
+  - Entry: 738C @ $1.73 (9:49 close 1.71 + $0.02). Stop SPY 735.42 (mid − $0.10). Half at $2.60.
+  - Now: SPY 737.99, 738C ≈ $1.82 (high $2.13 at 9:56). Shadow open; out by 11:00.
+- **Context:** the 4H candle (9:30–1:30) is green, rising from the PDH. SPY day high 738.53 = the pre-market high area 738.21; R2 739.41 is above. No squeeze range yet. Possible ISM at 10:00 (unverified).
+- **E/F/B/C:** no entry.
+  - Calls: a day-high break at 738.53 has only about $0.90 to R2 739.41, so R/R < 1.5.
+  - Puts: against a rising VWAP, item 1 fails.
+  - No 5-min close through a strong level on ≥ 1.0× volume.
+- **Scoreboard:** **65 trades, 30W/35L, −$63.02.** A2 counted 5 (0W/5L, −$223); swoops 2W/3L.
+- **Budget:** day −$11 ($164 left); week −$94 ($156 left).
+- **ARMED (to 10:12):**
+  - Manage the 738C shadow: stop 735.42; half at $2.60, then trail one 5-min bar.
+  - No new A2 lines: one trade per direction, both used.
+  - E/F: none (R/R fails below R2 739.41; recheck after 10:00).
