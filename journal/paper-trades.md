@@ -9525,3 +9525,15 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:12):**
   - F call: a 5-min close 738.50–738.80 (≤ $0.30 past the range top) on ≥ 1.0× the 10-bar average, with QQQ > 666.66. Stop 737.40 (range mid). Target 740.50. R/R at 738.80 = 1.70/1.40 = 1.2 ✗ → **not armed**.
   - F put: a 5-min close 735.94–736.24 on ≥ 1.0× (VWAP must turn down), with QQQ < 663.24. Stop 737.40. Target the 733.44 day low. R/R at 735.94 = 2.50/1.46 = 1.7 ✓.
+
+**11:12 check (replay 10:57–11:11).**
+- **F put line: not fired.** The range broke **up** instead:
+  - The 10:55 bar spiked to 739.61 (through R2 739.41) on 370k (≈ 1.9×) and closed 738.55, $0.05 past the 738.50 range top.
+  - That is the F call I had left off at R/R 1.2, so it's **not a trade by rule.** It's a watch item for EOD.
+- SPY 738.96 (11:05 close), new day high 739.61. QQQ 667.77, new high 668.05. VWAP ≈ 736.9, rising.
+- **Calls:** a close past 739.61 has the 11/17–11/19 highs (739.76–739.90) right overhead → < 1.5R. **Puts:** above a rising VWAP → no.
+- **Squeeze:** reset; no new 45-min range yet. The 4H candle is green near its highs.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 11:27):**
+  - None.
+  - WATCH: a 5-min close > 740.20 (clear of the 739.90 swing high) on ≥ 1.0× → re-score with 742+ as the target.
