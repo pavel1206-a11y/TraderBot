@@ -9576,3 +9576,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:42):**
   - F put: a 5-min close 737.00–737.30 on ≥ 1.0× the 10-bar average, with QQQ < 665.95 and VWAP turning down (item 1). Stop 738.30 (range mid). Target 734.42 (ORB low). R/R at 737.00 = 2.58/1.30 = 2.0 ✓.
   - F call: none (a break of 739.31 runs into 739.61–739.90).
+
+**12:42 check (replay 12:27–12:41).** F put not fired: SPY never closed under 737.30 (low 737.66). SPY 738.38 on very thin volume (64–98k). QQQ 667.33.
+- **Squeeze (F):** 737.30–739.31 (since 11:40, $2.01) is still holding.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 12:57):**
+  - F put: same as 12:27 (a 5-min close 737.00–737.30 on ≥ 1.0×, QQQ < 665.95, VWAP turning down). Stop 738.30. Target 734.42.
+  - F call: none (a break of 739.31 runs into 739.61–739.90).
