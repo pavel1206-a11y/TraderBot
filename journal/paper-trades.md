@@ -9615,3 +9615,11 @@ Market data and analysis only, not investment advice.
   - F put: a 5-min close 737.69–737.99 on ≥ 1.0× the 10-bar average, with QQQ < 667.01. Stop 738.50 (mid). Target 734.42. R/R at 737.69 = 3.27/0.81 = 4.0 ✓.
   - F call: a close > 739.00 runs into 739.24–739.90 → none.
   - No entries after 2:30.
+
+**1:57 check (replay 1:42–1:56).** F put not fired: the 1:40 bar wicked to 737.85 and closed 738.73. SPY 738.95 is at the top of the range again. QQQ 668.32, 0.26 under its day high 668.58.
+- **Squeeze (F):** 737.85–739.05 for the last 45 min ($1.20). VWAP ≈ 738.2.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 2:12; last list of the day):**
+  - F put: a 5-min close 737.55–737.85 on ≥ 1.0× the 10-bar average, with QQQ < 666.82. Stop 738.45. Target 734.42. R/R ≥ 3 ✓.
+  - F call: none (739.05 → 739.24–739.90 overhead, < 1.5R).
+  - No entries after 2:30.
