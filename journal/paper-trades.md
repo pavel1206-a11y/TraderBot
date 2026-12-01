@@ -9537,3 +9537,13 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:27):**
   - None.
   - WATCH: a 5-min close > 740.20 (clear of the 739.90 swing high) on ≥ 1.0× → re-score with 742+ as the target.
+
+**11:27 check (replay 11:12–11:26).**
+- **WATCH (close > 740.20): not hit.** SPY topped at 739.11 and has drifted to 737.75. QQQ 666.25.
+- **Squeeze (F):** 737.44–739.61 since 10:45 ($2.17), 45 min at 11:30.
+  - F call: R/R into the 739.76–739.90 highs < 1.5 → not armed.
+  - F put: a close < 737.44 targets VWAP ≈ 737.1 / 736.24 → R/R < 1.5 → not armed.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 11:42):**
+  - None.
+  - WATCH: a 5-min close > 740.20 on ≥ 1.0× (calls, target 742+), or < 736.24 on ≥ 1.0× with VWAP falling (puts, target 733.44).
