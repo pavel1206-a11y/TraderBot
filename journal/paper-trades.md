@@ -9547,3 +9547,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42):**
   - None.
   - WATCH: a 5-min close > 740.20 on ≥ 1.0× (calls, target 742+), or < 736.24 on ≥ 1.0× with VWAP falling (puts, target 733.44).
+
+**11:42 check (replay 11:27–11:41).** Neither watch line hit: SPY 737.12–738.93, now 737.81; QQQ 666.45.
+- **Squeeze (F):** 737.12–739.61 since 10:45 ($2.49, just ≤ $2.50). R/R fails on both sides, as at 11:27.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 11:57):**
+  - None.
+  - WATCH: a close > 740.20 or < 736.24 on ≥ 1.0×, as before.
