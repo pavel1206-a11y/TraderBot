@@ -9554,3 +9554,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:57):**
   - None.
   - WATCH: a close > 740.20 or < 736.24 on ≥ 1.0×, as before.
+
+**11:57 check (replay 11:42–11:56).** Neither watch line hit. SPY is climbing back to 739.26 (high 739.27) on light volume (≈ 122–135k vs ≈ 140k average). QQQ 668.34 is at a new day high. VWAP ≈ 737.5, rising.
+- **Squeeze (F):** 737.12–739.61 ($2.49) is still holding; SPY is at the top edge.
+- **Calls:** a close past 739.61 runs into 739.76–739.90 → < 1.5R. That's why I keep the 740.20 level.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 12:12):**
+  - E/F call: a 5-min close 740.20–740.50 on ≥ 1.0× the 10-bar average, with QQQ > 668.38. Stop 739.10. Target 742.50. R/R at 740.50 = 2.00/1.40 = 1.4 ✗ → **not armed**.
+  - WATCH: a close < 736.24 on ≥ 1.0× with VWAP falling.
