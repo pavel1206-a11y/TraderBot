@@ -9629,3 +9629,5 @@ Market data and analysis only, not investment advice.
 - It faded straight back: 2:05 close 738.98. SPY 738.98; QQQ 668.66.
 - **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
 - No ARMED list after 2:15; no entries after 2:30.
+
+**2:27 check (replay 2:12–2:26).** No lines armed. SPY 739.24, with a 738.77–739.67 range. Calls still sit under 739.76–739.90 (R/R < 1.5), and there is no put setup above a rising VWAP. No entries after 2:30. Scoreboard unchanged, 65 trades, −$63.02. Day −$11.
