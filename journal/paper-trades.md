@@ -9502,3 +9502,16 @@ Market data and analysis only, not investment advice.
   - E put: a 5-min close 733.14–733.44 (≤ $0.30 under the day low) on ≥ 1.0× the 10-bar average, with VWAP falling. Stop 735.00. Target S1 729.26. R/R at 733.14 = 3.88/1.86 = 2.1 ✓.
   - QQQ confirms below 659.50 (its ORB low).
   - Calls: none (below VWAP, and < 1.5R to R2).
+
+**10:42 check (replay 10:27–10:41).**
+- **E put line: not fired.** SPY never closed under 733.44. It reversed up to 737.70: 10:30 close 736.48, 10:35 close 737.34.
+- **VWAP reclaim (E/B call): no.**
+  - The 10:30 close through VWAP (≈ 736.2) was on 0.90× the 10-bar average (239k vs 267k), so it fails 1.0×.
+  - The 10:35 bar was 177k.
+  - Price has now crossed VWAP four times since 9:45 → chop, item 1 fails.
+- Day range 733.44–738.60 ($5.16): no squeeze. The 4H candle is back green. QQQ 664.49.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 10:57):**
+  - Calls: none. A close past 738.60 (the day high, also the pre-market high) has < 1.5R to R2 739.41.
+  - Puts: none while price holds above a flat VWAP.
+  - WATCH: a 5-min close > 739.41 (R2) on ≥ 1.0× opens room to 740+. Re-score then.
