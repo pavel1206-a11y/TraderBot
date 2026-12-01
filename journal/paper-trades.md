@@ -9623,3 +9623,9 @@ Market data and analysis only, not investment advice.
   - F put: a 5-min close 737.55–737.85 on ≥ 1.0× the 10-bar average, with QQQ < 666.82. Stop 738.45. Target 734.42. R/R ≥ 3 ✓.
   - F call: none (739.05 → 739.24–739.90 overhead, < 1.5R).
   - No entries after 2:30.
+
+**2:12 check (replay 1:57–2:11).** F put not fired (low 738.52).
+- The 2:00 bar broke the range **up**: high 739.69, close 739.42 ($0.37 past 739.05, extended band) on 191k (≈ 2.2× the ≈ 87k average). QQQ broke its high too (669.32). That would satisfy the extended-band gates, but the R/R into 739.76–739.90 is < 1.5 → **not a trade by rule** (call side not armed).
+- It faded straight back: 2:05 close 738.98. SPY 738.98; QQQ 668.66.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- No ARMED list after 2:15; no entries after 2:30.
