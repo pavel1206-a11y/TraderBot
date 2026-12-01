@@ -9419,3 +9419,17 @@ Market data and analysis only, not investment advice.
 - **Day −$83** ($92 left of $175); **week −$83** ($167 left of $250).
 - **Scoreboard:** **64 trades, 30W/34L, −$52.02.** A2 counted: **4, 0W/4L, −$212.** A2 shadows since 11/17: 12, ≈ +$57.
 - **Note:** A2 range 730.53–733.47 (mid 732.00). A swoop call off the low wick was stopped as SPY dropped to 728.83 by 10:30. The put cross that followed was right in direction but whipped back past its stop (high 732.23) before 11:00. The day then ground up 728.83 → 735.27 in chop around VWAP. The one clean leg (12:50 breakout) closed past the band and wasn't armed, and the E call taken after it caught the fade. Swoops now 2W/2L.
+
+## 2026-12-01 (Tue)
+
+**Pre-market (8:36 ET).**
+- **SPY** PDH **735.74** / PDL **728.83** (close 732.92). Pre 735.71, just under the PDH (−$0.03). Pre range 733.82–738.21: it rallied to 738.21 by 6:40, then faded back to the PDH.
+- **QQQ** PDH **661.76** / PDL **653.39** (close 658.15). Pre 661.64, just under the PDH (−$0.12). Pre range ≈ 659.3–666.24, faded from 666.24; isolated prints at 657.27 and 657.66.
+- **Pivots:**
+  - SPY: P 732.50; R1 736.17; R2 739.41; S1 729.26; S2 725.59.
+  - QQQ: P 657.77; R1 662.15; R2 666.14; S1 653.78; S2 649.40.
+- **SMAs (20/50):** SPY 737.14 / 756.63; QQQ 661.90 / 704.47. Both are under their 20-day and well under their 50-day SMA.
+- **Bias: none.** The early pre-market gap-up faded back to the PDH. Watch for a sweep of 735.74 / 661.76 and how the open reacts.
+- **Events:** the news feed is down (Alpha Vantage premium limit). It's the first business day of the month, so the ISM Manufacturing PMI is probably at 10:00 ET (unverified), inside the A2 window. Treat 10:00 as event risk for 0DTE item 3.
+- **A2:** mark the 9:30–9:45 candle high/low (SPX/SPY/QQQ). Entries 9:45–10:15, contract $1.25–1.75.
+- **Budget:** week −$83 ($167 left of $250). Day $175.
