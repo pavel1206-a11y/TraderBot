@@ -9569,3 +9569,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:27):**
   - None.
   - WATCH: a close > 740.20 or < 736.24 on ≥ 1.0×.
+
+**12:27 check (replay 12:12–12:26).** Nothing fired. SPY 737.67 is drifting on low volume (78–155k). QQQ 666.80. VWAP ≈ 737.6, flattening.
+- **Squeeze (F) tightened:** 737.30–739.31 for 45 min (11:40–12:25), $2.01 wide.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 12:42):**
+  - F put: a 5-min close 737.00–737.30 on ≥ 1.0× the 10-bar average, with QQQ < 665.95 and VWAP turning down (item 1). Stop 738.30 (range mid). Target 734.42 (ORB low). R/R at 737.00 = 2.58/1.30 = 2.0 ✓.
+  - F call: none (a break of 739.31 runs into 739.61–739.90).
