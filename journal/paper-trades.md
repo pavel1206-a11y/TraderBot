@@ -9515,3 +9515,13 @@ Market data and analysis only, not investment advice.
   - Calls: none. A close past 738.60 (the day high, also the pre-market high) has < 1.5R to R2 739.41.
   - Puts: none while price holds above a flat VWAP.
   - WATCH: a 5-min close > 739.41 (R2) on ≥ 1.0× opens room to 740+. Re-score then.
+
+**10:57 check (replay 10:42–10:56).**
+- **WATCH line (close > 739.41): not hit.** High 738.50.
+- SPY 738.04 is pressing the day high 738.60 on fading volume (168k → 192k → 106k). VWAP ≈ 736.6, rising. QQQ 665.69 is near its 666.66 day high.
+- **Calls:** still < 1.5R to R2 739.41.
+- **Squeeze (F):** the last 45 min held 736.24–738.50 ($2.26, ≤ $2.50) → **F range 736.24–738.50, now forming**. It needs 45+ min, which it gets at the 11:00 bar.
+- **Scoreboard:** unchanged, 65 trades, −$63.02. Day −$11; week −$94.
+- **ARMED (to 11:12):**
+  - F call: a 5-min close 738.50–738.80 (≤ $0.30 past the range top) on ≥ 1.0× the 10-bar average, with QQQ > 666.66. Stop 737.40 (range mid). Target 740.50. R/R at 738.80 = 1.70/1.40 = 1.2 ✗ → **not armed**.
+  - F put: a 5-min close 735.94–736.24 on ≥ 1.0× (VWAP must turn down), with QQQ < 663.24. Stop 737.40. Target the 733.44 day low. R/R at 735.94 = 2.50/1.46 = 1.7 ✓.
