@@ -9669,3 +9669,21 @@ Market data and analysis only, not investment advice.
   - A2 put: a 1-min close below the low plus a hold. Stop the mid + $0.10.
   - A2 swoop: a visible poke past a mark (≥ $0.05, provisional) that closes back inside → the other way; stop the wick ∓ $0.10.
   - Exits: half at +50%, trail the rest, out by 11:00. QQQ confirms. Possible 10:00 release: no entries on the 9:59–10:01 bars (my caution).
+
+**9:57 check (replay 9:42–9:57, 1-min bars).**
+- **Final A2 marks (9:30–9:45):**
+  - SPY 736.75–739.27 (mid 738.01).
+  - QQQ 663.27–667.30.
+  - SPX ≈ 7383–7406.
+- **No swoop:** neither mark was poked and closed back inside.
+- **#67 A2 call cross: OPEN (armed, replayed).**
+  - Signal: SPY 9:46 close 739.27 (at the high), 9:47 close 739.59 holds; QQQ crossed 667.30 at 9:48 (667.84), so the joint signal is at the 9:48 close. SPY 740.14 there, also through the PDH 740.24 at 9:49.
+  - Entry: **741C @ $1.40** (9:48 close 1.38 + $0.02).
+  - Stop: SPY 737.91 (mid − $0.10). Half at **$2.10** (+50%), trail the rest one 5-min bar, out by 11:00.
+  - Checklist: item 1 (VWAP ≈ 738.3, price above, rising) ✓; item 2 (higher lows from 736.75) ✓; item 3 (no event confirmed; 10:00 risk noted) ✓; item 4 ($140 ≤ $175 cap; day budget $175) ✓.
+  - Now: SPY 740.91 (high 741.32); 741C ≈ $1.64 (high $1.85) → +17%.
+- **Scoreboard (open excluded):** 65 trades, −$63.02. Day $0; week −$94.
+- **ARMED (to 10:12):**
+  - Manage #67: stop 737.91; half at $2.10; trail after.
+  - A2 put: a 1-min close < 736.75 + hold (unlikely; one per direction).
+  - E/F: none while #67 is open.
