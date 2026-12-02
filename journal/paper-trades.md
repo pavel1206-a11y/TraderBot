@@ -9763,3 +9763,11 @@ Market data and analysis only, not investment advice.
 
 **12:27 check (replay 12:12–12:26).** Nothing fired. SPY 739.18 with a 738.59–739.34 range on 51–63k (session lows); QQQ 666.58. Same F range, 737.83–739.48. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 12:42, shadow only):** F put as before. F call not armed (R/R 1.4).
+
+**12:42 check (replay 12:27–12:41).**
+- **The F range broke up:** the 12:25 bar closed 739.66 ($0.18 past 739.48) on 120k (≈ 1.4×), with QQQ > 666.73. That was the call I had left unarmed (R/R 1.4 into 741.32), so **no trade by rule**.
+- SPY has stair-stepped to 740.45 since (high 740.58). QQQ 668.41. VWAP ≈ 738.9, rising.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day −$92; week −$186.
+- **ARMED (to 12:57, shadow only):**
+  - E call: a 5-min close 741.32–741.62 (through the day high) on ≥ 1.0×, with QQQ > 669.61 (its day high). Stop 740.00. Target R2 744.38. R/R at 741.62 = 2.76/1.62 = 1.7 ✓.
+  - Puts: none above a rising VWAP.
