@@ -9799,3 +9799,5 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 2:12; last list, shadow only):**
   - E put: as before (a 5-min close 739.10–739.40 on ≥ 1.0×, VWAP flat or falling, QQQ < 666.84). Stop 740.30. Target 737.07.
   - Calls: none (< 1.5R to the 741.32 high).
+
+**2:12 check (replay 1:57–2:11).** The E put didn't fire (low 739.41, above 739.40 by $0.01; closes 739.46–740.29). SPY 740.29; QQQ 668.39. Chop around VWAP. Scoreboard unchanged, 66 trades, −$155.02. No ARMED list after 2:15; no entries after 2:30.
