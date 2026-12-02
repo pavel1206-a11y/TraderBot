@@ -9777,3 +9777,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 1:12, shadow only):**
   - E call: as before (a 5-min close 741.32–741.62 on ≥ 1.0×, QQQ > 669.61). Stop 740.00. Target 744.38.
   - Puts: none above a rising VWAP.
+
+**1:12 check (replay 12:57–1:11).** The E call didn't fire (high 741.18, under 741.32). SPY 740.54 with a 740.09–741.18 range; QQQ 668.41.
+- **Squeeze (F):** 739.87–741.18 for the last 45 min ($1.31).
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:27, shadow only):**
+  - E call: as before (a close 741.32–741.62 on ≥ 1.0×, QQQ > 669.61). Stop 740.20. Target 744.38. R/R ≈ 2.0 ✓.
+  - F put: a close 739.57–739.87 → needs VWAP (≈ 739.3) to turn down first. Not armed.
