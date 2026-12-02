@@ -220,7 +220,7 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 
 ### 2026-12-02 EOD observations (no changes)
 - **A2 counted 0W/6L (−$315).** Today's cross was right (+$2.05 SPY, +32% on the option) and reversed before +50%. The mid-based stop ($2.2 below the entry) gave back everything.
-  - **A2 exits and stop, all 6 counted trades:** 4 of 6 were green first (+17% to +32%) before being stopped.
+  - **A2 exits and stop:** how many of the 6 counted trades were green before being stopped is to be checked in the replay (#67 was +32%; #66 never was).
   - **Proposal for the owner:** a replay of a +30% first scale (instead of +50%), or a stop moved to entry once the option is +25%. I'll run it on the 8-month A2 data before Friday's review.
   - This touches the owner's A2 exit rule, so I won't change it without an OK.
 - **Weekly loss budget:** $64 left after 2 days. The rest of the week is shadow only.
