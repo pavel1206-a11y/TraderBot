@@ -9697,3 +9697,13 @@ Market data and analysis only, not investment advice.
   - Manage #67: stop 737.91; half at $2.10; out by 11:00.
   - A2 put window closes 10:15; no put line (SPY far from 736.75).
   - E/F: none while #67 is open.
+
+**10:27 check (replay 10:12–10:26): #67 STOPPED.**
+- SPY slid from 739.6: the 10:19 1-min bar's low of 737.60 went through the 737.91 stop. The 741C was ≈ $0.48 there (bar 0.45–0.56) → **#67 −$92** (0.48 − 1.40).
+- The peak was $1.85 (+32%) at 9:56; the half target $2.10 was never reached. SPY 737.70 now; QQQ under its ORB high.
+- **Scoreboard:** **66 trades, 30W/36L, −$155.02.** A2 counted: **6, 0W/6L, −$315.**
+- **Day −$92** ($83 left of $175); **week −$186** (**$64 left** of $250).
+- **The weekly budget left ($64) is below any normal premium → every further signal this week is SHADOW ONLY** (rule: when the week's loss budget left is below the premium).
+- **ARMED (to 10:42):**
+  - Shadow-only lines: E put on a 5-min close 736.45–736.75 (≤ $0.30 under the ORB low) on ≥ 1.0×, VWAP falling. Stop 738.10. Target PDL 733.44. R/R at 736.45 = 3.01/1.65 = 1.8 ✓.
+  - No calls (below VWAP ≈ 738.8 after the fade).
