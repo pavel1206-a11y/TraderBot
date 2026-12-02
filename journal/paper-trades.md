@@ -9805,3 +9805,13 @@ Market data and analysis only, not investment advice.
 **2:27 check:** no lines armed after 2:15; entry cutoff 2:30. Flat, nothing open. Shadow-only week (week −$186). EOD at 3:47.
 
 **2:42 check:** past the 2:30 cutoff, flat, nothing open. EOD at 3:47.
+
+**3:47 EOD (2026-12-02).**
+- **Trades:** #67 A2 call cross, 741C @ $1.40 → stopped 10:19 at ≈ $0.48, **−$92**.
+  - Shadow: F call 740C @ $0.85 (11:05) → half at $1.28, rest at entry → ≈ **+$21**.
+  - No open positions.
+- **Day −$92** ($83 left); **week −$186** (**$64 left → shadow only through Friday**).
+- **Scoreboard:** **66 trades, 30W/36L, −$155.02.** A2 counted: **6, 0W/6L, −$315.** A2 shadows since 11/17: 13, ≈ −$33. Other shadows this week: F +$21.
+- **Note:**
+  - A2 range 736.75–739.27 (mid 738.01). The 9:46–9:48 call cross (with QQQ) ran +$2.05 to 741.32 by 9:56, so the call reached +32%. Then a full reversal to 737.60 by 10:19 hit the mid-based stop (−$92); the +50% target was never reached.
+  - The rest of the day ranged 737–741 around VWAP. Two squeeze breakouts (12:25 up, 1:30 down) went unarmed by rule (R/R, VWAP slope); neither followed through more than ≈ $1.30.

@@ -217,3 +217,11 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **R/R filter:** it blocked three call breakouts into the 739.76–739.90 highs (10:55, 11:00–12:00, 2:00). Two faded and the 10:55 one made only $0.08 more before reversing. Keep.
 - **Two near-misses on the 1.0× volume bar:** today's 0.89× (10:10 put, also past the band) and 0.90× (10:30 VWAP reclaim, +$3.1 after); 11/30 had 0.97× (+$3.8). These count toward the change-8 volume review on 12/9.
 - **ISM 10:00 (unverified):** the reversal at 10:00 stopped the A2 call shadow. Event filter idea: no A2 entries in the 5 minutes before a scheduled 10:00 release. That's CLAUDE.md 0DTE item 3 territory → owner's call.
+
+### 2026-12-02 EOD observations (no changes)
+- **A2 counted 0W/6L (−$315).** Today's cross was right (+$2.05 SPY, +32% on the option) and reversed before +50%. The mid-based stop ($2.2 below the entry) gave back everything.
+  - **A2 exits and stop, all 6 counted trades:** 4 of 6 were green first (+17% to +32%) before being stopped.
+  - **Proposal for the owner:** a replay of a +30% first scale (instead of +50%), or a stop moved to entry once the option is +25%. I'll run it on the 8-month A2 data before Friday's review.
+  - This touches the owner's A2 exit rule, so I won't change it without an OK.
+- **Weekly loss budget:** $64 left after 2 days. The rest of the week is shadow only.
+- **F (squeeze):** one shadow fired (+$21). Both unarmed breakouts (12:25 up, 1:30 down) stalled within ≈ $1.30; the R/R and VWAP-slope filters held up. Keep.

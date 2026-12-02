@@ -475,3 +475,11 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:00–10:15 | −$5.2 (738.60 → 733.44) | The 10:00 drop (possible ISM) through the ORB low | A2 put / E put | A2 put already used by #66 (one per direction). E put: the 10:10 close was $0.52 past the 734.42 low (past the band) on 0.89× → no. |
 | 10:15–10:55 | +$6.2 (733.44 → 739.61) | A V-reversal; VWAP reclaimed at 10:30 on 0.90×; QQQ led | E/B call | VWAP-reclaim volume 0.90× (needs 1.0×), and the chop rule applied (4 VWAP crosses). 10:55 F breakout: R/R < 1.5 into 739.76–739.90, so not armed. |
 
+### 2026-12-02
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:56–10:25 | −$4.1 (741.32 → 737.24) | A failed breakout over the PDH 740.24; QQQ rolled first (669.6 → 665.9) | A2 put / E put | We were long #67 (one A2 trade at a time per direction, and the put mark 736.75 never broke). No E put line while the call was open. |
+| 10:25–11:10 | +$3.1 (737.07 → 740.20) | A VWAP reclaim, then the 11:00 squeeze break at 1.6× | F call | **Caught as a shadow** (+$21; week budget). |
+| 11:20–12:45 | +$3.0 (737.83 → 740.84) | The 12:25 break of the 737.83–739.48 squeeze at 1.4×; QQQ confirmed | F call | Not armed: R/R into the 741.32 high was 1.4 (< 1.5). It topped at 740.84, so the R/R filter was right on target. |
+
