@@ -9760,3 +9760,6 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:27, shadow only):**
   - F put: as before (a 5-min close 737.53–737.83 on ≥ 1.0×, QQQ < 663.70, VWAP turning down). Stop 738.65. Target 733.44.
   - F call: not armed (R/R 1.4 into 741.32).
+
+**12:27 check (replay 12:12–12:26).** Nothing fired. SPY 739.18 with a 738.59–739.34 range on 51–63k (session lows); QQQ 666.58. Same F range, 737.83–739.48. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:42, shadow only):** F put as before. F call not armed (R/R 1.4).
