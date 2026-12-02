@@ -9687,3 +9687,13 @@ Market data and analysis only, not investment advice.
   - Manage #67: stop 737.91; half at $2.10; trail after.
   - A2 put: a 1-min close < 736.75 + hold (unlikely; one per direction).
   - E/F: none while #67 is open.
+
+**10:12 check (replay 9:58–10:12).**
+- **#67 open.** SPY topped at 741.32 (9:56) and has slipped to 739.60 (low 739.30); stop 737.91 not hit. QQQ faded from 669.61 to 665.92, back near its 667.30 mark from below.
+- The 741C is ≈ $0.93 (high $1.85, under the $2.10 half target) → **−$47 open**. Time stop 11:00.
+- SPY is back under the PDH 740.24 but above VWAP (≈ 739.3).
+- **Scoreboard (open excluded):** unchanged, 65 trades, −$63.02.
+- **ARMED (to 10:27):**
+  - Manage #67: stop 737.91; half at $2.10; out by 11:00.
+  - A2 put window closes 10:15; no put line (SPY far from 736.75).
+  - E/F: none while #67 is open.
