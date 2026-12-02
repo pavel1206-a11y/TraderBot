@@ -9729,3 +9729,13 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:27, shadow only):**
   - Manage the F call shadow: stop 738.05; target 741.32; trail one 5-min bar after +50% ($1.28).
   - F put: off while the call is live.
+
+**11:27 check (replay 11:12–11:26): F call shadow CLOSED ≈ +$21.**
+- The 11:10 bar ran to 740.20; the 740C hit $1.31, so half came off at **$1.28** (+50%) → +$21.50 on the half. The stop moved to entry (SPY 739.09).
+- The 11:15 bar's low of 738.99 took out the entry stop → the rest came off ≈ $0.85 (flat).
+- **Shadow ≈ +$21.** Not counted (week budget).
+- SPY then slid to 738.10 (11:20 close); QQQ 663.88. The range 737.07–740.20 ($3.13) is too wide for F.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day −$92; week −$186. Shadows today: F call ≈ +$21.
+- **ARMED (to 11:42, shadow only):**
+  - E put: a 5-min close 736.77–737.07 (under the 737.07 low) on ≥ 1.0×, with QQQ < 663.27 and VWAP (≈ 738.7) falling. Stop 738.40. Target 733.44. R/R ≈ 2.2 ✓.
+  - Calls: none below VWAP.
