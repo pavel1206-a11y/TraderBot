@@ -9739,3 +9739,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42, shadow only):**
   - E put: a 5-min close 736.77–737.07 (under the 737.07 low) on ≥ 1.0×, with QQQ < 663.27 and VWAP (≈ 738.7) falling. Stop 738.40. Target 733.44. R/R ≈ 2.2 ✓.
   - Calls: none below VWAP.
+
+**11:42 check (replay 11:27–11:41).** The shadow E put didn't fire (low 737.83). SPY 738.59 is chopping around VWAP (≈ 738.7), with 737.83–739.38 since 11:20. QQQ 664.82. No setup; it's chop.
+- **Squeeze (F):** forming at 737.83–739.38 since 11:20, 45 min at 12:05.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day −$92; week −$186.
+- **ARMED (to 11:57, shadow only):**
+  - E put: as before (a close 736.77–737.07 on ≥ 1.0×, VWAP falling, QQQ < 663.27).
+  - Calls: none until the range is set.
