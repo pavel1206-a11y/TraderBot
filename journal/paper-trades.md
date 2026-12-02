@@ -9643,3 +9643,17 @@ Market data and analysis only, not investment advice.
 - **Note:**
   - A2 range 734.42–736.62 (mid 735.52). A 1-cent poke over the high at 9:45 counted as a swoop put and was stopped a minute later. The 9:48–9:49 call cross was right for 10 minutes (738.60), then the 10:00 drop (possible ISM) stopped the shadow.
   - After that: a V from 733.44 back to 739.61, then a 3-hour squeeze (737.3–739.6) pinned under the 739.76–739.90 highs. Every call breakout failed the R/R filter, and the 2:00 poke faded, so the filter saved money there.
+
+## 2026-12-02 (Wed)
+
+**Pre-market (8:36 ET).**
+- **SPY** PDH **740.24** / PDL **733.44** (close 739.05). Pre 740.98, **above the PDH by $0.74**. Pre range 735.58–740.98: it dipped to 735.6 overnight and has rallied since 6:30.
+- **QQQ** PDH **671.00** / PDL **659.50** (close 670.01). Pre 668.09, **between** (−$2.91 under the PDH). Pre range 661.95–669.51; it faded from 669.5 at 7:30.
+- **Pivots:**
+  - SPY: P 737.58; R1 741.72; R2 744.38; S1 734.92; S2 730.78.
+  - QQQ: P 666.84; R1 674.18; R2 678.34; S1 662.68; S2 655.34.
+- **SMAs (20/50):** SPY 736.48 / 755.94 (above the 20); QQQ 661.34 / 703.04 (above the 20).
+- **Bias: none / lean bullish.** SPY is gapping over the PDH and through the 739.76–739.90 November highs, but QQQ is lagging under its own PDH: a divergence. Watch whether SPY holds 740.24 after the open (sweep-and-reverse risk).
+- **Events:** not verified (the news feed is unavailable). Usually on a Wednesday ADP is at 8:15 (already out) and the ISM services is the next day; treat any 10:00 release as event risk.
+- **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15, contract $1.25–1.75. A swoop needs the poke to clear the mark visibly; the $0.05 minimum is proposed, not yet a rule.
+- **Budget:** week −$94 ($156 left). Day $175.
