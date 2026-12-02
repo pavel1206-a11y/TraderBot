@@ -9771,3 +9771,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:57, shadow only):**
   - E call: a 5-min close 741.32–741.62 (through the day high) on ≥ 1.0×, with QQQ > 669.61 (its day high). Stop 740.00. Target R2 744.38. R/R at 741.62 = 2.76/1.62 = 1.7 ✓.
   - Puts: none above a rising VWAP.
+
+**12:57 check (replay 12:42–12:56).** The E call didn't fire: SPY stalled at 740.84 with a 740.20–740.84 range on 53–140k. SPY 740.54; QQQ 668.24. VWAP ≈ 739.1, rising.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day −$92; week −$186.
+- **ARMED (to 1:12, shadow only):**
+  - E call: as before (a 5-min close 741.32–741.62 on ≥ 1.0×, QQQ > 669.61). Stop 740.00. Target 744.38.
+  - Puts: none above a rising VWAP.
