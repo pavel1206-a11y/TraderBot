@@ -9707,3 +9707,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:42):**
   - Shadow-only lines: E put on a 5-min close 736.45–736.75 (≤ $0.30 under the ORB low) on ≥ 1.0×, VWAP falling. Stop 738.10. Target PDL 733.44. R/R at 736.45 = 3.01/1.65 = 1.8 ✓.
   - No calls (below VWAP ≈ 738.8 after the fade).
+
+**10:42 check (replay 10:27–10:41).** The shadow E put line didn't fire: SPY held 737.07–738.20, never closing under 736.75. SPY 737.46; QQQ 663.45 (it broke under its 663.27 ORB low? low 662.01 → yes, but SPY didn't). VWAP ≈ 738.6, falling slightly.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day −$92; week −$186 ($64 left → shadow only).
+- **ARMED (to 10:57, shadow only):**
+  - E put: a 5-min close 736.45–736.75 on ≥ 1.0×, QQQ < 662.01. Stop 738.10. Target 733.44.
+  - Calls: none below VWAP.
