@@ -9720,3 +9720,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:12, shadow only):**
   - F put: a 5-min close 736.77–737.07 on ≥ 1.0×, QQQ < 662.01. Stop 738.05 (mid). Target 733.44. R/R ≈ 3.3 ✓.
   - F call: a 5-min close 738.98–739.28 on ≥ 1.0×, with QQQ > 665.16 and price back over VWAP. Stop 738.05. Target 740.87 / 741.32 (day high). R/R at 739.28 = 2.04/1.23 = 1.7 ✓.
+
+**11:12 check (replay 10:57–11:11): F call FIRED → SHADOW (armed, replayed; week budget $64 < premium).**
+- **Signal:** the 11:00 5-min bar closed 739.09, inside the 738.98–739.28 band, on 251k vs a ≈ 155k 10-bar average (**1.6×**). QQQ closed 665.44 (> 665.16); SPY is above VWAP (≈ 738.5).
+- **Shadow:** 740C @ $0.85 (bar close 0.83 + $0.02). Stop SPY 738.05. Target SPY 741.32 (day high); R/R ≈ 2.0 at the entry.
+- **Now:** SPY 739.46 (11:05 close); 740C ≈ $0.93 → +$8 shadow, open.
+- **Scoreboard:** unchanged, 66 trades, −$155.02 (shadows not counted). Day −$92; week −$186.
+- **ARMED (to 11:27, shadow only):**
+  - Manage the F call shadow: stop 738.05; target 741.32; trail one 5-min bar after +50% ($1.28).
+  - F put: off while the call is live.
