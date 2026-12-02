@@ -9793,3 +9793,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 1:57, shadow only):**
   - E put: a 5-min close 739.10–739.40 (under VWAP) on ≥ 1.0×, VWAP flat or falling, QQQ < 666.84. Stop 740.30. Target 737.07. R/R at 739.10 = 2.03/1.20 = 1.7 ✓.
   - E call: off (price back under the range).
+
+**1:57 check (replay 1:42–1:56).** The E put didn't fire (low 739.49, above 739.40). SPY 739.78 is flat around VWAP (≈ 739.5) on thin volume; QQQ 667.89. Chop.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day −$92; week −$186.
+- **ARMED (to 2:12; last list, shadow only):**
+  - E put: as before (a 5-min close 739.10–739.40 on ≥ 1.0×, VWAP flat or falling, QQQ < 666.84). Stop 740.30. Target 737.07.
+  - Calls: none (< 1.5R to the 741.32 high).
