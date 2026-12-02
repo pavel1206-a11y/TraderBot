@@ -9746,3 +9746,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:57, shadow only):**
   - E put: as before (a close 736.77–737.07 on ≥ 1.0×, VWAP falling, QQQ < 663.27).
   - Calls: none until the range is set.
+
+**11:57 check (replay 11:42–11:56).** Nothing fired. SPY 739.34 is drifting up on thin volume (85–90k); QQQ 666.39. VWAP ≈ 738.8.
+- **Squeeze (F):** 737.83–739.48 since 11:20 ($1.65), 45 min at 12:05.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day −$92; week −$186.
+- **ARMED (to 12:12, shadow only):**
+  - F put: a 5-min close 737.53–737.83 on ≥ 1.0×, with QQQ < 663.70 and VWAP turning down. Stop 738.65. Target 733.44. R/R ≈ 3.6 ✓.
+  - F call: R/R into the 741.32 day high at the band's far edge (739.78) = 1.54/1.13 = 1.4 ✗ → not armed.
