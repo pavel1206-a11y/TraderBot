@@ -9803,3 +9803,5 @@ Market data and analysis only, not investment advice.
 **2:12 check (replay 1:57–2:11).** The E put didn't fire (low 739.41, above 739.40 by $0.01; closes 739.46–740.29). SPY 740.29; QQQ 668.39. Chop around VWAP. Scoreboard unchanged, 66 trades, −$155.02. No ARMED list after 2:15; no entries after 2:30.
 
 **2:27 check:** no lines armed after 2:15; entry cutoff 2:30. Flat, nothing open. Shadow-only week (week −$186). EOD at 3:47.
+
+**2:42 check:** past the 2:30 cutoff, flat, nothing open. EOD at 3:47.
