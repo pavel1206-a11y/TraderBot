@@ -9657,3 +9657,15 @@ Market data and analysis only, not investment advice.
 - **Events:** not verified (the news feed is unavailable). Usually on a Wednesday ADP is at 8:15 (already out) and the ISM services is the next day; treat any 10:00 release as event risk.
 - **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15, contract $1.25–1.75. A swoop needs the poke to clear the mark visibly; the $0.05 minimum is proposed, not yet a rule.
 - **Budget:** week −$94 ($156 left). Day $175.
+
+**9:42 check (opening range forming, 9:30–9:39).** The pre-market gap over the PDH failed: SPY opened 737.91, under the PDH 740.24 (pre 740.98 → open −$3).
+- **Ranges so far:**
+  - SPY 736.91–739.27 (mid ≈ 738.09), now 737.09.
+  - QQQ 663.67–667.30, now 663.73.
+  - SPX 7383.27–7406.26.
+- PDH 740.24 / 671.00 sit above the range; PDL 733.44 / 659.50 below.
+- **WATCH / ARMED for 9:45–10:12 (final marks at 9:45):**
+  - A2 call: a 1-min close above the 9:30–9:45 high plus a hold. $1.25–1.75; stop the mid − $0.10.
+  - A2 put: a 1-min close below the low plus a hold. Stop the mid + $0.10.
+  - A2 swoop: a visible poke past a mark (≥ $0.05, provisional) that closes back inside → the other way; stop the wick ∓ $0.10.
+  - Exits: half at +50%, trail the rest, out by 11:00. QQQ confirms. Possible 10:00 release: no entries on the 9:59–10:01 bars (my caution).
