@@ -9950,3 +9950,12 @@ Market data and analysis only, not investment advice.
 **2:27 check:** no lines armed after 2:15; entry cutoff 2:30. Flat. EOD at 3:47.
 
 **2:42 check:** past the 2:30 cutoff, flat. EOD at 3:47.
+
+**3:47 EOD (2026-12-03).** **No counted trades** (week budget $64 → shadow only).
+- **Shadows:** A2 call cross 737C @ $1.40 (9:56) → out at the 10:55 time stop ≈ $1.28 → **≈ −$12**. No other shadows fired.
+- **Day $0**; **week −$186** ($64 left).
+- **Scoreboard:** **66 trades, 30W/36L, −$155.02.** A2 counted: 6, 0W/6L, −$315. A2 shadows since 11/17: 14, ≈ −$45. Other shadows this week: F +$21.
+- **Note:**
+  - A2 range 732.98–735.54 (mid 734.26), on a gap-down under the PDL. The call cross at 9:55–9:56 (QQQ confirmed) went nowhere for an hour: high $1.69 (+21%), timed out at −$12.
+  - The real move came at 11:00–11:05 (+$4.8 to 739.56), right after A2's 11:00 exit.
+  - Then a slow grind to 740.74 and a fade to 737.4. Every breakout ran into a pivot level inside 1.5R.

@@ -483,3 +483,10 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:25–11:10 | +$3.1 (737.07 → 740.20) | A VWAP reclaim, then the 11:00 squeeze break at 1.6× | F call | **Caught as a shadow** (+$21; week budget). |
 | 11:20–12:45 | +$3.0 (737.83 → 740.84) | The 12:25 break of the 737.83–739.48 squeeze at 1.4×; QQQ confirmed | F call | Not armed: R/R into the 741.32 high was 1.4 (< 1.5). It topped at 740.84, so the R/R filter was right on target. |
 
+### 2026-12-03
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 10:38–11:05 | +$4.8 (734.76 → 739.56) | The 11:00 bar ran through the PDL 736.75 (282k), then 504k (≈ 2.6×) to the pivot; QQQ led through its PDH | A2 (still in) / E call | The A2 call shadow was timed out at 10:55, minutes before the run (the 11:00 time stop). The E call watch needed a close > 739.28; the best close was 738.99. No E line on the PDL break (pivot 738.98 inside 1.5R). |
+| 1:00–1:40 | −$3.4 (740.74 → 737.38) | A fade from the 740.74 high; the 1:15 break of the 738.85 range at 1.2×; QQQ lost 670.95 | F put / E put | F put blocked by a rising VWAP. The E put (armed at 1:27) missed: the 1:40 close was 737.925 vs the 737.83 band top ($0.10), on 2.3×. |
+

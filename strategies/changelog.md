@@ -225,3 +225,8 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - This touches the owner's A2 exit rule, so I won't change it without an OK.
 - **Weekly loss budget:** $64 left after 2 days. The rest of the week is shadow only.
 - **F (squeeze):** one shadow fired (+$21). Both unarmed breakouts (12:25 up, 1:30 down) stalled within ≈ $1.30; the R/R and VWAP-slope filters held up. Keep.
+
+### 2026-12-03 EOD observations (no changes)
+- **A2 11:00 time stop:** today the shadow call was right in direction, but the move came at 11:00–11:05, just after the exit. One day; I'll check in the A2 exit replay (proposed 12/2) whether "out by 11:00" vs "out by 11:30 if above entry" changes results. Owner's rule, so a proposal only.
+- **Pivot levels as R/R blockers:** the R/R filter blocked three call lines (pivot 738.98, R1 741.21). The 11:00 move went *through* the pivot without stopping, the R1 cap held (high 740.74). Mixed; keep.
+- **E close band (put):** missed by $0.10 on a 2.3× bar that then bounced; the band did its job. Keep.
