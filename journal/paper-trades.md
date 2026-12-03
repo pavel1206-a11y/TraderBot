@@ -9906,3 +9906,9 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** 737.30–739.73 since 11:10 ($2.43). The F call into R1 741.21 has R/R ≈ 0.8 → not armed. The F put is blocked by a rising VWAP (≈ 737.3).
 - **Scoreboard:** unchanged, 66 trades, −$155.02.
 - **ARMED (to 12:12, shadow only):** the B pullback call as before. WATCH: a close > 741.21 (R1) would open R2 743.55.
+
+**12:12 check (replay 11:57–12:11).** Nothing fired. SPY is grinding up: 739.72 (high 740.00), higher lows, no pullback to 737.5–738.0. QQQ 674.09. The 12:00 close 739.65 was over the old 739.56 high, but the breakout call wasn't armed (R/R into R1 741.21 < 1.5).
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:27, shadow only):**
+  - B pullback: a 5-min bar tags VWAP/738.0–738.5 and closes green on ≥ 1.0×. Stop 737.30. Target 741.21. R/R at 738.5 = 2.71/1.20 = 2.3 ✓.
+  - WATCH: a close > 741.21 opens R2 743.55.
