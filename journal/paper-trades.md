@@ -9941,3 +9941,6 @@ Market data and analysis only, not investment advice.
 
 **1:42 check (replay 1:27–1:41).** The E put didn't fire: the lowest close was 738.28 (low 737.91), never under 737.83. SPY 738.28 is chopping at VWAP (≈ 738.3, flat); QQQ 670.95 (low 670.52, under its 670.95 mark intrabar). Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 1:57, shadow only):** E put as before (a close 737.53–737.83 on ≥ 1.0×, VWAP flat or down, QQQ < 670.52; stop 738.70; target 735.54).
+
+**1:57 check (replay 1:42–1:56).** The E put didn't fire. The 1:40 bar spiked to 737.38 on 266k (≈ 2.3×) but closed 737.925, $0.10 above the band's top (737.83). The next bars bounced to 738.55. QQQ 671.32 (low 669.90). SPY 738.55 at VWAP. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 2:12; last list, shadow only):** E put as before (a close 737.53–737.83 on ≥ 1.0×, VWAP flat or down, QQQ < 669.90; stop 738.70; target 735.54).
