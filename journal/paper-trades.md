@@ -9863,3 +9863,7 @@ Market data and analysis only, not investment advice.
   - Manage the A2 call shadow: stop 734.16; half $2.10; out 11:00.
   - A2 put window closes 10:15 (mark 732.98; SPY far from it).
   - E/F: none while the shadow is open.
+
+**10:27 check (replay 10:12–10:27).** The A2 call shadow is still open: SPY 734.65–736.45, stop 734.16 not hit. SPY 735.76; 737C ≈ $1.07 → −$33 open; out by 11:00. QQQ 668.34 (made a new high, 669.70).
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 10:42, shadow only):** manage the A2 call shadow (stop 734.16; half $2.10; out 11:00). E/F: none while it's open.
