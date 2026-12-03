@@ -9839,3 +9839,17 @@ Market data and analysis only, not investment advice.
   - A2 swoop: a visible poke (≥ $0.05) past a mark that closes back inside → the other way; stop the wick ∓ $0.10.
   - $1.25–1.75; cross stop the mid ∓ $0.10; half at +50%; out by 11:00.
   - Possible 10:00 ISM services: no entries on the 9:59–10:01 bars.
+
+**9:57 check (replay 9:42–9:57, 1-min bars).**
+- **Final A2 marks (9:30–9:45):** SPY 732.98–735.54 (mid 734.26); QQQ 663.42–667.91.
+- **No swoop:** no visible poke closed back inside.
+- **A2 call cross → SHADOW (week budget $64).**
+  - Signal: SPY 9:55 close 735.76 > 735.54; 9:56 close 735.97 holds. QQQ crossed 667.91 at 9:56 (668.18), so the joint signal is the 9:56 close.
+  - Shadow: **737C @ $1.40** (close 1.38 + $0.02). Stop SPY 734.16 (mid − $0.10). Half at $2.10. Out by 11:00.
+  - Now: SPY 736.17 (high 736.41), just under the PDL 736.75; 737C ≈ $1.47.
+  - Context: the cross came at 9:56, right before a possible 10:00 ISM release (event risk noted).
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day $0; week −$186 (shadow only).
+- **ARMED (to 10:12):**
+  - Manage the A2 call shadow: stop 734.16; half at $2.10.
+  - A2 put: a 1-min close < 732.98 + hold (shadow).
+  - E/F: none while the shadow is open.
