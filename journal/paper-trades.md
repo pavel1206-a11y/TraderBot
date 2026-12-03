@@ -9912,3 +9912,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:27, shadow only):**
   - B pullback: a 5-min bar tags VWAP/738.0–738.5 and closes green on ≥ 1.0×. Stop 737.30. Target 741.21. R/R at 738.5 = 2.71/1.20 = 2.3 ✓.
   - WATCH: a close > 741.21 opens R2 743.55.
+
+**12:27 check (replay 12:12–12:26).** Nothing fired. Lows 738.85 / 739.20 never tagged 738.0–738.5. SPY 739.82 is holding near its high; volume is thin (49–83k). QQQ 673.68. Scoreboard unchanged, 66 trades, −$155.02.
+- **Squeeze (F):** 738.85–740.00 for the last 45 min ($1.15).
+- **ARMED (to 12:42, shadow only):**
+  - B pullback as before (tag 738.0–738.5, green close on ≥ 1.0×; stop 737.30; target 741.21).
+  - F call: a close 740.00–740.30 on ≥ 1.0×, QQQ > 674.58. Stop 739.42 (mid). Target 741.21. R/R at 740.30 = 0.91/0.88 → ✗, not armed.
