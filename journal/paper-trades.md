@@ -9938,3 +9938,6 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 1:42, shadow only):**
   - E put: a 5-min close 737.53–737.83 (under the 1:20 low) on ≥ 1.0×, with VWAP flat or falling and QQQ < 670.95. Stop 738.70. Target 735.54 (the ORB high). R/R at 737.53 = 1.99/1.17 = 1.7 ✓.
   - Calls: none (under 741.21, < 1.5R).
+
+**1:42 check (replay 1:27–1:41).** The E put didn't fire: the lowest close was 738.28 (low 737.91), never under 737.83. SPY 738.28 is chopping at VWAP (≈ 738.3, flat); QQQ 670.95 (low 670.52, under its 670.95 mark intrabar). Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:57, shadow only):** E put as before (a close 737.53–737.83 on ≥ 1.0×, VWAP flat or down, QQQ < 670.52; stop 738.70; target 735.54).
