@@ -9901,3 +9901,8 @@ Market data and analysis only, not investment advice.
 
 **11:42 check (replay 11:27–11:41).** Nothing fired. SPY 738.32–739.24, now 738.75 (no pullback to 737.5–738.0, no close > 739.56). QQQ 673.10. Pausing under the 739.56 high. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 11:57, shadow only):** the B pullback call as before (tag 737.5–738.0, green close on ≥ 1.0×; stop 736.70; target 741.21). Breakout call not armed (R/R).
+
+**11:57 check (replay 11:42–11:56).** Nothing fired. SPY poked 739.73 but closed under 739.56 each bar (739.43 / 739.36 / 739.22); no pullback to 737.5–738.0. QQQ 673.79.
+- **Squeeze (F):** 737.30–739.73 since 11:10 ($2.43). The F call into R1 741.21 has R/R ≈ 0.8 → not armed. The F put is blocked by a rising VWAP (≈ 737.3).
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:12, shadow only):** the B pullback call as before. WATCH: a close > 741.21 (R1) would open R2 743.55.
