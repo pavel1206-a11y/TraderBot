@@ -9853,3 +9853,13 @@ Market data and analysis only, not investment advice.
   - Manage the A2 call shadow: stop 734.16; half at $2.10.
   - A2 put: a 1-min close < 732.98 + hold (shadow).
   - E/F: none while the shadow is open.
+
+**10:12 check (replay 9:58–10:12).** The A2 call shadow is still open.
+- SPY topped at 736.41 (9:57), never clearing the PDL 736.75. It has chopped 734.70–736.38 since; stop 734.16 not hit.
+- 737C ≈ $1.16 (high $1.57; $2.10 half target not reached) → shadow −$24 open. Out by 11:00.
+- QQQ 667.86, holding above its ORB high 667.91 only barely.
+- **Scoreboard:** unchanged, 66 trades, −$155.02 (shadow only this week).
+- **ARMED (to 10:27, shadow only):**
+  - Manage the A2 call shadow: stop 734.16; half $2.10; out 11:00.
+  - A2 put window closes 10:15 (mark 732.98; SPY far from it).
+  - E/F: none while the shadow is open.
