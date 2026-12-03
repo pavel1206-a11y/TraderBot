@@ -9921,3 +9921,9 @@ Market data and analysis only, not investment advice.
 
 **12:42 check (replay 12:27–12:41).** Nothing fired. SPY is pinned at 739.46–740.00 on 43–73k (thin); now 739.57. QQQ 673.76. F range 738.85–740.00. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 12:57, shadow only):** the B pullback call as before. F call not armed (R/R ≈ 1.0 into 741.21).
+
+**12:57 check (replay 12:42–12:56).** Nothing fired. No pullback to 738.0–738.5. SPY nudged out of the 738.85–740.00 range: 12:40 close 740.01, 12:45 close 740.48 (117k), high 740.74. The F call wasn't armed (R/R ≈ 1.0 into R1 741.21). SPY 740.06; QQQ 674.65 (new high 675.47).
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:12, shadow only):**
+  - B pullback: a 5-min bar tags 739.3–739.8 (the old range top / VWAP side) and closes green on ≥ 1.0×. Stop 738.80. Target R1 741.21. R/R at 739.8 = 1.41/1.00 = 1.4 ✗ → **not armed**.
+  - WATCH: a close > 741.21 on ≥ 1.0× → re-score toward R2 743.55.
