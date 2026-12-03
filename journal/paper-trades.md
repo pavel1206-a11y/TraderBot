@@ -9815,3 +9815,16 @@ Market data and analysis only, not investment advice.
 - **Note:**
   - A2 range 736.75–739.27 (mid 738.01). The 9:46–9:48 call cross (with QQQ) ran +$2.05 to 741.32 by 9:56, so the call reached +32%. Then a full reversal to 737.60 by 10:19 hit the mid-based stop (−$92); the +50% target was never reached.
   - The rest of the day ranged 737–741 around VWAP. Two squeeze breakouts (12:25 up, 1:30 down) went unarmed by rule (R/R, VWAP slope); neither followed through more than ≈ $1.30.
+
+## 2026-12-03 (Thu)
+
+**Pre-market (8:36 ET).** **Shadow only today** (the week's loss budget left, $64, is below any premium).
+- **SPY** PDH **741.32** / PDL **736.75** (close 738.86). Pre 732.29, **below the PDL by $4.46**. Pre range 729.22–739.79: it sold off overnight to 729.2 and has bounced from 8:00.
+- **QQQ** PDH **669.61** / PDL **662.01** (close 666.26). Pre 661.15, **below the PDL by $0.86**. Pre range 656.56–670.71. There was a spike to 665.76 in the 8:00 bar (likely the 8:30 data).
+- **Pivots:**
+  - SPY: P 738.98; R1 741.21; R2 743.55; S1 736.64; S2 734.41.
+  - QQQ: P 665.96; R1 669.91; R2 673.56; S1 662.31; S2 658.36.
+- **SMAs (20/50):** SPY 735.71 / 755.25 (pre is below the 20); QQQ 660.39 / 701.41 (just above the 20).
+- **Bias: bearish.** Both are gapping under their PDLs and SPY is under its 20-SMA, but both are bouncing off the pre-market lows into the open. Watch for a PDL reclaim from below: a sweep-and-reverse up through 736.75 / 662.01 would flip it.
+- **Events:** not verified (the news feed is unavailable). Thursday usually has jobless claims at 8:30 (the pre-market spike fits), and the ISM services is often at 10:00 → event risk inside the A2 window.
+- **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15. Shadow only today.
