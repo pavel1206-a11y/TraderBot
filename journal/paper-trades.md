@@ -9927,3 +9927,8 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 1:12, shadow only):**
   - B pullback: a 5-min bar tags 739.3–739.8 (the old range top / VWAP side) and closes green on ≥ 1.0×. Stop 738.80. Target R1 741.21. R/R at 739.8 = 1.41/1.00 = 1.4 ✗ → **not armed**.
   - WATCH: a close > 741.21 on ≥ 1.0× → re-score toward R2 743.55.
+
+**1:12 check (replay 12:57–1:11).** Nothing fired. SPY was capped at 740.74 and is now 739.56 (range 739.40–740.74). QQQ 672.96, off its 675.47 high. Scoreboard unchanged, 66 trades, −$155.02.
+- **Squeeze (F):** 738.85–740.74 for the last 45 min ($1.89).
+- **ARMED (to 1:27, shadow only):** none; both sides have < 1.5R. Calls sit under R1 741.21; puts are above a rising VWAP (≈ 738.1).
+- **WATCH:** a close > 741.21, or a VWAP loss with VWAP turning down.
