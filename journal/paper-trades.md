@@ -9890,3 +9890,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:27, shadow only):**
   - E call: a 5-min close 739.56–739.86 (over the 739.56 high and the pivot) on ≥ 1.0×, with QQQ > 674.87. Stop 738.63 (the 11:05 bar low). Target R1 741.21. R/R at 739.86 = 1.35/1.23 = 1.1 ✗ → **not armed**.
   - E call pullback (B, VWAP/level hold): a 5-min bar that tags 737.5–738.0 and closes green over it on ≥ 1.0×. Stop 736.70. Target 741.21. R/R at 738.0 = 3.2/1.3 = 2.5 ✓.
+
+**11:27 check (replay 11:12–11:26).**
+- **B pullback call: not fired.** The 11:15 bar tagged 737.30 but closed red (737.81). The 11:20 bar tagged 737.68 and closed green at 738.84, but on 159k vs a ≈ 202k 10-bar average (**0.79×**, needs 1.0×). The 11:05 spike inflates the average.
+- SPY 738.84; QQQ 673.15. VWAP ≈ 736.8, rising.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 11:42, shadow only):**
+  - E call: a 5-min close 739.56–739.86 on ≥ 1.0×, QQQ > 674.87. Stop 738.40. Target R1 741.21. R/R at 739.86 = 1.35/1.46 → ✗, not armed.
+  - B pullback call: same as before (tag 737.5–738.0, green close on ≥ 1.0×). Stop 736.70. Target 741.21.
