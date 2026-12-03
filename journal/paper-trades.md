@@ -9898,3 +9898,6 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42, shadow only):**
   - E call: a 5-min close 739.56–739.86 on ≥ 1.0×, QQQ > 674.87. Stop 738.40. Target R1 741.21. R/R at 739.86 = 1.35/1.46 → ✗, not armed.
   - B pullback call: same as before (tag 737.5–738.0, green close on ≥ 1.0×). Stop 736.70. Target 741.21.
+
+**11:42 check (replay 11:27–11:41).** Nothing fired. SPY 738.32–739.24, now 738.75 (no pullback to 737.5–738.0, no close > 739.56). QQQ 673.10. Pausing under the 739.56 high. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 11:57, shadow only):** the B pullback call as before (tag 737.5–738.0, green close on ≥ 1.0×; stop 736.70; target 741.21). Breakout call not armed (R/R).
