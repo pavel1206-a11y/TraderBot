@@ -9918,3 +9918,6 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:42, shadow only):**
   - B pullback as before (tag 738.0–738.5, green close on ≥ 1.0×; stop 737.30; target 741.21).
   - F call: a close 740.00–740.30 on ≥ 1.0×, QQQ > 674.58. Stop 739.42 (mid). Target 741.21. R/R at 740.30 = 0.91/0.88 → ✗, not armed.
+
+**12:42 check (replay 12:27–12:41).** Nothing fired. SPY is pinned at 739.46–740.00 on 43–73k (thin); now 739.57. QQQ 673.76. F range 738.85–740.00. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:57, shadow only):** the B pullback call as before. F call not armed (R/R ≈ 1.0 into 741.21).
