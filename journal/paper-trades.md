@@ -9872,3 +9872,13 @@ Market data and analysis only, not investment advice.
 - QQQ 668.99 (high 670.59).
 - **Scoreboard:** unchanged, 66 trades, −$155.02.
 - **ARMED (to 10:57, shadow only):** manage the A2 call shadow; exit at the 10:55–11:00 bid if nothing hits.
+
+**10:57 check (replay 10:42–10:57): A2 call shadow CLOSED at the time stop.**
+- It went out on the 10:55 bar: 737C ≈ $1.28 (bar 1.23–1.45; SPY 736.59) → **shadow −$12**.
+- Stop 734.16 never hit; the half target $2.10 never reached (high $1.69). It chopped under the PDL for an hour.
+- SPY 736.46; QQQ 670.33, **above its PDH 669.61** (QQQ leading again; SPY still under its PDL 736.75).
+- **Scoreboard:** unchanged, 66 trades, −$155.02. A2 shadows since 11/17: 14, ≈ −$45.
+- **ARMED (to 11:12, shadow only):**
+  - E call: a SPY close > 737.23 (day high) has the pivot 738.98 overhead → R/R < 1.5 → not armed.
+  - WATCH: a 5-min close > 739.28 (over the pivot) on ≥ 1.0× with QQQ > 670.71 → re-score toward R1 741.21.
+  - Puts: none (QQQ above its PDH, SPY above VWAP ≈ 735.6).
