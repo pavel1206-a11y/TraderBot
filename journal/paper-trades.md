@@ -9882,3 +9882,11 @@ Market data and analysis only, not investment advice.
   - E call: a SPY close > 737.23 (day high) has the pivot 738.98 overhead → R/R < 1.5 → not armed.
   - WATCH: a 5-min close > 739.28 (over the pivot) on ≥ 1.0× with QQQ > 670.71 → re-score toward R1 741.21.
   - Puts: none (QQQ above its PDH, SPY above VWAP ≈ 735.6).
+
+**11:12 check (replay 10:57–11:11).** The WATCH line (close > 739.28) wasn't met: 11:05 close 738.99, high 739.56.
+- SPY ripped +$2.2 in the 11:00 bar (736.72 → 738.68, 282k) through the PDL 736.75 and up to the pivot. The 11:05 bar was 504k (≈ 2.6×), closing 738.99.
+- QQQ 674.02 (high 674.87), well over its PDH and at R1 674.18: a trend leg. VWAP ≈ 736.3, rising.
+- **Scoreboard:** unchanged, 66 trades, −$155.02 (shadow only).
+- **ARMED (to 11:27, shadow only):**
+  - E call: a 5-min close 739.56–739.86 (over the 739.56 high and the pivot) on ≥ 1.0×, with QQQ > 674.87. Stop 738.63 (the 11:05 bar low). Target R1 741.21. R/R at 739.86 = 1.35/1.23 = 1.1 ✗ → **not armed**.
+  - E call pullback (B, VWAP/level hold): a 5-min bar that tags 737.5–738.0 and closes green over it on ≥ 1.0×. Stop 736.70. Target 741.21. R/R at 738.0 = 3.2/1.3 = 2.5 ✓.
