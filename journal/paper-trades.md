@@ -9828,3 +9828,14 @@ Market data and analysis only, not investment advice.
 - **Bias: bearish.** Both are gapping under their PDLs and SPY is under its 20-SMA, but both are bouncing off the pre-market lows into the open. Watch for a PDL reclaim from below: a sweep-and-reverse up through 736.75 / 662.01 would flip it.
 - **Events:** not verified (the news feed is unavailable). Thursday usually has jobless claims at 8:30 (the pre-market spike fits), and the ISM services is often at 10:00 → event risk inside the A2 window.
 - **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15. Shadow only today.
+
+**9:42 check (opening range forming, 9:30–9:39).** Both are bouncing off the gap-down open.
+- **Ranges so far:**
+  - SPY 732.98–735.13 (mid ≈ 734.06), now 734.71; still under its PDL 736.75.
+  - QQQ 663.42–667.15, now 666.73. It has **reclaimed** its PDL 662.01 (opened above it), so QQQ is leading.
+- **WATCH / ARMED for 9:45–10:12 (shadow only; final marks at 9:45):**
+  - A2 call: a 1-min close above the 9:30–9:45 high plus a hold. The PDL 736.75 is the next level overhead.
+  - A2 put: a 1-min close below the low plus a hold.
+  - A2 swoop: a visible poke (≥ $0.05) past a mark that closes back inside → the other way; stop the wick ∓ $0.10.
+  - $1.25–1.75; cross stop the mid ∓ $0.10; half at +50%; out by 11:00.
+  - Possible 10:00 ISM services: no entries on the 9:59–10:01 bars.
