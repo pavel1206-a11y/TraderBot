@@ -9932,3 +9932,9 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** 738.85–740.74 for the last 45 min ($1.89).
 - **ARMED (to 1:27, shadow only):** none; both sides have < 1.5R. Calls sit under R1 741.21; puts are above a rising VWAP (≈ 738.1).
 - **WATCH:** a close > 741.21, or a VWAP loss with VWAP turning down.
+
+**1:27 check (replay 1:12–1:26).** Nothing armed, nothing fired. The 1:15 bar broke under the 738.85 range low (close 738.27, 122k ≈ 1.2×), but the F put was blocked by a rising VWAP. Low 737.83; now 738.58, right at VWAP (≈ 738.2, flattening). QQQ 672.28 (low 670.95).
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:42, shadow only):**
+  - E put: a 5-min close 737.53–737.83 (under the 1:20 low) on ≥ 1.0×, with VWAP flat or falling and QQQ < 670.95. Stop 738.70. Target 735.54 (the ORB high). R/R at 737.53 = 1.99/1.17 = 1.7 ✓.
+  - Calls: none (under 741.21, < 1.5R).
