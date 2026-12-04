@@ -10066,3 +10066,6 @@ Market data and analysis only, not investment advice.
 
 **1:42 check (replay 1:27–1:41).** The B put didn't fire. The 1:25 bar (tag 729.13, red close 728.74) was on 0.91× with QQQ 655.88 above 655.5. The 1:30 bar (tag 729.50, red close 728.63) was only 67k. SPY 729.06 is chopping at 727.93–729.50; QQQ 656.48. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 1:57, shadow only):** B put as before (tag 729.0–729.6, red close on ≥ 1.0×, QQQ < 655.5; stop 730.10; target 726.5).
+
+**1:57 check (replay 1:42–1:56).** The B put didn't fire: red closes at 1:40 and 1:50 tagged 729.29, but on 51–81k (well under 1.0×), and QQQ stayed > 655.5. SPY 728.61 is in a tight 728.30–729.29 drift. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 2:12; last list, shadow only):** B put as before.
