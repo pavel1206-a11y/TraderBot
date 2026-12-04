@@ -10043,3 +10043,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:57, shadow only):**
   - B put (pullback): a 5-min bar tags 730.0–730.4 and closes red on ≥ 1.0×, with QQQ < 657.0. Stop 731.00. Target 728.0. R/R at 730.0 = 2.0/1.0 = 2.0 ✓.
   - E put on a new low < 728.92: no level below for a target → not armed.
+
+**12:57 check (replay 12:42–12:56): B put FIRED → SHADOW (armed, replayed).**
+- **Signal:** the 12:40 bar tagged 730.13 but closed green → no. The 12:45 bar tagged 730.12 and closed red (729.71) on 163k (≈ 1.6× a ≈ 104k average), with QQQ 656.00 < 657.0 → **fired**.
+- **Shadow:** 729P @ $1.06 (close 1.04 + $0.02). Stop SPY 731.00. Target SPY 728.0. Half at $1.59 (+50%).
+- **Now:** SPY 729.62 (12:50 high 730.31, the stop held); 729P ≈ $1.06 → flat, open.
+- Day low 728.63 (12:40), a new low. QQQ 656.12. VWAP ≈ 730.6, falling.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:12, shadow only):** manage the B put shadow (stop 731.00; half $1.59; target 728.0; trail one 5-min bar after half).
