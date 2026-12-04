@@ -10035,3 +10035,6 @@ Market data and analysis only, not investment advice.
 
 **12:12 check (replay 11:57–12:11).** Nothing fired. The 11:55 bar poked to 732.79 (closed 732.23) and faded; SPY is 731.37 now. QQQ 658.25. No close > 733.10. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 12:27, shadow only):** none. WATCH as before: a close > 733.10, or < 729.35 with VWAP down.
+
+**12:27 check (replay 12:12–12:26).** Nothing fired. SPY 731.36 is pinned at 730.69–732.30 on 59–90k (thin); QQQ 658.26. Squeeze 730.67–732.79 since 11:35 ($2.12). Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:42, shadow only):** none (calls cap at the PDL 732.98; puts are above a flat VWAP ≈ 731.2). WATCH: a close > 733.10 or < 730.37 on ≥ 1.0×.
