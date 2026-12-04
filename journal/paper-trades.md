@@ -10006,3 +10006,8 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:27, shadow only):**
   - B put (VWAP pullback): a 5-min bar tags 732.0–732.6 and closes red under VWAP on ≥ 1.0×, with QQQ < 657.0. Stop 733.60. Target 729.0. R/R at 732.0 = 3.0/1.6 = 1.9 ✓.
   - E put (a new low < 728.92): R/R < 1.5 with no clear target below (725 round) → not armed.
+
+**10:27 check (replay 10:12–10:26).** The B put didn't fire: the bounce topped at 732.15 (10:15 bar) but closed green at 731.32, and the 10:20 bar's high of 731.74 never reached 732.0. SPY 729.87 is rolling back down; QQQ 654.60. VWAP ≈ 731.9, falling. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 10:42, shadow only):**
+  - B put: a 5-min bar tags 731.2–731.9 (VWAP) and closes red on ≥ 1.0×, with QQQ < 656.0. Stop 732.30. Target 729.0. R/R at 731.2 = 2.2/1.1 = 2.0 ✓.
+  - E put on a new low < 728.92: not armed (no target / R/R).
