@@ -10020,3 +10020,6 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:12, shadow only):**
   - F put: a 5-min close 729.05–729.35 on ≥ 1.0×, with QQQ < 654.0 and VWAP falling. Stop 730.60 (mid). Target 726.0. R/R at 729.05 = 3.05/1.55 = 2.0 ✓.
   - F call: a close 731.85–732.15 → VWAP flat; target the PDL 732.98 area → R/R < 1.5 → not armed.
+
+**11:12 check (replay 10:57–11:11).** The F put didn't fire (lows 729.77–729.92, no close < 729.35). SPY 730.38 is pinned at 729.35–731.85 (squeeze, 45+ min); QQQ 656.30. VWAP ≈ 731.0, flat. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 11:27, shadow only):** F put as before (a 5-min close 729.05–729.35 on ≥ 1.0×, QQQ < 654.0, VWAP falling; stop 730.60; target 726.0). F call not armed.
