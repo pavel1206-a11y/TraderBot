@@ -9959,3 +9959,16 @@ Market data and analysis only, not investment advice.
   - A2 range 732.98–735.54 (mid 734.26), on a gap-down under the PDL. The call cross at 9:55–9:56 (QQQ confirmed) went nowhere for an hour: high $1.69 (+21%), timed out at −$12.
   - The real move came at 11:00–11:05 (+$4.8 to 739.56), right after A2's 11:00 exit.
   - Then a slow grind to 740.74 and a fade to 737.4. Every breakout ran into a pivot level inside 1.5R.
+
+## 2026-12-04 (Fri)
+
+**Pre-market (8:36 ET).** **Shadow only today** (the week's loss budget left, $64, is below any premium). The weekly review comes at EOD.
+- **SPY** PDH **740.74** / PDL **732.98** (close 739.18). Pre 735.85, **between** (−$4.89 under the PDH, +$2.87 over the PDL). Pre range 731.43–736.19.
+- **QQQ** PDH **675.47** / PDL **663.42** (close 672.16). Pre 661.69, **below the PDL by $1.73** (−1.6%; much weaker than SPY at −0.45%). Pre range 654.83–662.04; an isolated print at 672.66 is ignored.
+- **Pivots:**
+  - SPY: P 737.63; R1 742.28; R2 745.39; S1 734.53; S2 729.88.
+  - QQQ: P 670.35; R1 677.28; R2 682.40; S1 665.23; S2 658.30.
+- **SMAs (20/50):** SPY 734.33 / 754.68; QQQ 659.40 / 703.03. Both are over the 20; QQQ is close to it.
+- **Bias: bearish lean, split.** Tech is leading lower (QQQ under its PDL) while SPY holds inside its range. Watch SPY 732.98 and QQQ's reclaim of 663.42.
+- **Events:** not verified (news feed unavailable). The first Friday of the month is usually the jobs report at 8:30, likely already out. The rally into 8:30 fits that.
+- **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15. Shadow only.
