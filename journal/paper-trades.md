@@ -10038,3 +10038,8 @@ Market data and analysis only, not investment advice.
 
 **12:27 check (replay 12:12–12:26).** Nothing fired. SPY 731.36 is pinned at 730.69–732.30 on 59–90k (thin); QQQ 658.26. Squeeze 730.67–732.79 since 11:35 ($2.12). Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 12:42, shadow only):** none (calls cap at the PDL 732.98; puts are above a flat VWAP ≈ 731.2). WATCH: a close > 733.10 or < 730.37 on ≥ 1.0×.
+
+**12:42 check (replay 12:27–12:41).** The squeeze broke **down**: 12:30 close 730.38 (just above the 730.37 watch), then the 12:35 bar went 730.35 → 729.11 on 152k (≈ 1.5×). That close was $1.26 past the edge, beyond any band → no chase (it was a WATCH line, not armed). QQQ 655.47. SPY 729.11, near the 728.92 day low. VWAP ≈ 731.0, turning down. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:57, shadow only):**
+  - B put (pullback): a 5-min bar tags 730.0–730.4 and closes red on ≥ 1.0×, with QQQ < 657.0. Stop 731.00. Target 728.0. R/R at 730.0 = 2.0/1.0 = 2.0 ✓.
+  - E put on a new low < 728.92: no level below for a target → not armed.
