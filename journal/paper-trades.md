@@ -10029,3 +10029,6 @@ Market data and analysis only, not investment advice.
 
 **11:42 check (replay 11:27–11:41).** Nothing fired. SPY 731.80 (high 732.09) is pressing the squeeze top 731.85 but hasn't closed through it. QQQ 658.92 keeps grinding up. VWAP ≈ 731.0, now turning up. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 11:57, shadow only):** F call not armed (R/R into the PDL 732.98 < 1.5). WATCH: a close > 733.10 (back over the PDL) on ≥ 1.0× → re-score toward the pivot 737.63. F put off (VWAP rising).
+
+**11:57 check (replay 11:42–11:56).** Nothing fired. SPY 731.71 (730.67–731.98), capped under 732.1 on fading volume (78–136k). QQQ 659.24. Squeeze 729.35–732.09. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:12, shadow only):** none. WATCH: a close > 733.10 on ≥ 1.0× (calls toward the pivot 737.63), or < 729.35 with VWAP down (puts).
