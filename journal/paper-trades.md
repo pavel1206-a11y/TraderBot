@@ -9999,3 +9999,10 @@ Market data and analysis only, not investment advice.
   - A2 call: a 1-min close > 736.20 + hold (QQQ > 663.90).
   - A2 put: used (one per direction).
   - E/F: none yet; it's chop around the PDL.
+
+**10:12 check (replay 9:57–10:12).** The A2 call didn't fire. SPY sold off again: 733.6 → **728.92** (10:08), through S2 729.88; QQQ low 653.66. SPY 730.60 now. VWAP ≈ 732.4, falling. A trend-down day.
+- **Lesson (A2 put shadow):** the 9:48 put's rest was stopped at entry on the 9:51 bounce. Held, it would have run to 728.92 (+$3.2 SPY). The move-stop-to-entry-after-half rule cost the runner. Noted for the A2 exit replay.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 10:27, shadow only):**
+  - B put (VWAP pullback): a 5-min bar tags 732.0–732.6 and closes red under VWAP on ≥ 1.0×, with QQQ < 657.0. Stop 733.60. Target 729.0. R/R at 732.0 = 3.0/1.6 = 1.9 ✓.
+  - E put (a new low < 728.92): R/R < 1.5 with no clear target below (725 round) → not armed.
