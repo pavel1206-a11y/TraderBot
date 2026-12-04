@@ -9983,3 +9983,19 @@ Market data and analysis only, not investment advice.
   - A2 call: a close above the high plus a hold.
   - A2 swoop: a visible poke (≥ $0.05) past a mark that closes back inside → the other way; a sweep of the PDL that reverses counts.
   - $1.25–1.75; cross stop the mid ∓ $0.10; half +50%; out by 11:00.
+
+**9:57 check (replay 9:42–9:57, 1-min bars).**
+- **Final A2 marks (9:30–9:45):** SPY 733.16–736.20 (mid 734.68); QQQ 659.93–663.90.
+- **9:45 SPY swoop call: NOT taken.** The 9:45 bar poked to 732.90 (−$0.26 under the low) and closed back inside at 733.26, but QQQ closed *outside* its low on the same bar (659.52 < 659.93). The joint read conflicts → no swoop. (It would have been stopped at 9:47 at 732.09.)
+- **A2 put cross → SHADOW (week budget $64): CLOSED ≈ +$40.**
+  - Signal: SPY 9:47 close 732.31 < 733.16, 9:48 close 732.15 holds, also under the PDL 732.98. QQQ under its low since 9:45.
+  - Entry: **730P @ $1.57** (9:48 close 1.55 + $0.02). Stop SPY 734.78 (mid + $0.10).
+  - Half at **$2.36** (+50%) hit in the 9:50 bar (730P high 2.42; SPY low 730.47) → +$39.50 on the half. The stop moved to entry (SPY 732.15).
+  - The 9:51 bar reversed to 732.85 → the rest came off ≈ $1.57 (flat).
+  - **Shadow ≈ +$40.** First +50% hit for an A2 trade (counted or shadow) since 11/25.
+- SPY 733.57 now, back above the PDL; QQQ 660.53.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. A2 shadows since 11/17: 15, ≈ −$5.
+- **ARMED (to 10:12, shadow only):**
+  - A2 call: a 1-min close > 736.20 + hold (QQQ > 663.90).
+  - A2 put: used (one per direction).
+  - E/F: none yet; it's chop around the PDL.
