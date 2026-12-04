@@ -10026,3 +10026,6 @@ Market data and analysis only, not investment advice.
 
 **11:27 check (replay 11:12–11:26).** The F put didn't fire. SPY firmed to 730.96 (range 729.77–731.43); QQQ is recovering (657.82, a higher-low grind). VWAP ≈ 730.9, flat. The squeeze is still 729.35–731.85. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 11:42, shadow only):** F put as before. F call: a close 731.85–732.15 on ≥ 1.0×, QQQ > 658.4; stop 730.60; target the PDL 732.98 → R/R at 732.15 = 0.83/1.55 ✗, not armed.
+
+**11:42 check (replay 11:27–11:41).** Nothing fired. SPY 731.80 (high 732.09) is pressing the squeeze top 731.85 but hasn't closed through it. QQQ 658.92 keeps grinding up. VWAP ≈ 731.0, now turning up. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 11:57, shadow only):** F call not armed (R/R into the PDL 732.98 < 1.5). WATCH: a close > 733.10 (back over the PDL) on ≥ 1.0× → re-score toward the pivot 737.63. F put off (VWAP rising).
