@@ -10051,3 +10051,12 @@ Market data and analysis only, not investment advice.
 - Day low 728.63 (12:40), a new low. QQQ 656.12. VWAP ≈ 730.6, falling.
 - **Scoreboard:** unchanged, 66 trades, −$155.02.
 - **ARMED (to 1:12, shadow only):** manage the B put shadow (stop 731.00; half $1.59; target 728.0; trail one 5-min bar after half).
+
+**1:12 check (replay 12:57–1:11): B put shadow CLOSED ≈ +$72.**
+- **Half:** at **$1.59** (+50%) in the 1:00 bar (729P high 1.94; SPY 729.33 → 728.11) → +$26.50. The stop moved to entry, then trailed to the 1:00 bar high (729.33).
+- **Rest:** the 728.0 target was hit in the 1:05 bar (low 727.45). 729P ≈ $1.98 there (bar 1.62–2.37, close 1.93 at 728.15) → +$46.
+- **Shadow ≈ +$72.** It worked as designed: a pullback to a falling VWAP on volume, with QQQ confirming.
+- SPY 728.15, new day low 727.45; QQQ 654.28 (low 653.57). A trend-down day.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Shadows this week: F +$21, A2 −$12, A2 +$40, B +$72.
+- **ARMED (to 1:27, shadow only):**
+  - B put: a 5-min bar tags 729.0–729.5 (VWAP ≈ 729.9, falling) and closes red on ≥ 1.0×, with QQQ < 655.5. Stop 730.00. Target 726.5. R/R at 729.0 = 2.5/1.0 = 2.5 ✓.
