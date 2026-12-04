@@ -10071,3 +10071,5 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 2:12; last list, shadow only):** B put as before.
 
 **2:12 check (replay 1:57–2:11).** The B put didn't fire (no red close in the zone; the 2:05 bar tagged 729.40 but closed green at 729.21). SPY 729.21; QQQ 656.61. Scoreboard unchanged, 66 trades, −$155.02. No ARMED list after 2:15; no entries after 2:30. EOD + weekly review at 3:47.
+
+**2:27 check.** No lines were armed after 2:15; the entry cutoff is 2:30. SPY 729.07 (−1.4%), QQQ 656.86 (−2.3%). Flat; scoreboard unchanged at 66 trades, −$155.02. EOD and weekly review at 3:47.
