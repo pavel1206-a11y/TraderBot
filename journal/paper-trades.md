@@ -10032,3 +10032,6 @@ Market data and analysis only, not investment advice.
 
 **11:57 check (replay 11:42–11:56).** Nothing fired. SPY 731.71 (730.67–731.98), capped under 732.1 on fading volume (78–136k). QQQ 659.24. Squeeze 729.35–732.09. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 12:12, shadow only):** none. WATCH: a close > 733.10 on ≥ 1.0× (calls toward the pivot 737.63), or < 729.35 with VWAP down (puts).
+
+**12:12 check (replay 11:57–12:11).** Nothing fired. The 11:55 bar poked to 732.79 (closed 732.23) and faded; SPY is 731.37 now. QQQ 658.25. No close > 733.10. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:27, shadow only):** none. WATCH as before: a close > 733.10, or < 729.35 with VWAP down.
