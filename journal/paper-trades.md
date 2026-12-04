@@ -10014,3 +10014,9 @@ Market data and analysis only, not investment advice.
 
 **10:42 check (replay 10:27–10:41).** The B put didn't fire (highs 730.38 / 730.96 / 731.02, under the 731.2 zone). SPY 730.69 is basing at 729.35–731.02; QQQ 655.80. VWAP ≈ 731.6, falling. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 10:57, shadow only):** B put: a 5-min bar tags 731.0–731.6 and closes red on ≥ 1.0×, QQQ < 656.0. Stop 732.10. Target 729.0. R/R at 731.0 = 2.0/1.1 = 1.8 ✓.
+
+**10:57 check (replay 10:42–10:56).** The B put didn't fire. The 10:45 bar tagged 731.41 and closed red (730.12), with QQQ < 656, but on 167k vs a ≈ 277k 10-bar average (**0.60×**). The morning's high-volume bars inflate the average. SPY 731.13 is chopping at 729.6–731.9; QQQ 656.48. VWAP ≈ 731.4, flattening. Scoreboard unchanged, 66 trades, −$155.02.
+- **Squeeze (F):** forming at 729.35–731.85 since 10:20 ($2.50, right at the limit); 45 min at 11:05.
+- **ARMED (to 11:12, shadow only):**
+  - F put: a 5-min close 729.05–729.35 on ≥ 1.0×, with QQQ < 654.0 and VWAP falling. Stop 730.60 (mid). Target 726.0. R/R at 729.05 = 3.05/1.55 = 2.0 ✓.
+  - F call: a close 731.85–732.15 → VWAP flat; target the PDL 732.98 area → R/R < 1.5 → not armed.
