@@ -10060,3 +10060,6 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** unchanged, 66 trades, −$155.02. Shadows this week: F +$21, A2 −$12, A2 +$40, B +$72.
 - **ARMED (to 1:27, shadow only):**
   - B put: a 5-min bar tags 729.0–729.5 (VWAP ≈ 729.9, falling) and closes red on ≥ 1.0×, with QQQ < 655.5. Stop 730.00. Target 726.5. R/R at 729.0 = 2.5/1.0 = 2.5 ✓.
+
+**1:27 check (replay 1:12–1:26).** The B put didn't fire. The 1:20 bar tagged 729.42 but closed green (729.02), and QQQ rose to 655.91 (above 655.5). SPY 729.02 is bouncing off 727.45; QQQ 655.91. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:42, shadow only):** B put as before (a 5-min bar tags 729.0–729.6 and closes red on ≥ 1.0×, QQQ < 655.5; stop 730.10; target 726.5).
