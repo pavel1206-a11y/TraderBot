@@ -9972,3 +9972,14 @@ Market data and analysis only, not investment advice.
 - **Bias: bearish lean, split.** Tech is leading lower (QQQ under its PDL) while SPY holds inside its range. Watch SPY 732.98 and QQQ's reclaim of 663.42.
 - **Events:** not verified (news feed unavailable). The first Friday of the month is usually the jobs report at 8:30, likely already out. The rally into 8:30 fits that.
 - **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15. Shadow only.
+
+**9:42 check (opening range forming, 9:30–9:39).** A wide whipsaw open.
+- **Ranges so far:**
+  - SPY 733.16–736.20 (mid ≈ 734.68), now 733.88, near the low.
+  - QQQ 660.08–663.90, now 660.45. It poked to its PDL 663.42 and was rejected.
+- SPY PDL 732.98 sits just under the range.
+- **WATCH / ARMED for 9:45–10:12 (shadow only; final marks at 9:45):**
+  - A2 put: a 1-min close below the 9:30–9:45 low plus a hold. That would also break the PDL 732.98 → S2 729.88 below.
+  - A2 call: a close above the high plus a hold.
+  - A2 swoop: a visible poke (≥ $0.05) past a mark that closes back inside → the other way; a sweep of the PDL that reverses counts.
+  - $1.25–1.75; cross stop the mid ∓ $0.10; half +50%; out by 11:00.
