@@ -490,3 +490,11 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:38–11:05 | +$4.8 (734.76 → 739.56) | The 11:00 bar ran through the PDL 736.75 (282k), then 504k (≈ 2.6×) to the pivot; QQQ led through its PDH | A2 (still in) / E call | The A2 call shadow was timed out at 10:55, minutes before the run (the 11:00 time stop). The E call watch needed a close > 739.28; the best close was 738.99. No E line on the PDL break (pivot 738.98 inside 1.5R). |
 | 1:00–1:40 | −$3.4 (740.74 → 737.38) | A fade from the 740.74 high; the 1:15 break of the 738.85 range at 1.2×; QQQ lost 670.95 | F put / E put | F put blocked by a rising VWAP. The E put (armed at 1:27) missed: the 1:40 close was 737.925 vs the 737.83 band top ($0.10), on 2.3×. |
 
+
+### 2026-12-04
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:51–10:08 | −$4.7 (733.60 → 728.92) | The A2 put cross under the 733.16 low and the PDL 732.98 at 9:47–9:48; QQQ under its low since 9:45 | A2 put | **Caught as a shadow** (week budget): half at +50% in the 9:50 bar (+$40). The runner was stopped at entry on the 9:51 bounce, then the leg ran on $3.2 more. That's the A2 exit rule (stop to entry after the half), for the exit replay. |
+| 12:30–1:05 | −$3.0 (730.40 → 727.45) | The 12:35 break of the 729.35–732.79 squeeze at ≈ 1.5×; VWAP turning down; QQQ under 656 | F put → B put | F: the 12:35 close was $1.26 past the edge, beyond any band → no chase (and only a WATCH line). **B caught the next leg as a shadow** (12:45 pullback to VWAP, +$72). |
+| 2:55–3:25 (after cutoff) | −$3.7 (729.37 → 725.67) | Late-day selling on 2–4× volume | none | After the 2:30 0DTE entry cutoff (CLAUDE.md). Not a miss under the rules; noted only. |

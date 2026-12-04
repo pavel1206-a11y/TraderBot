@@ -230,3 +230,10 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **A2 11:00 time stop:** today the shadow call was right in direction, but the move came at 11:00–11:05, just after the exit. One day; I'll check in the A2 exit replay (proposed 12/2) whether "out by 11:00" vs "out by 11:30 if above entry" changes results. Owner's rule, so a proposal only.
 - **Pivot levels as R/R blockers:** the R/R filter blocked three call lines (pivot 738.98, R1 741.21). The 11:00 move went *through* the pivot without stopping, the R1 cap held (high 740.74). Mixed; keep.
 - **E close band (put):** missed by $0.10 on a 2.3× bar that then bounced; the band did its job. Keep.
+
+### 2026-12-04 EOD + weekly observations (no changes)
+- **A2:** the put cross shadow hit +50% in 2 minutes (+$40). The runner was stopped at entry on a 1-bar bounce, then the leg ran $3.2 further. That's the third straight day the A2 exit, not the entry, decided the outcome (12/2 reversed before +50%; 12/3 the time stop came before the move; 12/4 the runner was stopped at entry). **The A2 exit replay, promised for today, was not run.** It's the first job next week, before the 12/9 review. The exit is the owner's rule, so the result goes to the owner as a proposal.
+- **Swoop QQQ-conflict check:** it skipped a swoop that would have been stopped in 2 minutes. Swoop record 2W/4L (counted + shadow, excluding 2 skips).
+- **B:** one signal this week, +$72 shadow, on a trend day (pullback to a falling VWAP on 1.6×, QQQ confirming). Keep.
+- **Change 8 (E/F extended band at 1.0×):** no qualifying extended-band entry this week. Near-miss volume bars (0.89–0.97×) go into the 12/9 review. Status: open, review 12/9.
+- **Change 7 (A2 half + trail):** this week 1 for / 2 against / 2 neutral (running ≈ 3 / 3 / 6). Still inconclusive; it feeds into the exit replay.

@@ -10075,3 +10075,56 @@ Market data and analysis only, not investment advice.
 **2:27 check.** No lines were armed after 2:15; the entry cutoff is 2:30. SPY 729.07 (−1.4%), QQQ 656.86 (−2.3%). Flat; scoreboard unchanged at 66 trades, −$155.02. EOD and weekly review at 3:47.
 
 **2:42 check.** Past the 2:30 entry cutoff, so no new entries and no ARMED list. SPY 729.69 (−1.3%), QQQ 657.66 (−2.2%), a small bounce off the lows. Flat; scoreboard unchanged at 66 trades, −$155.02. EOD and weekly review at 3:47.
+
+**3:47 EOD (2026-12-04).** **No counted trades** (week budget $64 → shadow only).
+- **Shadows:**
+  - A2 put cross: 730P @ $1.57 (9:48); half at $2.36 (9:50); the rest stopped at entry on the 9:51 bounce → **≈ +$40**.
+  - B put (armed, replayed): 729P @ $1.06 (12:45); half at $1.59 (1:00); the rest at the 728.0 target (1:05) ≈ $1.98 → **≈ +$72**.
+  - No open positions.
+- **Day $0**; **week −$186** (4 counted, 0W/4L).
+- **Scoreboard:** **66 trades, 30W/36L, −$155.02.**
+  - A2 counted: 6, 0W/6L, −$315.
+  - A2 shadows since 11/17: 15, ≈ −$5.
+  - Other shadows this week: F +$21, B +$72.
+- **Note:**
+  - A2 range 733.16–736.20 (mid 734.68), right on the PDL 732.98. The 9:45 swoop call was skipped (QQQ closed outside its low, a conflict); held, it would have been stopped at 9:47. The put cross at 9:47–9:48 under the PDL (QQQ confirmed) hit +50% in 2 minutes.
+  - The runner was stopped at entry on the 9:51 bounce, then the leg ran on to 728.92 (10:08). Stop-to-entry after the half cost about $3 of SPY move.
+  - Midday: a 729.35–732.79 squeeze broke down at 12:35 (past the band, no chase). The B pullback to a falling VWAP at 12:45 caught the next leg to 727.45.
+  - After the 2:30 cutoff, another leg: 729.37 → 725.67 (2:55–3:25). Close ≈ 728.15 (−1.5%); QQQ −2.2%. A trend-down day led by tech.
+
+## Weekly review: 2026-11-30 to 12-04 (playbook section 8)
+- **Counted trades: 4, 0W/4L, −$186.**
+  - #64 A2 swoop call −$41.
+  - #65 E call −$42.
+  - #66 A2 swoop put −$11.
+  - #67 A2 call cross −$92.
+  - The weekly budget ($250) was down to $64 by Wednesday → shadow only Wed–Fri.
+- **Shadows: 6, ≈ −$34.** A2 put −$65 (11/30), A2 call −$90 (12/1), F call +$21 (12/2), A2 call −$12 (12/3), A2 put +$40 (12/4), B put +$72 (12/4).
+- **What worked:**
+  - **B (VWAP pullback) on a trend day:** +$72 on its only signal.
+  - **F with the R/R and VWAP-slope filters:** +$21. The filters blocked 3 breakouts that stalled within ≈ $1.30.
+  - **The A2 put cross on 12/4,** with QQQ confirming and the PDL breaking at the same time.
+  - **QQQ-conflict skip on the 12/4 swoop:** it would have been stopped in 2 minutes.
+- **What didn't:**
+  - **A2 swoops:** 0W/2L counted this week. The swoop record is 2W/4L (11/18 W, 11/25 W, 11/27 L, 11/30 L, 12/1 L, 12/2 skipped, 12/4 skipped).
+  - **A2 crosses that reverse before +50%:** #67 (12/2) and the 12/3 shadow (time stop, then the move came at 11:00).
+  - **A2 runners:** the 12/4 runner was stopped at entry just before the leg extended.
+  - **E:** #65 was stopped on a fade (1 signal).
+- **Changelog entries this week (no playbook changes made):**
+  - **Change 8** (E/F extended band at 1.0×, from 11/25): **0 qualifying extended-band entries this week.** Near-misses on the volume bar: 0.97× (11/30, +$3.8 after), 0.89× and 0.90× (12/1). The 12/3 E put missed the band by $0.10 on 2.3× and then bounced (the band was right). **Review 12/9.**
+  - **Change 7** (A2 half at +50% + trail, out by 11:00): this week 1 for (12/4: the half banked +$40; a stop-to-entry without the half would have made $0), 2 against-ish (12/2: never reached +50%; 12/3: the time stop came before the move), 2 neutral (stopped before +50%). Running tally about 3 for / 3 against / 6 neutral.
+  - **Observations logged:** the swoop minimum poke of $0.05 (12/1), the 10:00 event filter (12/1), the A2 exit replay (12/2), the later time stop (12/3), R/R measured at the band's far edge when arming (11/30, process).
+- **Owed and not done:** I said on 12/2 that I would run the **A2 exit replay** (+30% first scale / stop to entry at +25% / out by 11:30 if above entry) on the 8-month A2 data before today's review. **It has not been run.** First job next week, before the 12/9 review.
+
+**Graduation check (CLAUDE.md):**
+- At least 10 paper trades ✓ (66).
+- A-grade trades profitable ✗. A2 (the primary A-grade setup) counted 0W/6L, −$315; shadows ≈ −$5 over 15. Retired ORB A-grade 0W/2L.
+- **Not passed:** keep paper trading and fix the playbook first (CLAUDE.md).
+- **Owner decisions still open:**
+  1. The swoop stop (wick − $0.10 in use), and whether to add the $0.05 minimum poke.
+  2. Pausing A2 swoops (2W/4L) or a swoops-only trial (the backtest supports swoops; live results don't so far).
+  3. The A2 exit change once the replay is run (+30% first scale, or stop to entry at +25%, or a later time stop).
+  4. A 10:00 event filter for A2.
+  5. Rescoring graduation on A2 alone vs all A-grade.
+  6. Whether to pause A2 while the exit replay is pending.
+- **Next week:** the weekly budget resets Monday ($250); the daily budget is $175. Reviews due 12/9: change 8 and A2 at the new size/window.
