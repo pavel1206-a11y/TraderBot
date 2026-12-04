@@ -10063,3 +10063,6 @@ Market data and analysis only, not investment advice.
 
 **1:27 check (replay 1:12–1:26).** The B put didn't fire. The 1:20 bar tagged 729.42 but closed green (729.02), and QQQ rose to 655.91 (above 655.5). SPY 729.02 is bouncing off 727.45; QQQ 655.91. Scoreboard unchanged, 66 trades, −$155.02.
 - **ARMED (to 1:42, shadow only):** B put as before (a 5-min bar tags 729.0–729.6 and closes red on ≥ 1.0×, QQQ < 655.5; stop 730.10; target 726.5).
+
+**1:42 check (replay 1:27–1:41).** The B put didn't fire. The 1:25 bar (tag 729.13, red close 728.74) was on 0.91× with QQQ 655.88 above 655.5. The 1:30 bar (tag 729.50, red close 728.63) was only 67k. SPY 729.06 is chopping at 727.93–729.50; QQQ 656.48. Scoreboard unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:57, shadow only):** B put as before (tag 729.0–729.6, red close on ≥ 1.0×, QQQ < 655.5; stop 730.10; target 726.5).
