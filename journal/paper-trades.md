@@ -10325,3 +10325,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 2:12; last list):** none.
   - F put (a close 719.84–720.14, stop at the mid 720.96, target the 718.98 double bottom): R/R 0.8 ✗.
   - F call into 721.78 with a flat VWAP and a target ≈ 723: R/R < 1.5 ✗.
+
+**2:12 check (replay 1:57–2:11).** Nothing armed, nothing fired.
+- **Unarmed F put break:** the 1:55 bar closed **719.59**, $0.55 under the 720.14 squeeze low, on 176k (≈ 1.6×). QQQ also broke (642.23).
+  - It was not armed (R/R 0.8 to 718.98). It bounced straight back: low 719.57, now 720.75. The R/R filter was right (a fake break).
+- **SPY:** 720.75; VWAP ≈ 720.85, flat. QQQ 643.78.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- No ARMED list after 2:15; no entries after 2:30. EOD at 3:47 (and the A2 exit replay owed tonight).
