@@ -10207,3 +10207,13 @@ Market data and analysis only, not investment advice.
   - E put on a new low < 721.34: the next level, S2 719.45, gives R/R ≈ 0.9 at the band's far edge → not armed.
   - Calls: VWAP chop and the 724.89 cap → no.
   - WATCH: a B put if price pulls back to a VWAP that turns down (≈ 723.3) and closes red on ≥ 1.0× with QQQ < 645.
+
+**11:12 check (replay 10:57–11:11).** Nothing armed; nothing fired.
+- **SPY:** a slow grind lower, new day low **721.00** (11:00 bar); now 722.01. Every move tested lower lows on 115–171k.
+- **QQQ:** 645.03 (low 643.40), still above its 642.15 morning low.
+- VWAP ≈ 723.1, edging down. Price under it since 10:40.
+- **Squeeze (F):** none. The range since 10:45 is 721.00–723.25 ($2.25, 27 min); it qualifies at 11:30.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 11:27):**
+  - **B put:** a 5-min bar tags 722.8–723.3 (VWAP) and closes red on ≥ 1.0× (≈ 160k), with QQQ < 645.5. Stop 723.80. Target 721.0. R/R at 722.8 = 1.8/1.0 ✓.
+  - E put on a close < 721.00: S2 719.45 inside 1.5R → not armed.
