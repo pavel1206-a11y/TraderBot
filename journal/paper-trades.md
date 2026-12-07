@@ -10155,3 +10155,16 @@ Market data and analysis only, not investment advice.
   - **A2 call:** a 1-min close above the high plus a hold. That would also reclaim the PDL 725.67 (the owner's sweep-and-reverse) → toward the pivot 729.98. Stop at the mid − $0.10.
   - **A2 swoop:** a poke of at least $0.05 past a mark that closes back inside → the other way, only if QQQ doesn't conflict.
   - Contract $1.25–1.75 (≤ $175); half at +50%; trail one bar; out by 11:00. One trade per direction.
+
+**9:57 check (replay 9:42–9:56, 1-min bars).** No A2 signal.
+- **Final A2 marks (9:30–9:45):**
+  - SPY **722.08–725.64** (mid **723.86**; call stop 723.76 / put stop 723.96).
+  - QQQ **642.15–647.58**.
+  - PDL 725.67 sits $0.03 above the high.
+- **Since 9:45:** SPY 722.49–724.89, every close inside, with no poke past either mark (so no swoop). QQQ 644.04–647.73: one tick over its high at 9:46 (647.73) and closed back inside (646.36), while SPY stayed inside → no joint signal.
+- **Now:** SPY 723.72, QQQ 644.97. Chop around the mid. VWAP ≈ 723.6, flat.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day $0; week $0.
+- **ARMED (to 10:12; the A2 window ends 10:15):**
+  - **A2 put:** a 1-min close < 722.08 plus a hold the next minute, QQQ < 642.15 (or also closing under its low). SPY/SPXW put at $1.25–1.75. Stop SPY 723.96. Half at +50%; out by 11:00.
+  - **A2 call:** a 1-min close > 725.64 plus a hold (also over the PDL 725.67), QQQ > 647.58. Call at $1.25–1.75. Stop SPY 723.76. Target the pivot 729.98 area.
+  - **A2 swoop:** a ≥ $0.05 poke past a mark, closing back inside, QQQ not conflicting → the other way. Stop the wick ∓ $0.10.
