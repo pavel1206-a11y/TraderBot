@@ -10168,3 +10168,15 @@ Market data and analysis only, not investment advice.
   - **A2 put:** a 1-min close < 722.08 plus a hold the next minute, QQQ < 642.15 (or also closing under its low). SPY/SPXW put at $1.25–1.75. Stop SPY 723.96. Half at +50%; out by 11:00.
   - **A2 call:** a 1-min close > 725.64 plus a hold (also over the PDL 725.67), QQQ > 647.58. Call at $1.25–1.75. Stop SPY 723.76. Target the pivot 729.98 area.
   - **A2 swoop:** a ≥ $0.05 poke past a mark, closing back inside, QQQ not conflicting → the other way. Stop the wick ∓ $0.10.
+
+**10:12 check (replay 9:57–10:11).** No A2 signal.
+- **SPY:** 722.95–724.79, every close inside 722.08–725.64. No cross, no swoop.
+- **QQQ:** closed over its 647.58 high at 10:06–10:07 (647.83 / 647.92) and again at 10:11 (647.86). SPY did not follow → no joint signal. QQQ is now relatively stronger than SPY.
+- **Now:** SPY 724.24; VWAP ≈ 723.7, flat. Chop in the middle of the range → no B/E (no trend, VWAP flat).
+- **4H candle:** the 9:30 candle is inside, below Friday's close. Context only.
+- **Squeeze (F):** forming at **722.49–724.89** since 9:45 ($2.40). It's 45 minutes old at 10:30; no F before then.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day $0; week $0.
+- **ARMED (to 10:15 for A2; then WATCH):**
+  - **A2 call:** a 1-min close > 725.64 plus a hold (and over the PDL 725.67), QQQ > 647.58 (it already is). Call at $1.25–1.75. Stop 723.76. Window ends 10:15.
+  - **A2 put:** a 1-min close < 722.08 plus a hold, QQQ < 642.15 → unlikely by 10:15 given QQQ's strength.
+  - **WATCH F (from 10:30):** a 5-min close past 724.89 / 722.49 within the band on ≥ 1.0×, QQQ confirming. A call faces the 725.64–725.67 cap $0.75 overhead → check R/R at arming.
