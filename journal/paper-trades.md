@@ -10248,3 +10248,13 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:12):**
   - **B put:** a 5-min bar tags 722.0–722.5 (VWAP) and closes red on ≥ 1.0× (≈ 170k), with QQQ < 645.0. Stop 723.00. Target 720.0. R/R at 722.0 = 2.0/1.0 ✓.
   - Calls: none (under a falling VWAP).
+
+**12:12 check (replay 11:57–12:11).** **The B put did NOT fire, on volume.**
+- The 11:55 bar tagged **722.53** (in the zone) and closed red **721.47** with QQQ 644.14 < 645. But volume was 134k vs a ≈ 162k 10-bar average (**0.82×**, needs 1.0×). The 11:45 360k spike lifts the average.
+- **Played forward:** low 720.91 (12:00), target 720.0 not reached → it would be open near flat-to-small-green. A volume near-miss, logged for the change-8/volume review.
+- **SPY:** 721.32 in a lunch drift (55–93k). VWAP ≈ 722.0, falling.
+- **QQQ:** 643.97.
+- **Squeeze (F):** none (719.62–722.53 since 11:30, $2.91).
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:27):**
+  - **B put:** a 5-min bar tags 721.8–722.3 and closes red on ≥ 1.0× (≈ 150k), with QQQ < 645.0. Stop 722.80. Target 720.0. R/R at 721.8 = 1.8/1.0 ✓.
