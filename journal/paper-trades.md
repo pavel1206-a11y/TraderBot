@@ -10180,3 +10180,10 @@ Market data and analysis only, not investment advice.
   - **A2 call:** a 1-min close > 725.64 plus a hold (and over the PDL 725.67), QQQ > 647.58 (it already is). Call at $1.25–1.75. Stop 723.76. Window ends 10:15.
   - **A2 put:** a 1-min close < 722.08 plus a hold, QQQ < 642.15 → unlikely by 10:15 given QQQ's strength.
   - **WATCH F (from 10:30):** a 5-min close past 724.89 / 722.49 within the band on ≥ 1.0×, QQQ confirming. A call faces the 725.64–725.67 cap $0.75 overhead → check R/R at arming.
+
+**10:27 check (replay 10:12–10:26).** **The A2 window closed with no signal.** SPY never closed outside 722.08–725.64; the low after 9:45 was 722.49 (no poke under 722.08). No A2 trade today.
+- **Now:** SPY 724.10 (722.61–724.79 since 10:12). QQQ 647.40; it poked 648.66 over its range high but closes back near 647, with no SPY follow. VWAP ≈ 723.5, flat, with 6+ crosses → chop filter; no B/E.
+- **4H:** the 9:30 candle is an inside chop under Friday's close (context only).
+- **Squeeze (F):** 722.49–724.89 since 9:45 ($2.40, under the $2.50 limit). F runs **11:00–2:30** only.
+- **Scoreboard:** unchanged, 66 trades, −$155.02. Day $0; week $0.
+- **ARMED (to 10:42):** none. **WATCH from 11:00:** F, a 5-min close outside 722.49–724.89 on ≥ 1.0× (≈ 220k; 0.7× if QQQ breaks its own range on the same bar), with QQQ breaking the same way. A call has the PDL 725.67 overhead, so check R/R at arming.
