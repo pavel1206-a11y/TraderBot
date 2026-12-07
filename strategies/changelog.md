@@ -237,3 +237,15 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **B:** one signal this week, +$72 shadow, on a trend day (pullback to a falling VWAP on 1.6×, QQQ confirming). Keep.
 - **Change 8 (E/F extended band at 1.0×):** no qualifying extended-band entry this week. Near-miss volume bars (0.89–0.97×) go into the 12/9 review. Status: open, review 12/9.
 - **Change 7 (A2 half + trail):** this week 1 for / 2 against / 2 neutral (running ≈ 3 / 3 / 6). Still inconclusive; it feeds into the exit replay.
+
+### 2026-12-07 EOD observations (no playbook changes)
+- **A2 exit replay done** (`journal/backtests/2026-12-07-a2-exit-replay.md`). The current exit is best over 8 months (+$484, DD −$379).
+  - A +30% first scale: −$54.
+  - Stop to entry at +25%: +$257.
+  - 11:30 time stop if green: +$296.
+  - No stop-to-entry after the half: +$470 (≈ the same).
+  - **Verdict: keep.** It's the owner's rule, so this is a report, not a change. Cross entries are the weak part (−$95 here), which backs the open swoops-only proposal.
+- **Volume-bar near-misses for the 12/9 change-8 review:** B put 11:55 at 0.82× (about flat after). A single spike bar (11:45, 360k ≈ 2.3×) lifted the 10-bar average.
+  - **Idea to test before 12/9:** a median-based volume average, so one spike can't block the next bars. Needs a 20+ session replay; not changed.
+- **R/R filter at arming:** 3 blocks today (11:25 +$0.64 after, 1:10 +$0.51, 1:55 a fake). It held up. Keep.
+- **Change 8 (E/F extended band at 1.0×):** no qualifying extended-band entry today. The 11:25 F put was in the extended band at 1.2× but was blocked by R/R first. Review 12/9.

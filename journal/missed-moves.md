@@ -498,3 +498,12 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 9:51–10:08 | −$4.7 (733.60 → 728.92) | The A2 put cross under the 733.16 low and the PDL 732.98 at 9:47–9:48; QQQ under its low since 9:45 | A2 put | **Caught as a shadow** (week budget): half at +50% in the 9:50 bar (+$40). The runner was stopped at entry on the 9:51 bounce, then the leg ran on $3.2 more. That's the A2 exit rule (stop to entry after the half), for the exit replay. |
 | 12:30–1:05 | −$3.0 (730.40 → 727.45) | The 12:35 break of the 729.35–732.79 squeeze at ≈ 1.5×; VWAP turning down; QQQ under 656 | F put → B put | F: the 12:35 close was $1.26 past the edge, beyond any band → no chase (and only a WATCH line). **B caught the next leg as a shadow** (12:45 pullback to VWAP, +$72). |
 | 2:55–3:25 (after cutoff) | −$3.7 (729.37 → 725.67) | Late-day selling on 2–4× volume | none | After the 2:30 0DTE entry cutoff (CLAUDE.md). Not a miss under the rules; noted only. |
+
+### 2026-12-07
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 10:25–11:00 | −$3.3 (724.33 → 721.00) | A fade from the top of the 722.49–724.89 range; the 10:45 close under the day low 722.08 on ≈ 1.6×; QQQ held above its low | A2 put / F put | A2 window closed at 10:15. F starts at 11:00, and QQQ didn't confirm (it stayed above 642.15). The 10:50 bar reversed back inside (a fake first break). |
+| 10:55–11:40 | −$3.5 (723.20 → 719.69) | The 11:25 close of 720.33 under the 721.00 squeeze low on ≈ 1.2×; QQQ broke its low on the same bar | F put | Not armed: R/R to S2 719.45 was 0.9 at arming. It ran $0.64 further. The filter was close to right on size, but the move was real. |
+| 11:55–12:35 | −$3.3 (722.53 → 719.27) | The 11:55 VWAP tag, closing red, QQQ < 645 | B put | **Volume 0.82×** (needs 1.0×); the 11:45 360k bar inflated the average. A volume near-miss. |
+| 12:55–1:35 | +$2.8 (718.99 → 721.78) | A double bottom at 718.98, then the 1:10 close over the 720.69 squeeze top on ≈ 1.16×; QQQ up | F call | Blocked by the VWAP-slope rule (VWAP falling at arming). It topped $0.84 past the edge. A small move after the filter. |

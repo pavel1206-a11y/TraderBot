@@ -10336,3 +10336,18 @@ Market data and analysis only, not investment advice.
 **2:27 check.** No lines armed after 2:15; the entry cutoff is 2:30. Flat; scoreboard unchanged at 66 trades, −$155.02. EOD at 3:47.
 
 **2:42 check.** Past the 2:30 entry cutoff; no ARMED list. Flat; scoreboard unchanged at 66 trades, −$155.02. EOD at 3:47.
+
+**3:47 EOD (2026-12-07).** **No trades** (none counted, no shadows). No open positions.
+- **Day $0; week $0** ($250 budget intact).
+- **Scoreboard:** **66 trades, 30W/36L, −$155.02.**
+  - A2 counted: 6, 0W/6L, −$315.
+  - A2 shadows since 11/17: 15, ≈ −$5.
+- **Note:**
+  - **A2:** range 722.08–725.64 (mid 723.86), capped by the PDL 725.67. No cross or swoop by 10:15 (the lowest print after 9:45 was 722.49); QQQ crossed its own high alone, with no joint signal. A correct no-trade.
+  - **The day:** a slow trend down from 10:40 (724.8 → 718.92, close ≈ 720.5, −1.0%). Every pullback was shallow or on light volume.
+  - **B put lines:** armed 8 times. One full match except volume (11:55, 0.82×); it would have been about flat to small green. Three F/E breaks were blocked by the R/R filter: 11:25 went +$0.64, 1:10 +$0.51, and 1:55 was a fake. All three filters were right or close.
+- **A2 exit replay (owed since 12/2): done.** See `journal/backtests/2026-12-07-a2-exit-replay.md`. **The current exit is best** (+$484 over 8 months).
+  - A +30% first scale: −$54.
+  - Stop to entry at +25%: +$257.
+  - 11:30 time stop: +$296.
+  - **Recommendation to the owner: keep the A2 exit unchanged.** The losses come from cross entries, not exits.
