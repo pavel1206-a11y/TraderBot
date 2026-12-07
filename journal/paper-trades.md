@@ -10128,3 +10128,19 @@ Market data and analysis only, not investment advice.
   5. Rescoring graduation on A2 alone vs all A-grade.
   6. Whether to pause A2 while the exit replay is pending.
 - **Next week:** the weekly budget resets Monday ($250); the daily budget is $175. Reviews due 12/9: change 8 and A2 at the new size/window.
+
+## 2026-12-07 (Mon)
+
+**Pre-market (8:36 ET).** The weekly loss budget resets: day $175, week $250. **Counted trades are allowed again.**
+- **SPY** PDH **736.20** / PDL **725.67** (close 728.08). Pre 725.12, **below the PDL by $0.55**. Pre range 725.21–729.86. It dropped at 7:00 ET on volume.
+- **QQQ** PDH **663.90** / PDL **652.06** (close 654.41). Pre 647.51, **below the PDL by $4.55** (−1.1%, weaker than SPY's −0.4%). Pre range 647.40–655.25. A 653.92 spike in the 8:00 bar is likely a stray print.
+- **Pivots:**
+  - SPY: P 729.98; R1 734.30; R2 740.52; S1 723.77; S2 719.45.
+  - QQQ: P 656.79; R1 661.52; R2 668.63; S1 649.68; S2 644.95.
+- **SMAs (20/50):** SPY 734.08 / 753.89; QQQ 659.77 / 698.30. **Both are below both**, and the 20-day is now overhead.
+- **Bias: bearish.** It's the third straight lower day, tech is leading, and both are gapping under the PDL.
+  - Puts favored on a hold under the 9:30–9:45 low.
+  - The owner's sweep-and-reverse read: a reclaim of SPY 725.67 / QQQ 652.06 that holds → a squeeze toward the pivots (729.98 / 656.79).
+- **Events:** not verified (the news feed is rate-limited). Monday usually has no tier-1 release. The FOMC is likely next week (12/15–16); check before 10:00.
+- **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15; $1.25–1.75; cross stop at the mid ∓ $0.10; half at +50%; out by 11:00.
+- **Owed today:** the A2 exit replay (promised 12/2), before the 12/9 review.
