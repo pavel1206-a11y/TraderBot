@@ -10187,3 +10187,11 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** 722.49–724.89 since 9:45 ($2.40, under the $2.50 limit). F runs **11:00–2:30** only.
 - **Scoreboard:** unchanged, 66 trades, −$155.02. Day $0; week $0.
 - **ARMED (to 10:42):** none. **WATCH from 11:00:** F, a 5-min close outside 722.49–724.89 on ≥ 1.0× (≈ 220k; 0.7× if QQQ breaks its own range on the same bar), with QQQ breaking the same way. A call has the PDL 725.67 overhead, so check R/R at arming.
+
+**10:42 check (replay 10:27–10:41).** Nothing armed, nothing fired.
+- **SPY:** 723.11–724.33, now 723.52. Volume is fading (130–144k vs ≈ 220k earlier).
+- **QQQ:** 646.89, holding under its 648.66 poke.
+- VWAP ≈ 723.6, flat. Chop; no B/E.
+- **Squeeze (F):** 722.49–724.89 since 9:45 ($2.40; 57 min). F opens at 11:00.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 10:57):** none (F starts at 11:00). The 10:57 check arms the F lines with R/R at the band edge.
