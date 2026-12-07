@@ -10278,3 +10278,12 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** unchanged, 66 trades, −$155.02.
 - **ARMED (to 12:57):**
   - **B put:** a 5-min bar tags 721.0–721.5 and closes red on ≥ 1.0× (≈ 125k), with QQQ < 644.0. Stop 722.10. Target 719.30. R/R at 721.0 = 1.7/1.1 = 1.55 ✓.
+
+**12:57 check (replay 12:42–12:56).** The B put didn't fire (highs ≤ 720.12).
+- **SPY:** a new low **718.99**, closing 719.14, a hair under S2 719.45. A grind on 83–150k.
+- **QQQ:** 641.53 (low 641.37).
+- VWAP ≈ 721.2, falling.
+- **Squeeze (F):** forming at **718.99–720.69** since 12:25 ($1.70). It qualifies at 1:10 if it holds.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:12):** none. A B put at the VWAP zone (720.5–721.0) has R/R 1.36 to the low → not armed.
+  - **WATCH F from 1:10:** a 5-min close outside 718.99–720.69 within the band on ≥ 1.0× (or 0.7× with QQQ breaking 641.37 / 643.0 on the same bar). Check R/R at the far band edge when arming at 1:12.
