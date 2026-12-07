@@ -10316,3 +10316,12 @@ Market data and analysis only, not investment advice.
 - **Squeeze voided:** the 1:35 high of 721.78 widens it to $2.80. Afternoon chop after the 718.98 double bottom.
 - **Scoreboard:** unchanged, 66 trades, −$155.02.
 - **ARMED (to 1:57):** none. Flat VWAP with repeated crosses → the chop filter for B/E. No squeeze for F.
+
+**1:57 check (replay 1:42–1:56).** Nothing armed, nothing fired.
+- **SPY:** 720.28, drifting back under VWAP (≈ 720.9, flat).
+- **QQQ:** 643.14.
+- **Squeeze (F):** forming at **720.14–721.78** since 1:15 ($1.64). It qualifies at 2:00.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 2:12; last list):** none.
+  - F put (a close 719.84–720.14, stop at the mid 720.96, target the 718.98 double bottom): R/R 0.8 ✗.
+  - F call into 721.78 with a flat VWAP and a target ≈ 723: R/R < 1.5 ✗.
