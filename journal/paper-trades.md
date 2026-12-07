@@ -10144,3 +10144,14 @@ Market data and analysis only, not investment advice.
 - **Events:** not verified (the news feed is rate-limited). Monday usually has no tier-1 release. The FOMC is likely next week (12/15–16); check before 10:00.
 - **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15; $1.25–1.75; cross stop at the mid ∓ $0.10; half at +50%; out by 11:00.
 - **Owed today:** the A2 exit replay (promised 12/2), before the 12/9 review.
+
+**9:42 check (opening range forming, 9:30–9:41).** It opened under the PDL and the first spike was rejected. **Counted trades are allowed** (day $175 / week $250).
+- **Ranges so far:**
+  - **SPY 722.08–725.64** (mid ≈ 723.86), now 723.49. The 9:35 high of 725.64 stalled **$0.03 under the PDL 725.67**, rejected.
+  - **QQQ 642.15–647.58**, now 645.68, well under its PDL 652.06.
+  - **SPX 7230.83–7265.63.**
+- **WATCH / ARMED for 9:45–10:12 (final marks at 9:45):**
+  - **A2 put:** a 1-min close below the 9:30–9:45 low plus a hold (QQQ under its low) → toward the pivot S1 723.77 area, already traded, then lower. Stop at the mid + $0.10.
+  - **A2 call:** a 1-min close above the high plus a hold. That would also reclaim the PDL 725.67 (the owner's sweep-and-reverse) → toward the pivot 729.98. Stop at the mid − $0.10.
+  - **A2 swoop:** a poke of at least $0.05 past a mark that closes back inside → the other way, only if QQQ doesn't conflict.
+  - Contract $1.25–1.75 (≤ $175); half at +50%; trail one bar; out by 11:00. One trade per direction.
