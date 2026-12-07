@@ -10309,3 +10309,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 1:42):** none.
   - F call (a close 721.45–721.75, stop at the mid 720.22, target ≈ 723.0): R/R 0.8 ✗.
   - F put (a close 718.68–718.98): R/R < 1 ✗.
+
+**1:42 check (replay 1:27–1:41).** Nothing armed, nothing fired.
+- **SPY:** 721.42 (720.44–721.78), slightly over a now-flat VWAP ≈ 720.95.
+- **QQQ:** 644.44.
+- **Squeeze voided:** the 1:35 high of 721.78 widens it to $2.80. Afternoon chop after the 718.98 double bottom.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:57):** none. Flat VWAP with repeated crosses → the chop filter for B/E. No squeeze for F.
