@@ -10287,3 +10287,13 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** unchanged, 66 trades, −$155.02.
 - **ARMED (to 1:12):** none. A B put at the VWAP zone (720.5–721.0) has R/R 1.36 to the low → not armed.
   - **WATCH F from 1:10:** a 5-min close outside 718.99–720.69 within the band on ≥ 1.0× (or 0.7× with QQQ breaking 641.37 / 643.0 on the same bar). Check R/R at the far band edge when arming at 1:12.
+
+**1:12 check (replay 12:57–1:11).** Nothing armed, nothing fired.
+- **SPY:** 720.00, a small bounce off 718.98 (a double bottom at 12:55–1:00). VWAP ≈ 721.0, falling.
+- **QQQ:** 642.50.
+- **Squeeze (F):** **718.98–720.69** since 12:25 ($1.71, 50 min), qualified.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:27):** none.
+  - **F put:** a close 718.68–718.98 with the stop at the mid 719.84 → the measured move to 717.27 gives R/R 1.2 ✗.
+  - **F call:** a close 720.69–720.99 runs into a falling VWAP (≈ 721.0), blocked by the VWAP-slope rule ✗.
+  - **WATCH:** a B put on a tag of 720.7–721.1 (VWAP) closing red on ≥ 1.0× (≈ 115k), QQQ < 643.5. Stop 721.6. Target 719.0. R/R at 720.7 = 1.7/0.9 ✓, but the zone overlaps the squeeze top. Treat it as a B line: **ARMED** on those terms.
