@@ -10227,3 +10227,15 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42):**
   - **B put:** a 5-min bar tags 722.4–722.9 and closes red on ≥ 1.0× (≈ 150k), QQQ < 644.5. Stop 723.30. Target 721.0. R/R at 722.4 = 1.4/0.9 = 1.56 ✓.
   - **F put not armed:** a close 720.70–721.00 with the stop at the mid 722.12 → the target S2 719.45 gives R/R 0.9 ✗. WATCH only; re-score if a lower level opens room.
+
+**11:42 check (replay 11:27–11:41).** The B put didn't fire (no bounce; highs ≤ 721.15).
+- **F break DOWN at 11:25 (not armed):** the bar closed **720.33**, $0.67 under the 721.00 squeeze low, on 170k (≈ 1.2×). QQQ broke its 643.40 low on the same bar (642.68).
+  - The close was inside the extended band ($0.75), but the line was not armed: R/R to S2 719.45 was 0.9.
+  - It then ran to 719.69 (−$0.64 more) → **so far the R/R filter is close to right** (S2 is just under).
+- **Now:** SPY 719.86, at S2 719.45. QQQ 642.66, near its 642.15 morning low.
+- VWAP ≈ 722.4, falling. A trend-down day since 10:40.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 11:57):** none.
+  - B put needs a pullback to VWAP (722.4), $2.5 away → not near.
+  - E put through S2 719.45: no level below for a 1.5R target → not armed.
+  - WATCH: a retest of 721.0 from below that closes red on ≥ 1.0× with QQQ < 643.4 → re-score as a B/E retest.
