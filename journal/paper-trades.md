@@ -10332,3 +10332,5 @@ Market data and analysis only, not investment advice.
 - **SPY:** 720.75; VWAP ≈ 720.85, flat. QQQ 643.78.
 - **Scoreboard:** unchanged, 66 trades, −$155.02.
 - No ARMED list after 2:15; no entries after 2:30. EOD at 3:47 (and the A2 exit replay owed tonight).
+
+**2:27 check.** No lines armed after 2:15; the entry cutoff is 2:30. Flat; scoreboard unchanged at 66 trades, −$155.02. EOD at 3:47.
