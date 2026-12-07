@@ -10297,3 +10297,15 @@ Market data and analysis only, not investment advice.
   - **F put:** a close 718.68–718.98 with the stop at the mid 719.84 → the measured move to 717.27 gives R/R 1.2 ✗.
   - **F call:** a close 720.69–720.99 runs into a falling VWAP (≈ 721.0), blocked by the VWAP-slope rule ✗.
   - **WATCH:** a B put on a tag of 720.7–721.1 (VWAP) closing red on ≥ 1.0× (≈ 115k), QQQ < 643.5. Stop 721.6. Target 719.0. R/R at 720.7 = 1.7/0.9 ✓, but the zone overlaps the squeeze top. Treat it as a B line: **ARMED** on those terms.
+
+**1:27 check (replay 1:12–1:26).** The B put didn't fire.
+- 1:10 tagged 720.99 but closed green.
+- 1:15 tagged 721.45 and closed red (720.78), but on 101k (**0.88×**) with QQQ 643.56 > 643.5. It failed two conditions.
+- **Unarmed F call break:** the 1:10 bar closed **720.94** over the 720.69 squeeze top on 134k (≈ 1.16×), QQQ 643.80 also breaking up. It was blocked at arming by the VWAP-slope rule. So far it went to 721.45 (+$0.51) and stalled → the filter cost little.
+- **SPY:** 721.12, now at VWAP (≈ 720.9), which is flattening.
+- **QQQ:** 643.90.
+- **Squeeze (F):** widened to **718.98–721.45** ($2.47) since 12:25.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 1:42):** none.
+  - F call (a close 721.45–721.75, stop at the mid 720.22, target ≈ 723.0): R/R 0.8 ✗.
+  - F put (a close 718.68–718.98): R/R < 1 ✗.
