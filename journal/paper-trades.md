@@ -10269,3 +10269,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:42):**
   - **B put:** a 5-min bar tags 721.6–722.1 and closes red on ≥ 1.0× (≈ 130k), with QQQ < 645.0. Stop 722.60. Target 720.0. R/R at 721.6 = 1.6/1.0 ✓.
   - E put under 719.62: S2 719.45 is right there, no 1.5R room → no.
+
+**12:42 check (replay 12:27–12:41).** The B put didn't fire (highs ≤ 720.69, never reaching 721.6).
+- **SPY:** new day low **719.27**, just under S2 719.45; now 719.84.
+- **QQQ:** a new day low **641.49** (under its 642.15 morning low).
+- A slow trend down. VWAP ≈ 721.5, falling.
+- **E put through S2 (12:30 close 719.56):** not a close through S2 (719.56 > 719.45), and there's no level below for a 1.5R target → no.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:57):**
+  - **B put:** a 5-min bar tags 721.0–721.5 and closes red on ≥ 1.0× (≈ 125k), with QQQ < 644.0. Stop 722.10. Target 719.30. R/R at 721.0 = 1.7/1.1 = 1.55 ✓.
