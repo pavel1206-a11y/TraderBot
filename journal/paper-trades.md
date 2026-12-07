@@ -10195,3 +10195,15 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** 722.49–724.89 since 9:45 ($2.40; 57 min). F opens at 11:00.
 - **Scoreboard:** unchanged, 66 trades, −$155.02.
 - **ARMED (to 10:57):** none (F starts at 11:00). The 10:57 check arms the F lines with R/R at the band edge.
+
+**10:57 check (replay 10:42–10:56).** Nothing armed; nothing counted.
+- **10:45 bar:** SPY closed **721.76**, under the squeeze low 722.49 and the day low 722.08, on 251k (≈ 1.6×).
+  - Not an F trade: F starts at 11:00 and the line wasn't armed. QQQ also stayed above its 642.15 low (644.48), so it didn't confirm.
+  - **Fake break:** the 10:50 bar made a new low of 721.34 and closed back at 722.61.
+- **Squeeze voided:** the range since 9:45 is now 721.34–724.89 ($3.55 > $2.50). A new one needs 45 min.
+- **Now:** SPY 722.61, under VWAP ≈ 723.4 (flat to slightly down). QQQ 645.57.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 11:12):** none.
+  - E put on a new low < 721.34: the next level, S2 719.45, gives R/R ≈ 0.9 at the band's far edge → not armed.
+  - Calls: VWAP chop and the 724.89 cap → no.
+  - WATCH: a B put if price pulls back to a VWAP that turns down (≈ 723.3) and closes red on ≥ 1.0× with QQQ < 645.
