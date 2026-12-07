@@ -10239,3 +10239,12 @@ Market data and analysis only, not investment advice.
   - B put needs a pullback to VWAP (722.4), $2.5 away → not near.
   - E put through S2 719.45: no level below for a 1.5R target → not armed.
   - WATCH: a retest of 721.0 from below that closes red on ≥ 1.0× with QQQ < 643.4 → re-score as a B/E retest.
+
+**11:57 check (replay 11:42–11:56).** Nothing armed; the WATCH retest didn't qualify.
+- The 11:45 bar tagged 721.05 but closed green (720.97). The 11:50 bar reclaimed 721.0 green (721.92).
+- **SPY:** bounced off S2 (low 719.62) to 721.92. VWAP ≈ 722.2, falling.
+- **QQQ:** 644.67, off its 642.25 low.
+- **Scoreboard:** unchanged, 66 trades, −$155.02.
+- **ARMED (to 12:12):**
+  - **B put:** a 5-min bar tags 722.0–722.5 (VWAP) and closes red on ≥ 1.0× (≈ 170k), with QQQ < 645.0. Stop 723.00. Target 720.0. R/R at 722.0 = 2.0/1.0 ✓.
+  - Calls: none (under a falling VWAP).
