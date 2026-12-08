@@ -10414,7 +10414,7 @@ Market data and analysis only, not investment advice.
 - **The 10:02 poke under 722.07 by $0.07, closing back inside** = a swoop CALL. Not taken:
   - The call direction was already used by #68 (one trade per direction).
   - It was 3 min after the stop (no-revenge rule).
-- **Now:** SPY 722.71, under VWAP ≈ 723.4 (flattening). QQQ 647.64 (it held over its PDH 648.66? no, it's back under).
+- **Now:** SPY 722.71, under VWAP ≈ 723.4 (flattening). QQQ 647.64, back under its PDH 648.66.
 - **Scoreboard:** **67 trades, 30W/37L, −$210.02.**
   - A2 counted: **7, 0W/7L, −$370.**
   - Day −$55 ($120 left); week −$55 ($195 left).
