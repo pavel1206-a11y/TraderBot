@@ -10421,3 +10421,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:15, A2 window end):**
   - **A2 put:** a 1-min close < 722.07 plus a hold, QQQ < 645.50 → $1.25–1.75 put, stop 723.39.
   - After 10:15: no lines. B put at VWAP (723.2–723.6) → R/R 1.3 to 722.0 ✗.
+
+**10:27 check (replay 10:12–10:26).** The A2 put didn't fire.
+- SPY's 10:14 1-min close was ≈ 722.06 (a cent under 722.07), but QQQ was 646.50, not under its 645.50 low. The joint condition failed.
+- The 10:15 bar poked 721.64 and closed back at 723.24, after the A2 window (and the call side was used by #68).
+- **A2 done for the day:** #68 −$55.
+- **Now:** SPY 722.96, chopping at VWAP ≈ 723.3 (flat). QQQ 647.19.
+- **Squeeze:** none (721.64–725.82 since 9:45).
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left); week −$55 ($195 left).
+- **ARMED (to 10:42):** none. Chop at a flat VWAP → B/E filtered; F opens at 11:00 if a squeeze forms.
