@@ -10522,3 +10522,13 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
 - **ARMED (to 1:27):**
   - **B call:** a 5-min bar tags 722.5–723.0 and closes green on ≥ 1.0× (≈ 95k), QQQ > 648.3. Stop 722.00. Target 724.5. R/R at 723.0 = 1.5/1.0 ✓. Premium ≤ $120.
+
+**1:27 check (replay 1:12–1:26).** The B call didn't fire (lows ≥ 723.25; no tag of 723.0).
+- **SPY:** 723.42, tight at 723.25–724.01 on 50–72k. VWAP ≈ 722.6, rising.
+- **QQQ:** 648.66, sitting on its PDH.
+- **Squeeze (F):** **723.00–724.01** since 12:50 ($1.01). It qualifies at 1:35.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 1:42):**
+  - **F call (from 1:35):** a 5-min close 724.01–724.31 on ≥ 1.0× (≈ 75k; 0.7× if QQQ breaks 649.88 on the same bar), QQQ > 649.0, VWAP rising. Stop 723.50 (mid). Target PDH 725.64. R/R at 724.31 = 1.33/0.81 = 1.64 ✓. Premium ≤ $120.
+  - **B call:** a 5-min bar tags 722.6–723.0 and closes green on ≥ 1.0×, QQQ > 648.3. Stop 722.10. Target 724.5. R/R at 723.0 = 1.5/0.9 ✓.
+  - F put: blocked (rising VWAP).
