@@ -10404,3 +10404,20 @@ Market data and analysis only, not investment advice.
   - **Manage #68:** stop SPY 723.19; half at $2.40; out 11:00.
   - **A2 put:** a 1-min close < 722.07 plus a hold, QQQ < 645.50 → $1.25–1.75 put, stop the mid + $0.10 (723.39). It would come after #68 is stopped, so it's a no-revenge question → log as a SHADOW if #68 closes at a loss within 5 min.
   - **A2 swoop put** (the other way off the 724.51 high): already moot. The cross fired first; one trade per direction.
+
+**10:12 check (replay 9:57–10:11): #68 STOPPED.**
+- **#68 A2 call 725C @ $1.60:** SPY broke the 723.19 stop in the 9:59 bar (low 722.86).
+  - The 725C at the stop ≈ **$1.05** (9:58 close 1.10 at SPY 723.32; 9:59 bar 0.98–1.10).
+  - **Result −$55.** Peak was +34% ($2.14 at 9:50), so it never reached the +50% half.
+  - A sweep of the PDH 725.64–725.82, then a reversal: the owner's sweep-and-reverse pattern, against the cross.
+- **A2 put:** no 1-min close under 722.07 (lowest close 722.22; low 722.00 at 10:02).
+- **The 10:02 poke under 722.07 by $0.07, closing back inside** = a swoop CALL. Not taken:
+  - The call direction was already used by #68 (one trade per direction).
+  - It was 3 min after the stop (no-revenge rule).
+- **Now:** SPY 722.71, under VWAP ≈ 723.4 (flattening). QQQ 647.64 (it held over its PDH 648.66? no, it's back under).
+- **Scoreboard:** **67 trades, 30W/37L, −$210.02.**
+  - A2 counted: **7, 0W/7L, −$370.**
+  - Day −$55 ($120 left); week −$55 ($195 left).
+- **ARMED (to 10:15, A2 window end):**
+  - **A2 put:** a 1-min close < 722.07 plus a hold, QQQ < 645.50 → $1.25–1.75 put, stop 723.39.
+  - After 10:15: no lines. B put at VWAP (723.2–723.6) → R/R 1.3 to 722.0 ✗.
