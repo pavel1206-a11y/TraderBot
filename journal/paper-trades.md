@@ -10351,3 +10351,19 @@ Market data and analysis only, not investment advice.
   - Stop to entry at +25%: +$257.
   - 11:30 time stop: +$296.
   - **Recommendation to the owner: keep the A2 exit unchanged.** The losses come from cross entries, not exits.
+
+## 2026-12-08 (Tue)
+
+**Pre-market (8:36 ET).** Budgets: day $175, week $250 (unused). Counted trades allowed.
+- **SPY** PDH **725.64** / PDL **718.92** (close 721.14). Pre 723.04, **between** (−$2.60 under the PDH, +$4.12 over the PDL). Pre range 722.56–725.26.
+- **QQQ** PDH **648.66** / PDL **641.28** (close 644.16). Pre 647.04, **between** (−$1.62 / +$5.76). Pre range 646.59–650.28. A 643.68 print in the 8:00 bar looks like a stray print.
+- **Pivots:**
+  - SPY: P 721.90; R1 724.88; R2 728.62; S1 718.16; S2 715.18.
+  - QQQ: P 644.70; R1 648.12; R2 652.08; S1 640.74; S2 637.32.
+- **SMAs (20/50):** SPY 733.38 / 752.89; QQQ 659.17 / 696.29. Both are under both.
+- **Bias: none, bounce lean.** A gap up (+0.3% SPY, +0.4% QQQ) after four down days, but under the 20-day.
+  - A rejection at the PDH 725.64 / R1 724.88 (the owner's sweep-and-reverse) → puts back toward the pivot 721.90.
+  - A hold over 725.64 → calls toward R2 728.62.
+- **Events:** not verified (news feed). Tuesday; check for 10:00 releases before A2 entries.
+- **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15; $1.25–1.75; cross stop at the mid ∓ $0.10; half at +50%; out by 11:00.
+- **Due 12/9:** the change-8 review and the A2 new-rules review.
