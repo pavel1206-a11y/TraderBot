@@ -10378,3 +10378,29 @@ Market data and analysis only, not investment advice.
   - **A2 put:** a 1-min close below the low plus a hold, with QQQ back under its low. Stop at the mid + $0.10.
   - **A2 swoop:** a ≥ $0.05 poke past a mark that closes back inside → the other way, if QQQ doesn't conflict. A sweep of the SPY PDH 725.64 that fails counts (the owner's read).
   - $1.25–1.75 (≤ $175); half at +50%; trail; out by 11:00. One trade per direction.
+
+**9:57 check: A2 CALL CROSS #68 (armed, replayed): OPEN.**
+- **Final A2 marks (9:30–9:45):** SPY **722.07–724.51** (mid **723.29**). QQQ **645.50–649.92**.
+- **Signal:**
+  - SPY 9:45 1-min close 724.59 > 724.51; 9:46 close 724.64 holds.
+  - QQQ 9:46 close 650.09 > its 649.92 high, and over its PDH 648.66.
+  - A joint cross → **fired 9:46.**
+- **0DTE checklist:**
+  1. Direction ✓: over a rising VWAP ≈ 723.5.
+  2. Candles ✓: higher lows since 9:30.
+  3. News: unverified, no known 10:00 release.
+  4. Risk ✓: $160 ≤ $175; day $175 and week $250 budgets unused.
+- **#68:** SPY 12/8 **725C @ $1.60** (9:46 close 1.58 + $0.02; in the $1.25–1.75 band). Cost $160 = the risk.
+  - Stop SPY **723.19** (mid − $0.10).
+  - Half at **$2.40** (+50%), then the stop moves to entry and trails one 5-min bar.
+  - Out by 11:00.
+- **Play-forward to 9:56:**
+  - SPY ran to 725.82 (9:54), sweeping over the PDH 725.64. 725C high **$2.14** (+34%), so the +50% half was not hit.
+  - The 9:56 bar dropped to 724.14 (725C $1.37, −14%). QQQ fell from 652.18 to 649.57.
+  - **Open, under water; SPY stop 723.19 is $0.95 away.**
+  - Note: SPY poked over the PDH (725.64–725.82) and fell back, the owner's sweep-and-reverse pattern against this call.
+- **Scoreboard:** unchanged until #68 closes (66 trades, −$155.02).
+- **ARMED (to 10:12):**
+  - **Manage #68:** stop SPY 723.19; half at $2.40; out 11:00.
+  - **A2 put:** a 1-min close < 722.07 plus a hold, QQQ < 645.50 → $1.25–1.75 put, stop the mid + $0.10 (723.39). It would come after #68 is stopped, so it's a no-revenge question → log as a SHADOW if #68 closes at a loss within 5 min.
+  - **A2 swoop put** (the other way off the 724.51 high): already moot. The cross fired first; one trade per direction.
