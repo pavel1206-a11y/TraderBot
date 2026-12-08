@@ -10476,3 +10476,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:57):**
   - **B put:** a 5-min bar tags 721.2–721.8 and closes red on ≥ 1.0× (≈ 150k), QQQ < 646.0. Stop 722.30. Target 719.0. R/R at 721.2 = 2.2/1.1 ✓. Premium ≤ $120.
   - F put/call: not armed (R/R; VWAP slope), as at 11:27.
+
+**11:57 check (replay 11:42–11:56).** The B put didn't fire: the 11:50 bar tagged 722.11 but closed **green** (722.03).
+- The same bar closed $0.51 over the 721.52 squeeze top on 108k (≈ 0.9×), with QQQ up to 647.12. Not an F call: volume was under 1.0×, the line was not armed, and VWAP was still falling.
+- **SPY:** 722.03, back at VWAP ≈ 721.9 (flattening). Chop.
+- **Squeeze voided** (the high 722.11 → $2.75).
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 12:12):** none. Price is at a flattening VWAP after the morning down leg → chop filter.
