@@ -10448,3 +10448,11 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
 - **ARMED (to 11:12):**
   - **B put:** a 5-min bar tags 721.9–722.5 and closes red on ≥ 1.0× (≈ 210k), QQQ < 647.0. Stop 723.00. Target 719.0. R/R at 721.9 = 2.9/1.1 ✓. Premium ≤ $120.
+
+**11:12 check (replay 10:57–11:11).** The B put didn't fire (highs ≤ 721.16).
+- **SPY:** a new low 719.36 (11:05), now 720.43. VWAP ≈ 722.4, falling.
+- **QQQ:** 645.38 (low 643.97).
+- **Squeeze (F):** forming at **719.36–721.52** since 10:40 ($2.16). It qualifies at 11:25.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 11:27):**
+  - **B put:** a 5-min bar tags 721.5–722.1 and closes red on ≥ 1.0× (≈ 220k), QQQ < 646.5. Stop 722.60. Target 719.0. R/R at 721.5 = 2.5/1.1 ✓. Premium ≤ $120.
