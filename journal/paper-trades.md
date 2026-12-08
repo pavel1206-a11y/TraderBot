@@ -10430,3 +10430,12 @@ Market data and analysis only, not investment advice.
 - **Squeeze:** none (721.64–725.82 since 9:45).
 - **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left); week −$55 ($195 left).
 - **ARMED (to 10:42):** none. Chop at a flat VWAP → B/E filtered; F opens at 11:00 if a squeeze forms.
+
+**10:42 check (replay 10:27–10:41).** Nothing armed, nothing fired.
+- **10:35 bar:** closed **721.34**, a new day low (under the 721.64 wick), on 178k (**0.96×** a ≈ 185k average). QQQ 646.07 held above its 645.50 low. Not an E signal (volume and QQQ both short; not armed).
+- **Now:** SPY 721.34, under VWAP ≈ 723.0, which is now turning down. QQQ 646.07.
+- **Squeeze:** none.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 10:57):**
+  - **B put:** a 5-min bar tags 722.5–723.0 (VWAP) and closes red on ≥ 1.0× (≈ 185k), QQQ < 647.5. Stop 723.60. Target 720.0. R/R at 722.5 = 2.5/1.1 ✓. Premium must be ≤ $120 (day budget).
+  - E put on a new low < 721.33: no armed line (next level the PDL 718.92, but VWAP is only just turning).
