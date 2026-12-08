@@ -10483,3 +10483,9 @@ Market data and analysis only, not investment advice.
 - **Squeeze voided** (the high 722.11 → $2.75).
 - **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
 - **ARMED (to 12:12):** none. Price is at a flattening VWAP after the morning down leg → chop filter.
+
+**12:12 check (replay 11:57–12:11).** Nothing armed, nothing fired.
+- **SPY:** 721.96 (721.60–722.80), sitting on VWAP ≈ 721.9, flat. QQQ 646.64. Lunch chop.
+- **Squeeze (F):** forming at 720.08–722.80 since 11:40 ($2.72, too wide).
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 12:27):** none (chop filter at a flat VWAP).
