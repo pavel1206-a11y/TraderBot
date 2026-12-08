@@ -10466,3 +10466,13 @@ Market data and analysis only, not investment advice.
   - **B put:** a 5-min bar tags 721.4–722.0 and closes red on ≥ 1.0× (≈ 170k), QQQ < 646.0. Stop 722.50. Target 719.0. R/R at 721.4 = 2.4/1.1 ✓. Premium ≤ $120.
   - **F put not armed:** a close 719.06–719.36 with the stop at the mid 720.44 → the PDL 718.92 / S1 718.16 / measured 717.20 give R/R ≤ 1.35 ✗.
   - F call blocked (falling VWAP).
+
+**11:42 check (replay 11:27–11:41).** The B put didn't fire (highs ≤ 720.66).
+- **SPY:** 720.39, pinned at 719.72–720.66 on light volume.
+- **QQQ:** 645.40.
+- VWAP ≈ 722.0, falling slowly.
+- **Squeeze (F):** 719.36–721.52 (an hour old; now tightening to 719.7–720.8).
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 11:57):**
+  - **B put:** a 5-min bar tags 721.2–721.8 and closes red on ≥ 1.0× (≈ 150k), QQQ < 646.0. Stop 722.30. Target 719.0. R/R at 721.2 = 2.2/1.1 ✓. Premium ≤ $120.
+  - F put/call: not armed (R/R; VWAP slope), as at 11:27.
