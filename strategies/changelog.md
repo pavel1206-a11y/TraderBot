@@ -249,3 +249,10 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - **Idea to test before 12/9:** a median-based volume average, so one spike can't block the next bars. Needs a 20+ session replay; not changed.
 - **R/R filter at arming:** 3 blocks today (11:25 +$0.64 after, 1:10 +$0.51, 1:55 a fake). It held up. Keep.
 - **Change 8 (E/F extended band at 1.0×):** no qualifying extended-band entry today. The 11:25 F put was in the extended band at 1.2× but was blocked by R/R first. Review 12/9.
+
+### 2026-12-08 EOD observations (no playbook changes)
+- **A2:** #68 cross call −$55. Counted A2 is **0W/7L (−$370)**. The 12/7 replay already showed crosses are the weak half (−$95 over 8 months; swoops +$579). Today's cross ran straight into the PDH and reversed off it.
+  - **Owner question (not changed):** should an A2 cross be skipped when the PDH/PDL sits within ≈ $1.25 of the entry (no room to +50%)? Needs a replay first.
+- **PDH/PDL sweep-and-reverse (the owner's read):** today's best move (−$4.2 in 20 min) came from a failed PDH sweep, and no playbook setup covers it. **Candidate setup to backtest** (≥ 20 sessions) before proposing: a 1-min poke ≥ $0.10 past the PDH/PDL that closes back inside within 2 bars, QQQ agreeing, stop past the wick.
+- **Process (F lines):** write the armed band with change 8's extended band when it applies. Today the 2:05 F call missed the written band by $0.04. It would have qualified under change 8, then **lost** (stopped at 723.50 on the 2:30 dip). It counts in tomorrow's change-8 review as an extended-band signal that would have lost.
+- **Change 8 review due 12/9.** Tally so far: extended-band signals that would have qualified are 12/8 2:05 F call (loss) and 12/7 11:25 F put (blocked by R/R; +$0.64 after). Too few to judge. Plan: extend 2 weeks or score it on the replay.

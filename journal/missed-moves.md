@@ -507,3 +507,11 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:55–11:40 | −$3.5 (723.20 → 719.69) | The 11:25 close of 720.33 under the 721.00 squeeze low on ≈ 1.2×; QQQ broke its low on the same bar | F put | Not armed: R/R to S2 719.45 was 0.9 at arming. It ran $0.64 further. The filter was close to right on size, but the move was real. |
 | 11:55–12:35 | −$3.3 (722.53 → 719.27) | The 11:55 VWAP tag, closing red, QQQ < 645 | B put | **Volume 0.82×** (needs 1.0×); the 11:45 360k bar inflated the average. A volume near-miss. |
 | 12:55–1:35 | +$2.8 (718.99 → 721.78) | A double bottom at 718.98, then the 1:10 close over the 720.69 squeeze top on ≈ 1.16×; QQQ up | F call | Blocked by the VWAP-slope rule (VWAP falling at arming). It topped $0.84 past the edge. A small move after the filter. |
+
+### 2026-12-08
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:54–10:15 | −$4.2 (725.82 → 721.64) | A sweep of the PDH 725.64 (to 725.82) that failed; QQQ swept its PDH too (652.18) and fell; 9:55 bar on ≈ 1.1× | The owner's sweep-and-reverse at the PDH (no playbook setup) | A2 swoops only count at the 9:30–9:45 marks, not the PDH, and #68 (A2 call) was on the other side. **PDH/PDL sweep-reverse isn't a playbook setup**: see the changelog. |
+| 10:15–11:05 | −$4.1 (723.48 → 719.36) | Lower highs under a falling VWAP; the 10:35 close 721.34 at 0.96×; QQQ broke its low at 10:40 | B put / E put | B put armed 3×, but no pullback ever reached the VWAP zone. E put not armed (QQQ had not confirmed at 10:35; 0.96× volume). |
+| 11:05–12:05 | +$3.4 (719.36 → 722.80) | A V-turn off 719.36; the 11:50 close over the squeeze top at 0.9×; QQQ led back over 647 | F call / E call | VWAP still falling at 11:50 (slope filter), volume 0.9×. Not armed. |

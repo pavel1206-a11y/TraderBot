@@ -10564,3 +10564,14 @@ Market data and analysis only, not investment advice.
 **2:27 check.** No lines armed after 2:15; the entry cutoff is 2:30. Flat; scoreboard 67 trades, −$210.02 (day −$55). EOD at 3:47.
 
 **2:42 check.** Past the 2:30 entry cutoff; no ARMED list. Flat; scoreboard 67 trades, −$210.02 (day −$55). EOD at 3:47.
+
+**3:47 EOD (2026-12-08).** **One counted trade; no open positions.**
+- **Trades:** #68 A2 call cross, 725C @ $1.60 (9:46) → stopped 9:59 at ≈ $1.05, **−$55**. Peak +34%. No shadows.
+- **Day −$55; week −$55** ($195 left).
+- **Scoreboard:** **67 trades, 30W/37L, −$210.02.**
+  - A2 counted: **7, 0W/7L, −$370.**
+  - A2 shadows since 11/17: 15, ≈ −$5.
+- **Note:**
+  - **A2:** range 722.07–724.51 (mid 723.29). A joint call cross at 9:45–9:46 (QQQ over its high and its PDH). It ran into the PDH 725.64, swept to 725.82 at 9:54, and reversed: −$4.2 to 721.64 by 10:15. **The owner's sweep-and-reverse read was the right trade**, and the A2 cross took the other side.
+  - Then a trend down to 719.36 (11:05), a V back to 722.8 by noon, and a slow grind to 725.2 into the close (≈ 724.86, +0.5%).
+  - **The 2:00/2:05 F call near-misses would have LOST:** the 2:30–2:40 dip to 723.15 went through the 723.50 stop. The line as written kept us out.
