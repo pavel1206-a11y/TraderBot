@@ -10514,3 +10514,11 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
 - **ARMED (to 1:12):**
   - **B call:** a 5-min bar tags 722.3–722.8 (VWAP) and closes green on ≥ 1.0× (≈ 90k), QQQ > 648.0. Stop 721.80. Target 724.5. R/R at 722.8 = 1.7/1.0 ✓. Premium ≤ $120.
+
+**1:12 check (replay 12:57–1:11).** The B call didn't fire (no dip; lows ≥ 723.25).
+- **SPY:** 723.36 (high 723.92), grinding up over a rising VWAP ≈ 722.4.
+- **QQQ:** 648.90, holding around its PDH 648.66.
+- The unarmed 12:45 F call break is now +$0.92 at best.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 1:27):**
+  - **B call:** a 5-min bar tags 722.5–723.0 and closes green on ≥ 1.0× (≈ 95k), QQQ > 648.3. Stop 722.00. Target 724.5. R/R at 723.0 = 1.5/1.0 ✓. Premium ≤ $120.
