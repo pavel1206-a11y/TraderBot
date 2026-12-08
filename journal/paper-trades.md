@@ -10542,3 +10542,11 @@ Market data and analysis only, not investment advice.
   - **F call:** as before (a close 724.01–724.31 on ≥ 1.0× ≈ 75k, QQQ > 649.0, VWAP rising; stop 723.50; target 725.64; R/R 1.64 ✓).
   - **B call:** as before (a tag of 722.7–723.0, a green close ≥ 1.0×, QQQ > 648.0; stop 722.20; target 724.5; R/R 1.9 ✓).
   - F put: blocked (rising VWAP).
+
+**1:57 check (replay 1:42–1:56).** Nothing fired (723.29–723.82; no close > 724.01, no tag of 723.0).
+- **SPY:** 723.67; VWAP ≈ 722.8, rising slowly. QQQ 648.90.
+- **Squeeze (F):** 723.00–724.01 (70 min).
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 2:12; last list):**
+  - **F call:** as before (a close 724.01–724.31 on ≥ 1.0× ≈ 75k, QQQ > 649.3; stop 723.50; target 725.64).
+  - **B call:** as before (a tag of 722.8–723.0, a green close ≥ 1.0×, QQQ > 648.0; stop 722.30; target 724.5).
