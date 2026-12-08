@@ -10550,3 +10550,13 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 2:12; last list):**
   - **F call:** as before (a close 724.01–724.31 on ≥ 1.0× ≈ 75k, QQQ > 649.3; stop 723.50; target 725.64).
   - **B call:** as before (a tag of 722.8–723.0, a green close ≥ 1.0×, QQQ > 648.0; stop 722.30; target 724.5).
+
+**2:12 check (replay 1:57–2:11).** **The F call did NOT fire as written (two near-misses).**
+- **2:00 bar:** closed **724.125** (in the 724.01–724.31 band) on 147k (≈ 2.1×). But QQQ closed 649.15, under the armed 649.3 condition → no.
+- **2:05 bar:** closed **724.35** with QQQ 649.48 ✓ and 109k (≈ 1.5×) ✓. But the close was $0.04 above the armed band top 724.31 → no, as written.
+  - Under change 8 (extended band ≤ $0.75 at 1.0×), a 724.35 close ($0.34 past the edge) would qualify if the line had been written with the extended band. R/R at 724.35 to 725.64 = 1.29/0.85 = 1.52.
+  - **Process note:** F lines should be written with the extended band when change 8 applies. Logged for the 12/9 review; not traded retroactively.
+- **B call:** no tag of 723.0.
+- **SPY:** 724.35 (high 724.56); VWAP ≈ 723.0. QQQ 649.48.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- No ARMED list after 2:15; no entries after 2:30. EOD at 3:47.
