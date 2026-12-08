@@ -10497,3 +10497,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:42):** none.
   - F call (a close 722.80–723.10, stop at the mid 721.88): the target 724.51 / R1 724.88 gives R/R ≤ 1.46 ✗.
   - F put (a close 720.67–720.97): the target 719.36 gives R/R ≈ 1.1 ✗.
+
+**12:42 check (replay 12:27–12:41).** Nothing armed, nothing fired.
+- **SPY:** 722.40 (721.53–722.52), just over VWAP ≈ 721.95, flat.
+- **QQQ:** 648.07, firming toward its PDH 648.66.
+- **Squeeze (F):** **720.97–722.80** since 11:50 ($1.83), qualified.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 12:57):** none. F lines fail R/R as at 12:27 (call targets 724.51/724.88 ≤ 1.46R; put target 719.36 ≈ 1.1R).
