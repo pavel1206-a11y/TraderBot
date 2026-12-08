@@ -10504,3 +10504,13 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** **720.97–722.80** since 11:50 ($1.83), qualified.
 - **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
 - **ARMED (to 12:57):** none. F lines fail R/R as at 12:27 (call targets 724.51/724.88 ≤ 1.46R; put target 719.36 ≈ 1.1R).
+
+**12:57 check (replay 12:42–12:56).** Nothing armed, nothing counted.
+- **Unarmed F call break:** the 12:45 bar closed **723.00**, $0.20 over the 722.80 squeeze top, on 103k (≈ 1.2×). QQQ closed 648.85, over its PDH 648.66.
+  - Not armed: R/R to 724.51 / 724.88 was ≤ 1.46 at arming.
+  - So far +$0.45 (723.45 high); it's a grind, not a burst.
+- **SPY:** 723.41, now over VWAP ≈ 722.1, turning up.
+- **QQQ:** 649.41, holding over its PDH.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 1:12):**
+  - **B call:** a 5-min bar tags 722.3–722.8 (VWAP) and closes green on ≥ 1.0× (≈ 90k), QQQ > 648.0. Stop 721.80. Target 724.5. R/R at 722.8 = 1.7/1.0 ✓. Premium ≤ $120.
