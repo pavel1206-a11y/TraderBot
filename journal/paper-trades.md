@@ -10439,3 +10439,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:57):**
   - **B put:** a 5-min bar tags 722.5–723.0 (VWAP) and closes red on ≥ 1.0× (≈ 185k), QQQ < 647.5. Stop 723.60. Target 720.0. R/R at 722.5 = 2.5/1.1 ✓. Premium must be ≤ $120 (day budget).
   - E put on a new low < 721.33: no armed line (next level the PDL 718.92, but VWAP is only just turning).
+
+**10:57 check (replay 10:42–10:56).** The B put didn't fire (no bounce; highs ≤ 721.52).
+- **SPY:** a new low **719.68** (10:40, on 351k), now 720.93. VWAP ≈ 722.7, falling.
+- **QQQ:** 646.35 (low 644.28 broke its 645.50 morning low).
+- A trend-down leg from the 725.82 PDH sweep; the owner's sweep-and-reverse read played out.
+- **Squeeze:** none.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 11:12):**
+  - **B put:** a 5-min bar tags 721.9–722.5 and closes red on ≥ 1.0× (≈ 210k), QQQ < 647.0. Stop 723.00. Target 719.0. R/R at 721.9 = 2.9/1.1 ✓. Premium ≤ $120.
