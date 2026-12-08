@@ -10560,3 +10560,5 @@ Market data and analysis only, not investment advice.
 - **SPY:** 724.35 (high 724.56); VWAP ≈ 723.0. QQQ 649.48.
 - **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
 - No ARMED list after 2:15; no entries after 2:30. EOD at 3:47.
+
+**2:27 check.** No lines armed after 2:15; the entry cutoff is 2:30. Flat; scoreboard 67 trades, −$210.02 (day −$55). EOD at 3:47.
