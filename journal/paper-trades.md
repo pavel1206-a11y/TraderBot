@@ -10367,3 +10367,14 @@ Market data and analysis only, not investment advice.
 - **Events:** not verified (news feed). Tuesday; check for 10:00 releases before A2 entries.
 - **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15; $1.25–1.75; cross stop at the mid ∓ $0.10; half at +50%; out by 11:00.
 - **Due 12/9:** the change-8 review and the A2 new-rules review.
+
+**9:42 check (opening range forming, 9:30–9:41).** Firm open, QQQ leading.
+- **Ranges so far:**
+  - **SPY 722.07–724.43** (mid ≈ 723.25), now 724.08. Under the R1 724.88 / PDH 725.64.
+  - **QQQ 645.50–649.37**, now ≈ 649. **Already over its PDH 648.66** (QQQ is testing a breakout).
+  - **SPX 7232.18–7256.76.**
+- **WATCH / ARMED for 9:45–10:12 (final marks at 9:45):**
+  - **A2 call:** a 1-min close above the 9:30–9:45 high plus a hold, with QQQ holding over 648.66. The SPY target is the PDH 725.64, then R2 728.62. Stop at the mid − $0.10.
+  - **A2 put:** a 1-min close below the low plus a hold, with QQQ back under its low. Stop at the mid + $0.10.
+  - **A2 swoop:** a ≥ $0.05 poke past a mark that closes back inside → the other way, if QQQ doesn't conflict. A sweep of the SPY PDH 725.64 that fails counts (the owner's read).
+  - $1.25–1.75 (≤ $175); half at +50%; trail; out by 11:00. One trade per direction.
