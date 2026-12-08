@@ -10489,3 +10489,11 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** forming at 720.08–722.80 since 11:40 ($2.72, too wide).
 - **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
 - **ARMED (to 12:27):** none (chop filter at a flat VWAP).
+
+**12:27 check (replay 12:12–12:26).** Nothing armed, nothing fired.
+- **SPY:** 722.26, a tight drift at VWAP ≈ 721.9 on 59–89k. QQQ 647.20.
+- **Squeeze (F):** **720.97–722.80** since 11:50 ($1.83). It qualifies at 12:35.
+- **Scoreboard:** 67 trades, −$210.02. Day −$55 ($120 left).
+- **ARMED (to 12:42):** none.
+  - F call (a close 722.80–723.10, stop at the mid 721.88): the target 724.51 / R1 724.88 gives R/R ≤ 1.46 ✗.
+  - F put (a close 720.67–720.97): the target 719.36 gives R/R ≈ 1.1 ✗.
