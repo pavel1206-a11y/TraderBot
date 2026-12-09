@@ -10754,3 +10754,5 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 2:12; last list):** none. Chop at VWAP, and the budget is below realistic premiums.
 
 **2:12 check.** Nothing armed at 1:57; nothing to replay. Flat; scoreboard 68 trades, −$305.02 (day −$95). No ARMED list after 2:15; no entries after 2:30. EOD (with the change-8 and A2 reviews) at 3:47.
+
+**2:27 check.** No lines armed after 2:15; the entry cutoff is 2:30. Flat; scoreboard 68 trades, −$305.02 (day −$95). EOD at 3:47.
