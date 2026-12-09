@@ -10660,3 +10660,9 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** 723.67–727.62 since 9:55 is too wide; none.
 - **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left); week −$150 ($100 left).
 - **ARMED (to 11:12):** none. Chop at a flat VWAP around the PDH. Any line needs a premium ≤ $80.
+
+**11:12 check (replay 10:57–11:11).** Nothing armed, nothing fired.
+- **SPY:** 725.13, a tight chop around the PDH 725.82 and VWAP ≈ 725.4. QQQ 654.01.
+- **Squeeze (F):** forming at **724.81–726.12** since 10:40 ($1.31). It qualifies at 11:25.
+- **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left); week −$150 ($100 left).
+- **ARMED (to 11:27):** none. Flat VWAP; the squeeze isn't qualified yet. Any line needs a premium ≤ $80.
