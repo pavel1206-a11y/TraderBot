@@ -10732,3 +10732,10 @@ Market data and analysis only, not investment advice.
 - **Play-forward to 1:11:** SPY bounced to 722.90 (1:00), now 722.71. The stop 723.06 is not hit. 717P ≈ $0.79 (−15%). **Open.**
 - **Scoreboard:** unchanged, 68 trades, −$305.02. Day −$95 ($80 left).
 - **ARMED (to 1:27):** manage the F put shadow (stop 723.06; half at $1.40; target 720.54). No counted lines: the budget is below the realistic premiums.
+
+**1:27 check (replay 1:12–1:26).** The F put shadow is still open.
+- **SPY:** 722.53, pinned at 722.41–723.00 on 58–97k. The stop 723.06 is not hit; the 720.54 target is not reached.
+- **717P shadow:** ≈ $0.79 (−15%), decaying.
+- **QQQ:** 650.59. VWAP ≈ 723.6, falling slowly.
+- **Scoreboard:** unchanged, 68 trades, −$305.02. Day −$95 ($80 left).
+- **ARMED (to 1:42):** manage the shadow (stop 723.06; half $1.40; target 720.54). No counted lines (budget).
