@@ -10602,3 +10602,27 @@ Market data and analysis only, not investment advice.
   - **A2 put:** a 1-min close below the low plus a hold, QQQ under its low.
   - **A2 swoop:** a ≥ $0.05 poke past a mark that closes back inside → the other way, if QQQ doesn't conflict. A poke over the high into/through the PDH that fails, with QQQ also failing its PDH, would be a swoop put.
   - $1.25–1.75 (≤ $175; day budget $175, week $195); half at +50%; out by 11:00.
+
+**9:57 check: A2 CALL CROSS #69 (armed, replayed): OPEN.**
+- **Final A2 marks (9:30–9:45):** SPY **721.95–726.49** (mid **724.22**; a wide $4.54 range). QQQ **646.49–653.21**.
+- **Signal:**
+  - SPY 9:49 close 726.53 > 726.49, but 9:50 closed back at 726.29 (no hold).
+  - **9:54 close 727.12, 9:55 close 727.08 holds.**
+  - QQQ 9:54 close 653.58 > 653.21, and 9:55 653.44 holds.
+  - Joint cross, **fired 9:55.**
+  - SPY is above the PDH 725.82 and held it (no sweep-and-fail this time, unlike 12/8).
+- **0DTE checklist:**
+  1. Direction ✓: over a rising VWAP ≈ 724.6.
+  2. Candles ✓: higher highs and higher lows since 9:30.
+  3. News: unverified.
+  4. Risk ✓: $165 ≤ $175; day budget $175, week $195.
+- **#69:** SPY 12/9 **730C @ $1.65** (9:55 close 1.63 + $0.02). Cost $165 = the risk.
+  - Stop SPY **724.12** (mid − $0.10, $2.96 below; the wide range makes the stop far).
+  - Half at **$2.48** (+50%), then stop to entry and trail one 5-min bar.
+  - Out by 11:00.
+- **Now (9:56):** SPY 726.66; 730C $1.50 (−9%).
+- **Scoreboard:** unchanged until #69 closes (67 trades, −$210.02).
+- **ARMED (to 10:12):**
+  - **Manage #69:** stop 724.12; half $2.48; out 11:00.
+  - **A2 put:** a 1-min close < 721.95 plus a hold, QQQ < 646.49 (far). Shadow if it fires within 5 min of a #69 stop (no-revenge).
+  - **A2 swoop put:** n/a while #69 is open (the opposite of an open position).
