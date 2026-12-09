@@ -10640,3 +10640,16 @@ Market data and analysis only, not investment advice.
 - Per the rules: hold to the stop or the 11:00 time stop. No discretionary exit.
 - **Scoreboard:** unchanged until #69 closes.
 - **ARMED (to 10:42):** manage #69 (stop 724.12; out by 11:00). No new lines.
+
+**10:42 check (replay 10:27–10:41): #69 STOPPED.**
+- **#69 A2 call 730C @ $1.65:** SPY broke the 724.12 stop in the 10:31 bar (low 723.98; 10:32 low 723.67).
+  - The 730C at the stop ≈ **$0.70** (10:31 bar 0.68–0.73).
+  - **Result −$95.** Peak +4% ($1.72 at 9:56–10:11), so it never neared +50%.
+  - SPY then bounced right back to 725.41 (10:41). The wide range ($4.54) put the mid stop close to where the pullback turned.
+- **Scoreboard:** **68 trades, 30W/38L, −$305.02.**
+  - A2 counted: **8, 0W/8L, −$465.**
+  - Day −$95 (**$80 left**); week −$150 (**$100 left**).
+- **Now:** SPY 725.41, at the PDH 725.82; VWAP ≈ 725.3. QQQ ≈ 653.
+- **ARMED (to 10:57):** none.
+  - No-revenge window to 10:36, then chop at VWAP.
+  - The $80 day budget is below any A2 contract; B/E lines would need a premium ≤ $80.
