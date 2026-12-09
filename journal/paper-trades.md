@@ -10721,3 +10721,14 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** 722.38–723.74 (an hour old).
 - **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left).
 - **ARMED (to 1:12):** F put and B put as at 12:42 (B zone lowered to 723.4–723.9 with VWAP: stop 724.40, target 721.95, R/R 1.45 ✗ → **B off**). F put only: a close 722.08–722.38 on ≥ 1.0× (≈ 90k), QQQ < 650.0; stop 723.06; target 720.54; R/R 1.57. Premium ≤ $80.
+
+**1:12 check (replay 12:57–1:11): F PUT FIRED (armed, replayed) → SHADOW ONLY.**
+- **Signal:** the 12:55 bar closed **722.21** (in the 722.08–722.38 band) on 101k (≈ 1.1× a ≈ 91k average). QQQ closed 649.95 < 650.0. VWAP falling ✓.
+- **Why shadow:**
+  - With 0DTE IV high, a sensible put costs more than the budget: the 721P was $2.06 and the 718P $1.13.
+  - The cheapest strike inside the 10% cap ($100), the **717P @ $0.93**, still exceeds the **$80 day budget left**. A smaller contract would be ≥ 5 strikes OTM, a lottery ticket, not the playbook contract.
+  - Logged as a **shadow** (per CLAUDE.md, the budget is below the premium). Not counted.
+- **Shadow:** 717P @ $0.93 (12:55 close 0.91 + $0.02). Stop SPY 723.06. Target SPY 720.54. Half at +50% ($1.40).
+- **Play-forward to 1:11:** SPY bounced to 722.90 (1:00), now 722.71. The stop 723.06 is not hit. 717P ≈ $0.79 (−15%). **Open.**
+- **Scoreboard:** unchanged, 68 trades, −$305.02. Day −$95 ($80 left).
+- **ARMED (to 1:27):** manage the F put shadow (stop 723.06; half at $1.40; target 720.54). No counted lines: the budget is below the realistic premiums.
