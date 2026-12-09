@@ -10746,3 +10746,9 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** 722.12–723.90 since 11:55 ($1.78).
 - **Scoreboard:** unchanged, 68 trades, −$305.02. Shadows today: F put −$23.
 - **ARMED (to 1:57):** none. Price is at VWAP (chop), and the $80 day budget is below realistic premiums.
+
+**1:57 check (replay 1:42–1:56).** Nothing armed, nothing fired.
+- **SPY:** 723.52 (722.90–723.58), flat at VWAP ≈ 723.4. QQQ 651.91.
+- **Squeeze (F):** 722.12–723.90 since 11:55.
+- **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left).
+- **ARMED (to 2:12; last list):** none. Chop at VWAP, and the budget is below realistic premiums.
