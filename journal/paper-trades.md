@@ -10715,3 +10715,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:57)** (premium ≤ $80 on both):
   - **F put:** a 5-min close 722.08–722.38 (or the extended band to 721.63 at ≥ 1.0×, change 8) on ≥ 1.0× (≈ 100k; 0.7× if QQQ breaks 649.88 on the same bar), QQQ < 650.0, VWAP falling. Stop 723.06 (mid). Target S1 720.54. R/R at 722.08 = 1.54/0.98 = 1.57 ✓. At 721.63 = 1.09/1.43 ✗, so the extended band is off for this line.
   - **B put:** a tag of 723.6–724.1 with a red close ≥ 1.0×, QQQ < 651.5. Stop 724.60. Target 721.95. R/R at 723.6 = 1.65/1.0 ✓.
+
+**12:57 check (replay 12:42–12:56).** Nothing fired. No close < 722.38 (lowest 722.69); no tag of 723.6 (high 723.37).
+- **SPY:** 722.69, a dead drift on 56–68k. VWAP ≈ 723.9, falling. QQQ 650.52.
+- **Squeeze (F):** 722.38–723.74 (an hour old).
+- **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left).
+- **ARMED (to 1:12):** F put and B put as at 12:42 (B zone lowered to 723.4–723.9 with VWAP: stop 724.40, target 721.95, R/R 1.45 ✗ → **B off**). F put only: a close 722.08–722.38 on ≥ 1.0× (≈ 90k), QQQ < 650.0; stop 723.06; target 720.54; R/R 1.57. Premium ≤ $80.
