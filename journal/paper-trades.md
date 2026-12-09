@@ -10633,3 +10633,10 @@ Market data and analysis only, not investment advice.
 - The A2 put is far (722 vs 727); no other A2 line.
 - **Scoreboard:** unchanged until #69 closes (67 trades, −$210.02).
 - **ARMED (to 10:27):** manage #69 (stop 724.12; half $2.48; out by 11:00). No new lines: one open A2 position, and the day risk is used by #69's $165.
+
+**10:27 check (replay 10:12–10:26): #69 OPEN, under water.**
+- SPY topped at 727.62 (10:11) and faded to **725.12** (low 724.78), back under the PDH 725.82. QQQ 652.68 (from 655.39).
+- **#69 730C:** ≈ **$0.88 (−47%)**. Its stop is SPY 724.12, still $1.00 away; at the stop the call is ≈ $0.55–0.65.
+- Per the rules: hold to the stop or the 11:00 time stop. No discretionary exit.
+- **Scoreboard:** unchanged until #69 closes.
+- **ARMED (to 10:42):** manage #69 (stop 724.12; out by 11:00). No new lines.
