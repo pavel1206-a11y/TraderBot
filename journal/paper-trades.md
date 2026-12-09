@@ -10575,3 +10575,19 @@ Market data and analysis only, not investment advice.
   - **A2:** range 722.07–724.51 (mid 723.29). A joint call cross at 9:45–9:46 (QQQ over its high and its PDH). It ran into the PDH 725.64, swept to 725.82 at 9:54, and reversed: −$4.2 to 721.64 by 10:15. **The owner's sweep-and-reverse read was the right trade**, and the A2 cross took the other side.
   - Then a trend down to 719.36 (11:05), a V back to 722.8 by noon, and a slow grind to 725.2 into the close (≈ 724.86, +0.5%).
   - **The 2:00/2:05 F call near-misses would likely have lost:** the 2:30–2:40 dip to 723.15 went through the 723.50 stop. The 725.00 high (2:20) was +$0.65, probably short of +50% on the option; not checked against option bars. The line as written kept us out.
+
+## 2026-12-09 (Wed)
+
+**Pre-market (8:36 ET).** Budgets: day $175, week $195 left.
+- **SPY** PDH **725.82** / PDL **719.36** (close 724.36). Pre 722.29, **between** (−$3.53 under the PDH, +$2.93 over the PDL). Pre range 719.66–723.23. A pop from 720 at 7:30 ET on volume.
+- **QQQ** PDH **652.18** / PDL **643.97** (close 649.73). Pre 646.31, **between** (−$5.87 / +$2.34). Pre range 642.38–647.11. A 650.22 spike in the 8:00 bar looks like a stray print.
+- **Pivots:**
+  - SPY: P 723.18; R1 727.00; R2 729.64; S1 720.54; S2 716.72.
+  - QQQ: P 648.63; R1 653.28; R2 656.84; S1 645.08; S2 640.42.
+- **SMAs (20/50):** SPY 731.96 / 752.06; QQQ 657.69 / 694.55. Both under both.
+- **Bias: none, bearish lean.** A gap down under the pivot (SPY −0.3%, QQQ −0.5%) after yesterday's PDH rejection.
+  - A sweep of the PDL 719.36 that fails (the owner's read) → calls toward the pivot 723.18.
+  - A clean break under 719.36 → puts toward S2 716.72.
+- **Events:** not verified (news feed). The 7:30 ET jump hints at early news. Check for a 10:00 release before A2.
+- **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15; $1.25–1.75 (≤ $175); cross stop at the mid ∓ $0.10; half at +50%; out by 11:00.
+- **Due today (EOD):** the change-8 review and the A2 new-rules review.
