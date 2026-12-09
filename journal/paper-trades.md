@@ -10674,3 +10674,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42):** none.
   - F call (a close 726.12–726.42, stop at the mid 725.28, target the 727.62 high): R/R 1.05 ✗.
   - F put (a close 724.15–724.45, target the 723.18 pivot): R/R 0.86 ✗.
+
+**11:42 check (replay 11:27–11:41).** Nothing armed, nothing counted.
+- **Unarmed F put break:** the 11:25 bar closed **724.34**, $0.10 under the 724.45 squeeze low, on 143k (≈ 1.2×). QQQ broke too (652.48).
+  - Not armed: R/R 0.86 to the pivot.
+  - It went $0.41 further (723.93) and back to 724.67, a fake. The filter was right.
+- **SPY:** 724.67, under VWAP ≈ 725.2 (flat). QQQ 652.91.
+- **Squeeze (F):** widened to **723.93–726.12** ($2.19) since 10:40.
+- **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left).
+- **ARMED (to 11:57):** none (F R/R < 1.5 both ways; flat VWAP).
