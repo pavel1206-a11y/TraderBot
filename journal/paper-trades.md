@@ -10591,3 +10591,14 @@ Market data and analysis only, not investment advice.
 - **Events:** not verified (news feed). The 7:30 ET jump hints at early news. Check for a 10:00 release before A2.
 - **A2:** mark the 9:30–9:45 high/low (SPX/SPY/QQQ). Entries 9:45–10:15; $1.25–1.75 (≤ $175); cross stop at the mid ∓ $0.10; half at +50%; out by 11:00.
 - **Due today (EOD):** the change-8 review and the A2 new-rules review.
+
+**9:42 check (opening range forming, 9:30–9:41).** A strong gap fill: SPY +$3 off the open.
+- **Ranges so far:**
+  - **SPY 721.95–725.24** (mid ≈ 723.60), now 724.87. The PDH 725.82 is $0.58 above the high.
+  - **QQQ 646.49–652.72**, now 651.50. **QQQ already poked over its PDH 652.18 (to 652.72) and slipped back under**, a QQQ PDH sweep.
+  - **SPX 7230.92–7264.37.**
+- **WATCH / ARMED for 9:45–10:12 (final marks at 9:45):**
+  - **A2 call:** a 1-min close above the high plus a hold, with QQQ back over 652.18. **Caution (12/8 lesson):** the PDH 725.82 is < $1 above, and the same setup swept and reversed yesterday. If SPY sweeps 725.82 and closes back under, it's a no-call.
+  - **A2 put:** a 1-min close below the low plus a hold, QQQ under its low.
+  - **A2 swoop:** a ≥ $0.05 poke past a mark that closes back inside → the other way, if QQQ doesn't conflict. A poke over the high into/through the PDH that fails, with QQQ also failing its PDH, would be a swoop put.
+  - $1.25–1.75 (≤ $175; day budget $175, week $195); half at +50%; out by 11:00.
