@@ -10626,3 +10626,10 @@ Market data and analysis only, not investment advice.
   - **Manage #69:** stop 724.12; half $2.48; out 11:00.
   - **A2 put:** a 1-min close < 721.95 plus a hold, QQQ < 646.49 (far). Shadow if it fires within 5 min of a #69 stop (no-revenge).
   - **A2 swoop put:** n/a while #69 is open (the opposite of an open position).
+
+**10:12 check (replay 9:57–10:11): #69 OPEN, near flat.**
+- SPY grinding up: 726.39–727.62, a new high 727.62 at 10:11, now 727.27. QQQ 654.87 (high 655.39), leading.
+- **#69 730C:** $1.35–1.72 in the window, now ≈ **$1.58 (−4%)**. Theta is offsetting the slow climb. The stop 724.12 is far ($3.15); half at $2.48 not hit.
+- The A2 put is far (722 vs 727); no other A2 line.
+- **Scoreboard:** unchanged until #69 closes (67 trades, −$210.02).
+- **ARMED (to 10:27):** manage #69 (stop 724.12; half $2.48; out by 11:00). No new lines: one open A2 position, and the day risk is used by #69's $165.
