@@ -10752,3 +10752,5 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** 722.12–723.90 since 11:55.
 - **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left).
 - **ARMED (to 2:12; last list):** none. Chop at VWAP, and the budget is below realistic premiums.
+
+**2:12 check.** Nothing armed at 1:57; nothing to replay. Flat; scoreboard 68 trades, −$305.02 (day −$95). No ARMED list after 2:15; no entries after 2:30. EOD (with the change-8 and A2 reviews) at 3:47.
