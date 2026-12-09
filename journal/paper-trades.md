@@ -10653,3 +10653,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:57):** none.
   - No-revenge window to 10:36, then chop at VWAP.
   - The $80 day budget is below any A2 contract; B/E lines would need a premium ≤ $80.
+
+**10:57 check (replay 10:42–10:56).** Nothing armed, nothing fired.
+- **SPY:** 725.66, chopping at the PDH 725.82 (724.92–726.12). VWAP ≈ 725.4, flat.
+- **QQQ:** 654.11.
+- **Squeeze (F):** 723.67–727.62 since 9:55 is too wide; none.
+- **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left); week −$150 ($100 left).
+- **ARMED (to 11:12):** none. Chop at a flat VWAP around the PDH. Any line needs a premium ≤ $80.
