@@ -10739,3 +10739,10 @@ Market data and analysis only, not investment advice.
 - **QQQ:** 650.59. VWAP ≈ 723.6, falling slowly.
 - **Scoreboard:** unchanged, 68 trades, −$305.02. Day −$95 ($80 left).
 - **ARMED (to 1:42):** manage the shadow (stop 723.06; half $1.40; target 720.54). No counted lines (budget).
+
+**1:42 check (replay 1:27–1:41): F put shadow STOPPED.**
+- SPY rose through the 723.06 stop in the 1:25 bar (high 723.20, close 723.09). 717P there ≈ **$0.70** (bar 0.67–0.80, close 0.69) → **shadow ≈ −$23**.
+- **SPY:** 723.39, a slow climb to VWAP ≈ 723.5. QQQ 651.50.
+- **Squeeze (F):** 722.12–723.90 since 11:55 ($1.78).
+- **Scoreboard:** unchanged, 68 trades, −$305.02. Shadows today: F put −$23.
+- **ARMED (to 1:57):** none. Price is at VWAP (chop), and the $80 day budget is below realistic premiums.
