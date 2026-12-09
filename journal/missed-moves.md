@@ -515,3 +515,11 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 9:54–10:15 | −$4.2 (725.82 → 721.64) | A sweep of the PDH 725.64 (to 725.82) that failed; QQQ swept its PDH too (652.18) and fell; 9:55 bar on ≈ 1.1× | The owner's sweep-and-reverse at the PDH (no playbook setup) | A2 swoops only count at the 9:30–9:45 marks, not the PDH, and #68 (A2 call) was on the other side. **PDH/PDL sweep-reverse isn't a playbook setup**: see the changelog. |
 | 10:15–11:05 | −$4.1 (723.48 → 719.36) | Lower highs under a falling VWAP; the 10:35 close 721.34 at 0.96×; QQQ broke its low at 10:40 | B put / E put | B put armed 3×, but no pullback ever reached the VWAP zone. E put not armed (QQQ had not confirmed at 10:35; 0.96× volume). |
 | 11:05–12:05 | +$3.4 (719.36 → 722.80) | A V-turn off 719.36; the 11:50 close over the squeeze top at 0.9×; QQQ led back over 647 | F call / E call | VWAP still falling at 11:50 (slope filter), volume 0.9×. Not armed. |
+
+### 2026-12-09
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 10:11–10:32 | −$3.95 (727.62 → 723.67) | A fade from the A2-cross high; QQQ off 655.39 | (none: we were long #69) | #69 was on the other side and stopped at the far mid stop. No put line while the call was open. |
+| 2:00–2:15 | −$6.6 (723.3 → 716.7) | The 2:00 PM event (likely FOMC), 10-min volume ≈ 8× | none (0DTE item 3) | A scheduled event: the 0DTE rules block entries into it. Nothing was armed, and the $80 day budget was too small anyway. **Process miss: the event wasn't flagged pre-market.** |
+| 2:15–2:35 | +$5.2 (716.7 → 721.9) | The post-event whipsaw | none | Same: event volatility and the entry cutoff at 2:30. |

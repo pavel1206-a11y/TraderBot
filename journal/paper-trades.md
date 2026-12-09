@@ -10758,3 +10758,14 @@ Market data and analysis only, not investment advice.
 **2:27 check.** No lines armed after 2:15; the entry cutoff is 2:30. Flat; scoreboard 68 trades, −$305.02 (day −$95). EOD at 3:47.
 
 **2:42 check.** Past the 2:30 entry cutoff; no ARMED list. Flat; scoreboard 68 trades, −$305.02 (day −$95). EOD at 3:47.
+
+**3:47 EOD (2026-12-09).** **One counted trade, one shadow; no open positions.**
+- **Trades:** #69 A2 call cross, 730C @ $1.65 (9:55) → stopped 10:31 at ≈ $0.70, **−$95**. Peak +4%.
+- **Shadow:** F put 717P @ $0.93 (12:55) → stopped 1:25 at ≈ $0.70, ≈ −$23 (shadow: the $80 day budget was below the premium).
+- **Day −$95; week −$150** ($100 left).
+- **Scoreboard:** **68 trades, 30W/38L, −$305.02.**
+  - A2 counted: **8, 0W/8L, −$465.**
+- **Note:**
+  - **A2:** range 721.95–726.49 ($4.54 wide; mid 724.22). A joint call cross at 9:54–9:55 over the PDH 725.82 (held, unlike 12/8). It peaked at 727.62 at 10:11 and faded through the far mid stop at 10:31, then bounced right back to 725.4. A wide range put the mid stop where the pullback turned.
+  - **2:00 PM:** a scheduled-looking event (10-min volume 1.3M vs ≈ 150k). **Likely the FOMC statement; not confirmed** (news feed down; web search found no 12/9/2026 coverage). SPY went −$6.6 in 15 min (723.3 → 716.7), whipsawed ±$5 into the close (≈ 720.6), low 714.55 at 3:25.
+  - **My pre-market brief said the FOMC was "likely next week". That was wrong or unverified, and it is a process failure.** The 0DTE item-3 event check would have blocked entries near 2:00 anyway (none were armed).

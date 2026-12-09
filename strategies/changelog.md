@@ -256,3 +256,21 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **PDH/PDL sweep-and-reverse (the owner's read):** today's best move (−$4.2 in 20 min) came from a failed PDH sweep, and no playbook setup covers it. **Candidate setup to backtest** (≥ 20 sessions) before proposing: a 1-min poke ≥ $0.10 past the PDH/PDL that closes back inside within 2 bars, QQQ agreeing, stop past the wick.
 - **Process (F lines):** write the armed band with change 8's extended band when it applies. Today the 2:05 F call missed the written band by $0.04. It would have qualified under change 8, then likely lost (stopped at 723.50 on the 2:30 dip; the +50% half is unchecked). It counts in tomorrow's change-8 review as an extended-band signal that would have lost.
 - **Change 8 review due 12/9.** Tally so far: extended-band signals that would have qualified are 12/8 2:05 F call (loss) and 12/7 11:25 F put (blocked by R/R; +$0.64 after). Too few to judge. Plan: extend 2 weeks or score it on the replay.
+
+### 2026-12-09 EOD: reviews due today (change 8, A2 new rules); no playbook changes
+- **Change 8 (E/F extended band at 1.0×, 11/25): verdict KEEP, review extended to 12/23.**
+  - Under 2 weeks of use, too few qualifying extended-band signals to judge (well under 10). Each one was blocked first by the R/R filter or the written band:
+    - 12/7 11:25 F put (+$0.64 after).
+    - 12/8 2:05 F call (likely a loss).
+  - Near-miss volume bars (0.82–0.97×) on 11/30, 12/1 and 12/7 are evidence about the 1.0× bar itself, not the band.
+  - No evidence of underperformance, so not reverted. Process fix carried: write F lines with the extended band when R/R at the far edge still passes.
+- **A2 new rules (owner, 11/25) review: counted 6 trades, 0W/6L, −$339.**
+  - Swoops 3 (#63, #64, #66) −$97; crosses 3 (#67, #68, #69) −$242.
+  - Shadows since 11/25 ≈ −$187 (6).
+  - **About 12 live signals ≈ −$526**, against the 8-month backtest's +$484.
+  - Crosses lose both live and in the backtest. Swoops are mixed (backtest +$579; live counted −$97).
+  - **This is the owner's rule (CLAUDE.md strategy section), so I'm not changing it. Proposals to the owner, in order:**
+    1. **Pause A2 cross entries** (keep swoops on paper only), or pause A2 counted trades entirely until the owner reviews.
+    2. Cap the A2 range width (e.g., skip when the 9:30–9:45 range > $3.50); today's $4.54 range put the stop $3 away.
+    3. Fix the event check: when the news feed is down, look up the Fed/CPI calendar on the web before 9:30, and treat "unverified" as no A2 trades after 1:30 on a possible FOMC day.
+- **Process miss:** the 12/9 2:00 PM event (likely FOMC) wasn't flagged in the pre-market brief.
