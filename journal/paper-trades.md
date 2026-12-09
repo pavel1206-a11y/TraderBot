@@ -10683,3 +10683,11 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** widened to **723.93–726.12** ($2.19) since 10:40.
 - **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left).
 - **ARMED (to 11:57):** none (F R/R < 1.5 both ways; flat VWAP).
+
+**11:57 check (replay 11:42–11:56).** Nothing armed, nothing counted.
+- **11:50 bar:** closed **723.70**, $0.23 under the 723.93 squeeze low, on 122k (≈ 1.1×), QQQ 651.53 breaking too. Unarmed (R/R at arming). It's a slow fade, low 723.49.
+- **Squeeze voided** ($2.63).
+- **SPY:** 723.70, under VWAP ≈ 724.9 (now edging down). QQQ 651.53.
+- **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left).
+- **ARMED (to 12:12):**
+  - **B put:** a 5-min bar tags 724.4–724.9 (VWAP) and closes red on ≥ 1.0× (≈ 110k), QQQ < 653.0. Stop 725.40. Target 722.0 (near the 721.95 morning low). R/R at 724.4 = 2.4/1.0 ✓. **Premium ≤ $80** (day budget).
