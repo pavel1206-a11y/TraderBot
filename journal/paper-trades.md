@@ -10666,3 +10666,11 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** forming at **724.81–726.12** since 10:40 ($1.31). It qualifies at 11:25.
 - **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left); week −$150 ($100 left).
 - **ARMED (to 11:27):** none. Flat VWAP; the squeeze isn't qualified yet. Any line needs a premium ≤ $80.
+
+**11:27 check (replay 11:12–11:26).** Nothing armed, nothing fired.
+- **SPY:** 725.05 (724.45–725.82). VWAP ≈ 725.3, flat. QQQ 653.15.
+- **Squeeze (F):** **724.45–726.12** since 10:40 ($1.68), qualified.
+- **Scoreboard:** 68 trades, −$305.02. Day −$95 ($80 left); week −$150 ($100 left).
+- **ARMED (to 11:42):** none.
+  - F call (a close 726.12–726.42, stop at the mid 725.28, target the 727.62 high): R/R 1.05 ✗.
+  - F put (a close 724.15–724.45, target the 723.18 pivot): R/R 0.86 ✗.
