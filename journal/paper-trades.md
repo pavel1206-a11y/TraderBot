@@ -10767,5 +10767,24 @@ Market data and analysis only, not investment advice.
   - A2 counted: **8, 0W/8L, −$465.**
 - **Note:**
   - **A2:** range 721.95–726.49 ($4.54 wide; mid 724.22). A joint call cross at 9:54–9:55 over the PDH 725.82 (held, unlike 12/8). It peaked at 727.62 at 10:11 and faded through the far mid stop at 10:31, then bounced right back to 725.4. A wide range put the mid stop where the pullback turned.
-  - **2:00 PM:** a scheduled-looking event (10-min volume 1.3M vs ≈ 150k). **Likely the FOMC statement; not confirmed** (news feed down; web search found no 12/9/2026 coverage). SPY went −$6.6 in 15 min (723.3 → 716.7), whipsawed ±$5 into the close (≈ 720.6), low 714.55 at 3:25.
+  - **2:00 PM:** a scheduled-looking event (10-min volume 1.3M vs ≈ 150k). **The FOMC statement** (12/10 check: calendar sources confirm the FOMC decision was 12/9 at 2:00 PM; the outcome isn't verified here). SPY went −$6.6 in 15 min (723.3 → 716.7), whipsawed ±$5 into the close (≈ 720.6), low 714.55 at 3:25.
   - **My pre-market brief said the FOMC was "likely next week". That was wrong or unverified, and it is a process failure.** The 0DTE item-3 event check would have blocked entries near 2:00 anyway (none were armed).
+
+## 2026-12-10 (Thu)
+
+**Pre-market (8:36 ET).** **Week budget $100 left: A2 ($125–175) is SHADOW ONLY this week.** Counted trades need a premium ≤ $100.
+- **SPY** PDH **727.62** / PDL **714.55** (close 724.75). Pre 718.84, **between** (−$8.78 under the PDH, +$4.29 over the PDL). Pre range 718.50–722.25. It dropped ≈ $3 just after 8:30 (CPI).
+- **QQQ** PDH **655.39** / PDL **641.40** (close 653.69). Pre 647.38, **between** (−$8.01 / +$5.98). Pre range 645.00–651.07.
+- **Pivots:**
+  - SPY: P 722.31; R1 730.07; R2 735.38; S1 717.00; S2 709.24.
+  - QQQ: P 650.16; R1 658.92; R2 664.15; S1 644.93; S2 636.17.
+- **SMAs (20/50):** SPY 730.70 / 751.28; QQQ 656.64 / 692.87. Both under both.
+- **Bias: bearish lean.** A post-CPI gap down (SPY −0.8%, QQQ −1.0%) under the pivot, the day after the FOMC whipsaw (714.55–724.96 in the last 2 hours).
+  - The S1 717.00 and PDL 714.55 are the sweep levels (the owner's read: a sweep of 714.55 that reverses → calls).
+  - Expect wide ranges.
+- **Events (checked on the web this time, per the 12/9 fix):**
+  - **CPI (Nov) at 8:30 ET today: already out.**
+  - **FOMC was 12/9 at 2:00 PM** (calendar sources confirm the date; the outcome isn't verified here), so yesterday's 2:00 drop was the FOMC.
+  - Fed speakers 12/11; Costco reports after today's close.
+  - Nothing else scheduled during today's session → no event filter today.
+- **A2:** mark the 9:30–9:45 high/low; entries 9:45–10:15 (shadow only, week budget). With post-CPI ranges likely wide (> $3.50), see the 12/9 range-width proposal.
