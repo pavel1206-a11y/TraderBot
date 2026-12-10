@@ -10867,3 +10867,11 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 11:57):** none. No squeeze; VWAP far; puts have no room to the 709.24 S2.
   - WATCH: a 5-min close > 713.30 (the base top) on ≥ 1.0× with QQQ > 643.45 → re-score an E call toward VWAP (≈ 717).
+
+**11:57 check (replay 11:42–11:56).** Nothing armed; the WATCH call didn't trigger (no close > 713.30).
+- **Sweep sample #2 failed:** a new low **709.24 = S2 exactly** (11:50) on 933k at 11:45 (≈ 2.5×). Now a bounce to 711.16 off S2. QQQ low 639.07, now 641.42.
+- **SPY:** 711.16. VWAP ≈ 716.8, falling. −$16.3 from the high: a strong trend day down.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 12:12):** none.
+  - Puts: S2 has been hit; no next level within 1.5R.
+  - Calls: against the trend under a falling VWAP. B put needs a pullback to ≈ 716.
