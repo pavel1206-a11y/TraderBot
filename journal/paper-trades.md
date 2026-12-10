@@ -10788,3 +10788,16 @@ Market data and analysis only, not investment advice.
   - Fed speakers 12/11; Costco reports after today's close.
   - Nothing else scheduled during today's session → no event filter today.
 - **A2:** mark the 9:30–9:45 high/low; entries 9:45–10:15 (shadow only, week budget). With post-CPI ranges likely wide (> $3.50), see the 12/9 range-width proposal.
+
+**9:42 check (opening range forming, 9:30–9:39).** A violent post-CPI reversal up: SPY +$6.6 off the open.
+- **Ranges so far:**
+  - **SPY 717.85–724.48** (mid ≈ 721.17; **$6.63 wide**), now ≈ 723.4. The PDH 727.62 is above; it held over S1 717.00.
+  - **QQQ 646.56–655.83**, ≈ 654.6. **QQQ already poked over its PDH 655.39.**
+  - **SPX 7188.84–7255.84.**
+- **A2 is SHADOW ONLY** (week budget $100 < $125–175).
+- **Range-width warning:** the 12/9 proposal ($3.50 cap) would skip A2 today, $6.6 wide. A mid stop sits ≈ $3+ from either edge.
+- **WATCH (shadow) for 9:45–10:12 (final marks at 9:45):**
+  - A2 call: a 1-min close over the high plus a hold, QQQ over its high/PDH.
+  - A2 put: a close under the low plus a hold.
+  - A2 swoop: a ≥ $0.05 poke past a mark that closes back inside (QQQ's PDH poke is the one to watch for a swoop put).
+  - Counted lines only with a premium ≤ $100 (B/E/F, from later checks).
