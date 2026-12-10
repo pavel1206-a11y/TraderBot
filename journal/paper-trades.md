@@ -10822,3 +10822,12 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** unchanged, 68 trades, −$305.02. Shadows today: A2 swoop call −$49.
 - **ARMED (to 10:27):**
   - **B put:** a 5-min bar tags 720.5–721.2 (VWAP) and closes red on ≥ 1.0× (≈ 450k 5-min avg), QQQ < 652.0. Stop 721.80. Target S1 717.00. R/R at 720.5 = 3.5/1.3 ✓. **Counted only if the premium ≤ $100**, else shadow.
+
+**10:27 check (replay 10:12–10:26).** The B put didn't fire (no bounce to VWAP; highs ≤ 719.45). A trend-down leg.
+- **SPY broke the PDL 714.55:** the 10:20 close **713.97** ($0.58 under) on 315k (≈ 0.8× a ≈ 400k average). QQQ 643.82, under its 646.56 morning low.
+- Not an E signal: volume under 1.0×; it wasn't armed; past the regular band.
+- **SPY:** 713.97, a −$11.6 swing off the 725.58 high. VWAP ≈ 720.3, falling.
+- **Scoreboard:** unchanged, 68 trades, −$305.02. Shadow today: −$49.
+- **ARMED (to 10:42)** (counted only if the premium ≤ $100):
+  - **E put (continuation):** a 5-min close 713.62–713.92 (a new low, under the 10:20 low) on ≥ 1.0× (≈ 400k), QQQ < 643.79. Stop 715.20. Target S2 709.24. R/R at 713.62 = 4.4/1.6 ✓.
+  - **WATCH (the owner's read, not a playbook setup):** a PDL sweep-and-reverse, i.e. a 5-min close back over 714.55 with QQQ back over 645.2 → note for the sweep-setup study; no trade.
