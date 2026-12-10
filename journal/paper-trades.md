@@ -10859,3 +10859,11 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** forming at **711.18–713.30** since 10:55 ($2.12). It qualifies at 11:40.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 11:42):** none. The squeeze isn't qualified yet; the F put's next level is S2 709.24 (R/R to be checked at 11:42).
+
+**11:42 check (replay 11:27–11:41).** Nothing armed, nothing fired.
+- **The 11:35 bar swept to 710.01** (under the 711.14 squeeze low) on **790k (≈ 3×)** and closed back inside at 711.37. QQQ swept 640.15 and closed 641.70. A sweep-and-hold of the lows on heavy volume (sweep-study sample #2).
+- **The squeeze is voided** (710.01–713.30, $3.29).
+- **SPY:** 711.37; VWAP ≈ 717.4, falling. QQQ 641.70.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 11:57):** none. No squeeze; VWAP far; puts have no room to the 709.24 S2.
+  - WATCH: a 5-min close > 713.30 (the base top) on ≥ 1.0× with QQQ > 643.45 → re-score an E call toward VWAP (≈ 717).
