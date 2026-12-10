@@ -10844,3 +10844,12 @@ Market data and analysis only, not investment advice.
 - **SPY:** 714.55, chop at 712.76–716.36 on the PDL. VWAP ≈ 719.1, falling. QQQ 644.90.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 11:12):** none (chop at the PDL; no squeeze; VWAP far).
+
+**11:12 check (replay 10:57–11:11).** Nothing armed, nothing fired.
+- **The PDL reclaim failed:** the 10:55 bar broke to 711.53 (close 711.66), a new low **711.18** at 11:00. QQQ broke its PDL 641.40 (low 640.46).
+- **Sweep-study note:** the 10:40 reclaim gave +$0.76, then failed $3.4 lower. One sample against.
+- **SPY:** 712.24. VWAP ≈ 718.4, falling. A trend-down day (−$14.4 from the 725.58 high).
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 11:27):** none.
+  - E put under 711.18 → the target S2 709.24 gives R/R < 1 with a stop over 712.70.
+  - B put needs a pullback to the VWAP ≈ 718, $6 away.
