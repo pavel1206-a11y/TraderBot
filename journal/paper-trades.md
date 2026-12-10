@@ -10853,3 +10853,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:27):** none.
   - E put under 711.18 → the target S2 709.24 gives R/R < 1 with a stop over 712.70.
   - B put needs a pullback to the VWAP ≈ 718, $6 away.
+
+**11:27 check (replay 11:12–11:26).** Nothing armed, nothing fired.
+- **SPY:** 711.65, a base at 711.18–713.30 on lighter volume (136–280k). VWAP ≈ 717.9, falling. QQQ 641.65.
+- **Squeeze (F):** forming at **711.18–713.30** since 10:55 ($2.12). It qualifies at 11:40.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 11:42):** none. The squeeze isn't qualified yet; the F put's next level is S2 709.24 (R/R to be checked at 11:42).
