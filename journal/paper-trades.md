@@ -10811,3 +10811,14 @@ Market data and analysis only, not investment advice.
   - A2 call: a 1-min close > 725.58 plus a hold, QQQ > 657.37. Shadow; stop 721.62.
   - A2 put: a 1-min close < 717.85 plus a hold. Shadow.
   - Counted lines: none yet (B/E/F later, premium ≤ $100).
+
+**10:12 check (replay 9:57–10:11).** An A2 put cross on SPY alone; a swoop call shadow, stopped.
+- **A2 put (SPY):** 10:07 close 717.83 < 717.85 (by $0.02), 10:08 close 717.18 holds. **But QQQ stayed over its 646.56 low (648.47)** → no joint signal, no trade.
+- **A2 swoop call (cross undone, SHADOW; week budget):**
+  - 10:09 closed back inside at 718.86 (wick 716.97, $0.88 past the mark); QQQ didn't conflict.
+  - Shadow **722C @ $1.49** (10:09 close 1.47 + $0.02). Stop the wick − $0.10 = 716.87.
+  - **10:10 bar went to 716.77 → stopped**; 722C ≈ $1.00 → **shadow ≈ −$49.**
+- **Now:** SPY 718.12 (the low 716.77 is over the PDL 714.55); QQQ 649.55. VWAP ≈ 721.2, falling. Whippy.
+- **Scoreboard:** unchanged, 68 trades, −$305.02. Shadows today: A2 swoop call −$49.
+- **ARMED (to 10:27):**
+  - **B put:** a 5-min bar tags 720.5–721.2 (VWAP) and closes red on ≥ 1.0× (≈ 450k 5-min avg), QQQ < 652.0. Stop 721.80. Target S1 717.00. R/R at 720.5 = 3.5/1.3 ✓. **Counted only if the premium ≤ $100**, else shadow.
