@@ -10887,3 +10887,9 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** forming at **709.24–711.97** since 11:45 ($2.73, too wide). Tighter since 12:05: 709.37–711.93.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 12:42):** none. Price is sitting on S2; a break has no mapped level for a target (no R/R); calls are against a falling VWAP.
+
+**12:42 check (replay 12:27–12:41).** Nothing armed, nothing fired.
+- **SPY:** 709.22, grinding along S2 (708.88–710.00), now a hair under 709.24. VWAP ≈ 715.4. QQQ 639.17.
+- **Squeeze (F):** forming at **708.88–710.50** since 12:10 ($1.62). It qualifies at 12:55.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 12:57):** none. The squeeze isn't qualified yet. A put break has no mapped level below S2 (the 50-day context is far). Watch at 12:57 for an F line with R/R to a measured move.
