@@ -10875,3 +10875,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 12:12):** none.
   - Puts: S2 has been hit; no next level within 1.5R.
   - Calls: against the trend under a falling VWAP. B put needs a pullback to ≈ 716.
+
+**12:12 check (replay 11:57–12:11).** Nothing armed, nothing fired.
+- **SPY:** 710.22, basing at 709.24–711.97 above S2. VWAP ≈ 716.3, falling. QQQ 640.11.
+- **Squeeze (F):** forming at **709.24–711.97** since 11:45 ($2.73, too wide; 709.42–711.97 since 11:50 is $2.55, still over $2.50).
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 12:27):** none (a base at S2 with no clear R/R; VWAP $6 away).
