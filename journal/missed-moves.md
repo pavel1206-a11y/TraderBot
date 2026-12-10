@@ -523,3 +523,12 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:11–10:32 | −$3.95 (727.62 → 723.67) | A fade from the A2-cross high; QQQ off 655.39 | (none: we were long #69) | #69 was on the other side and stopped at the far mid stop. No put line while the call was open. |
 | 2:00–2:15 | −$6.6 (723.3 → 716.7) | The 2:00 PM event (likely FOMC), 10-min volume ≈ 8× | none (0DTE item 3) | A scheduled event: the 0DTE rules block entries into it. Nothing was armed, and the $80 day budget was too small anyway. **Process miss: the event wasn't flagged pre-market.** |
 | 2:15–2:35 | +$5.2 (716.7 → 721.9) | The post-event whipsaw | none | Same: event volatility and the entry cutoff at 2:30. |
+
+### 2026-12-10
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:51–10:30 | −$11.3 (724.0 → 712.76) | A fade from the post-CPI high; SPY's 10:07 close under the A2 low 717.85; QQQ lagged (stayed over its low) | A2 put | No joint cross (QQQ over 646.56), and A2 was shadow-only this week. The swoop call (cross undone) shadow was stopped in 1 min. |
+| 10:40–11:05 | −$5.2 (716.36 → 711.18) | The failed PDL 714.55 reclaim; QQQ broke its PDL | E put | Nothing armed (chop at the PDL); the next level S2 was inside 1.5R. |
+| 11:35–12:00 | −$4.1 (713.3 → 709.24) | A 3× volume sweep of 710 that failed; a new low at S2 | E put | No mapped target under S2. |
+| 12:40–1:05 | −$4.6 (710.5 → 705.86) | A grind under S2 on ≈ 1.1×, before the base qualified | F put | The base broke 10 min before qualifying (45-min rule); no target level below S2. |

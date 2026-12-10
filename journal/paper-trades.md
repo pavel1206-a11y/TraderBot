@@ -10929,3 +10929,19 @@ Market data and analysis only, not investment advice.
 **2:27 check.** No lines armed after 2:15; the entry cutoff is 2:30. Flat; scoreboard 68 trades, −$305.02. EOD at 3:47.
 
 **2:42 check.** Past the 2:30 entry cutoff; no ARMED list. Flat; scoreboard 68 trades, −$305.02. EOD at 3:47.
+
+**3:47 EOD (2026-12-10).** **No counted trades; one shadow; no open positions.**
+- **Shadow:** A2 swoop call 722C @ $1.49 (10:09) → stopped 10:10 at ≈ $1.00, ≈ −$49 (shadow: the week budget was below A2 premiums).
+- **Day $0; week −$150** ($100 left).
+- **Scoreboard:** **68 trades, 30W/38L, −$305.02.**
+  - A2 counted: 8, 0W/8L, −$465.
+  - A2 shadows since 11/25: ≈ −$236 (7).
+- **Note:**
+  - **A2:** range 717.85–725.58 (**$7.73 wide** after CPI). No joint cross (QQQ didn't confirm SPY's 10:07 put cross). A 1-bar swoop call shadow stopped in 1 minute.
+  - **The day:** a post-CPI open up to 725.58, then a **trend day down −$20.7** to 704.21 (close ≈ 705.05, −2.7%).
+  - Every continuation leg was blocked:
+    - E volume bars at 0.8–0.97×.
+    - Closes past the band.
+    - No mapped level for a put target under S2 709.24.
+    - B never got a pullback to VWAP.
+  - The 3rd trend day in 8 sessions where E/B missed every leg.

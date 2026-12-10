@@ -274,3 +274,13 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
     2. Cap the A2 range width (e.g., skip when the 9:30–9:45 range > $3.50); today's $4.54 range put the stop $3 away.
     3. Fix the event check: when the news feed is down, look up the Fed/CPI calendar on the web before 9:30, and treat "unverified" as no A2 trades after 1:30 on a possible FOMC day.
 - **Process miss:** the 12/9 2:00 PM event (likely FOMC) wasn't flagged in the pre-market brief.
+
+### 2026-12-10 EOD observations (no playbook changes)
+- **Trend day #3 (with 11/25 and 12/7) where E/B missed every continuation leg.**
+  - E volume bars 0.80–0.97×.
+  - Closes past the band.
+  - No mapped put target below S2.
+  - B never got a VWAP pullback (price stayed $5–8 under VWAP).
+- **Plan (needs evidence first, ≥ 20 sessions):** test, as one change for setup E, a **trend-day mode**: when SPY is ≥ $3 under a falling VWAP after 10:30, allow E continuation at ≥ 0.8× volume, with the target = the prior swing low − 1 ATR(5m) when no pivot level exists. Replay before any change. Change 8 stays as is meanwhile.
+- **A2 range width:** 3 days in a row of wide ranges ($4.54, $7.73, and $4.5 on 12/4 → losses/shadows). More support for the owner proposal of a range cap of ≈ $3.50.
+- **Sweep study (the owner's PDH/PDL read):** 3 samples today, all failed or small on a trend day: the 10:25/10:40 PDL reclaims gave ≤ $0.76 before failing; the 11:35 sweep of 710 failed. The candidate setup needs a trend filter (avoid fading a trend day).
