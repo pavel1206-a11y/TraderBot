@@ -10899,3 +10899,9 @@ Market data and analysis only, not investment advice.
 - **SPY:** a slow grind lower, −$17.7 from the high. VWAP ≈ 715.0. QQQ 638.49.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 1:12):** none. No base; no mapped level below for a put target (the S2 709.24 is now overhead); calls are counter-trend.
+
+**1:12 check (replay 12:57–1:11).** Nothing armed, nothing fired.
+- **SPY:** a new low **705.86** (1:05), then bounced to 707.87 (a 1:05 hammer on 335k). −$19.7 from the high. QQQ 637.53 (low 635.47).
+- VWAP ≈ 714.4, falling. A trend-down day.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 1:27):** none. No base. The B put needs a pullback to ≈ 714 ($6 away). Puts at new lows have no mapped target; calls are counter-trend.
