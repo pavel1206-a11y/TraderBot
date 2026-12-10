@@ -10905,3 +10905,9 @@ Market data and analysis only, not investment advice.
 - VWAP ≈ 714.4, falling. A trend-down day.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 1:27):** none. No base. The B put needs a pullback to ≈ 714 ($6 away). Puts at new lows have no mapped target; calls are counter-trend.
+
+**1:27 check (replay 1:12–1:26).** Nothing armed, nothing fired.
+- **SPY:** 706.78, basing at 705.86–707.97 since 1:00 ($2.11; 25 min). VWAP ≈ 713.9, falling. QQQ 636.34.
+- **Squeeze (F):** forming at 705.86–707.97. It qualifies at 1:45.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 1:42):** none (the base is not qualified; VWAP far).
