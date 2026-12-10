@@ -10917,3 +10917,9 @@ Market data and analysis only, not investment advice.
 - VWAP ≈ 713.4. QQQ 634.48 (new lows).
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 1:57):** none (no qualified base; no mapped put target; counter-trend calls).
+
+**1:57 check (replay 1:42–1:56).** Nothing armed, nothing fired.
+- **SPY:** a low **704.87** (1:40), bouncing to 706.50. VWAP ≈ 713.0. QQQ 635.81 (low 633.74).
+- **Squeeze:** 704.87–707.00 since 1:25 ($2.13). It qualifies only at 2:10.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 2:12; last list):** none. The base qualifies at 2:10, leaving one bar before 2:15; a trend-day bounce under a falling VWAP.
