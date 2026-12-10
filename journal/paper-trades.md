@@ -10893,3 +10893,9 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** forming at **708.88–710.50** since 12:10 ($1.62). It qualifies at 12:55.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 12:57):** none. The squeeze isn't qualified yet. A put break has no mapped level below S2 (the 50-day context is far). Watch at 12:57 for an F line with R/R to a measured move.
+
+**12:57 check (replay 12:42–12:56).** Nothing armed, nothing fired.
+- **12:45 bar:** closed **708.13** under the 708.88 base low on 232k (≈ 1.1×), QQQ 638.20 breaking too. It came **before the base qualified as a squeeze (12:55)** and wasn't armed. A new low 707.91; now 708.34 (+$0.43 off the low).
+- **SPY:** a slow grind lower, −$17.7 from the high. VWAP ≈ 715.0. QQQ 638.49.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 1:12):** none. No base; no mapped level below for a put target (the S2 709.24 is now overhead); calls are counter-trend.
