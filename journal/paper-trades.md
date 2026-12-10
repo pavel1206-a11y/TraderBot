@@ -10925,3 +10925,5 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 2:12; last list):** none. The base qualifies at 2:10, leaving one bar before 2:15; a trend-day bounce under a falling VWAP.
 
 **2:12 check.** Nothing armed at 1:57; nothing to replay. Flat; scoreboard 68 trades, −$305.02 (day $0; shadow −$49). No ARMED list after 2:15; no entries after 2:30. EOD at 3:47.
+
+**2:27 check.** No lines armed after 2:15; the entry cutoff is 2:30. Flat; scoreboard 68 trades, −$305.02. EOD at 3:47.
