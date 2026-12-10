@@ -10801,3 +10801,13 @@ Market data and analysis only, not investment advice.
   - A2 put: a close under the low plus a hold.
   - A2 swoop: a ≥ $0.05 poke past a mark that closes back inside (QQQ's PDH poke is the one to watch for a swoop put).
   - Counted lines only with a premium ≤ $100 (B/E/F, from later checks).
+
+**9:57 check (replay 9:42–9:56, 1-min).** No A2 signal.
+- **Final A2 marks (9:30–9:45):** SPY **717.85–725.58** (mid 721.72; **$7.73 wide**). QQQ **646.56–657.37**.
+- **Since 9:45:** SPY 721.32–724.18, every close inside, no poke past either mark. QQQ ticked 657.43 at 9:56 (over its 657.37 high) alone. No joint signal.
+- **Now:** SPY 723.23; VWAP ≈ 722.6, chop. QQQ 656.61.
+- **Scoreboard:** 68 trades, −$305.02. Day $0; week −$150 ($100 left).
+- **WATCH (to 10:12; A2 shadow only; the range > $3.50 proposal would skip it anyway):**
+  - A2 call: a 1-min close > 725.58 plus a hold, QQQ > 657.37. Shadow; stop 721.62.
+  - A2 put: a 1-min close < 717.85 plus a hold. Shadow.
+  - Counted lines: none yet (B/E/F later, premium ≤ $100).
