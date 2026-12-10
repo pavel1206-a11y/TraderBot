@@ -10838,3 +10838,9 @@ Market data and analysis only, not investment advice.
 - **SPY:** 714.01, chopping around the PDL (712.76–715.34). VWAP ≈ 719.6, falling. QQQ 644.08.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 10:57):** none. Price is at the PDL with chop and no clean level-to-target: S2 709.24 below, VWAP far above.
+
+**10:57 check (replay 10:42–10:56).** Nothing armed, nothing fired.
+- **Sweep watch (the owner's read, notes only):** the 10:40 bar closed **715.60**, back over the PDL 714.55, with QQQ 646.06 > 645.2, a clean reclaim after the 712.76 sweep. It went to 716.36 (+$0.76) and is back at 714.55 now. A small follow-through; logged for the sweep-setup study.
+- **SPY:** 714.55, chop at 712.76–716.36 on the PDL. VWAP ≈ 719.1, falling. QQQ 644.90.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 11:12):** none (chop at the PDL; no squeeze; VWAP far).
