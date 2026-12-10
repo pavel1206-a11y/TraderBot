@@ -10911,3 +10911,9 @@ Market data and analysis only, not investment advice.
 - **Squeeze (F):** forming at 705.86–707.97. It qualifies at 1:45.
 - **Scoreboard:** unchanged, 68 trades, −$305.02.
 - **ARMED (to 1:42):** none (the base is not qualified; VWAP far).
+
+**1:42 check (replay 1:27–1:41).** Nothing armed, nothing fired.
+- **SPY:** a slow leak to a new low **705.15**, now 705.46. The 1:25 close 705.79 under the base low 705.86 (by $0.07) came before the base qualified (1:45) and on 229k (≈ 0.9×) → not an F.
+- VWAP ≈ 713.4. QQQ 634.48 (new lows).
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 1:57):** none (no qualified base; no mapped put target; counter-trend calls).
