@@ -10831,3 +10831,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:42)** (counted only if the premium ≤ $100):
   - **E put (continuation):** a 5-min close 713.62–713.92 (a new low, under the 10:20 low) on ≥ 1.0× (≈ 400k), QQQ < 643.79. Stop 715.20. Target S2 709.24. R/R at 713.62 = 4.4/1.6 ✓.
   - **WATCH (the owner's read, not a playbook setup):** a PDL sweep-and-reverse, i.e. a 5-min close back over 714.55 with QQQ back over 645.2 → note for the sweep-setup study; no trade.
+
+**10:42 check (replay 10:27–10:41).** The E put did NOT fire.
+- The 10:30 bar closed **713.10**: $0.82 under the 713.92 low, past even the extended band (713.17), and on 389k (**0.97×**). QQQ 642.82 ✓. A miss on the band and the volume bar.
+- **Sweep watch:** the 10:25 bar closed 714.57, back over the PDL 714.55 by $0.02, but QQQ 644.75 < 645.2 → not a clean reclaim. It fell to 712.76 again.
+- **SPY:** 714.01, chopping around the PDL (712.76–715.34). VWAP ≈ 719.6, falling. QQQ 644.08.
+- **Scoreboard:** unchanged, 68 trades, −$305.02.
+- **ARMED (to 10:57):** none. Price is at the PDL with chop and no clean level-to-target: S2 709.24 below, VWAP far above.
