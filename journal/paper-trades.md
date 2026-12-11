@@ -11232,3 +11232,12 @@ Market data and analysis only, not investment advice.
      - Stop: the midpoint or the breakout bar's high + $0.10. Target 703.78.
      - Price is still above VWAP, so check the "SPY/QQQ agree" filter.
   3. **B call:** a VWAP tag (≈ 706.4–706.9) that closes back up, with QQQ above 640.
+
+**Owner's real trades, 12/11 (from the owner's Robinhood screenshots at 12:36).** These are the owner's own trades, not bot trades.
+- **SPY 711C 0DTE: bought $0.84, sold $2.00, +$116 (+138%).**
+  - From the 711C's 5-min bars: $0.84 was the 10:30 bar close, and the contract sat at $0.72–0.84 until ≈ 11:15. It reached $2.00+ only in the 11:30 bar (high $2.32, close $2.03).
+  - So it was very likely **bought on or after the 10:30 breakout** (the bot's near-miss #1, skipped on ADX 19.3) and **sold into the 11:30 push through P 710.61**. The timing is inferred from the bars, not confirmed.
+- **SPY 711C 0DTE: bought $0.53, sold $0.65, +$12 (+23%).** $0.53 is under every 5-min low since 10:30 ($0.56 was the 10:30 open), so it was likely an earlier entry. Not confirmed.
+- **Owner's week realized: +$101 (+38.4%).**
+- **Comparison:** the bot's counted result today is $0 (#70 scratched at break-even). Its gates (E's ADX ≥ 20, R/R ≥ 1.5) kept it out of the exact leg the owner took.
+- **Proposed study (not a rule change):** replay E without the ADX gate, or with ADX ≥ 18, over at least 20 sessions. Per the standing rule, the playbook changes only if the replay beats the current rule.
