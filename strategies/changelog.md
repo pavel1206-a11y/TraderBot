@@ -294,3 +294,12 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **Unchanged:** the stop at the midpoint ∓ $0.10, the $1.25–1.75 contract, the half-at-+50% exit with the 5-min trail, and the swoop rule (9:45–10:15).
 - **Evidence so far:** one day. On 12/11 the break-and-retest call (entry ≈ 706.48 at 10:40) matches the owner's +$116 real trade. The old cross-and-hold logic missed it (outside 10:15).
 - **To do:** replay break-and-retest on the A2 backtest sessions (journal/backtests) for ≥ 20 sessions and report it in the Friday review.
+
+## 2026-12-11: no new entries after 11:45 AM ET (OWNER rule change)
+- **Owner's words:** "After 11:45 I'm not entering any new trades."
+- **What changed:**
+  - The entry cutoff moves from 2:30 PM to **11:45 AM** for all setups, paper and real.
+  - ARMED lists stop at the 11:42 check.
+  - Setup F's window shrinks to 11:00–11:45. Most F signals came later, so F is effectively parked. B, C and E run 9:45–11:45.
+- **Unchanged:** open trades are still managed to their stop, trail or target, and every 0DTE trade is closed by 3:30.
+- **Note:** today's 12:00 #70 (a scratch) and the 11:45+ near-misses would all have been outside the window.

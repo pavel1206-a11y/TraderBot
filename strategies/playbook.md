@@ -11,7 +11,7 @@ advice.
 |---|---|
 | 8:30–9:25 | **Pre-market brief (SPY and QQQ):** overnight/pre-market move, news and sentiment, today's scheduled events (CPI, jobs, FOMC, Fed speakers, big earnings), key levels (below). Set a bias: bullish, bearish, or no bias. |
 | 9:30–9:45 | **Watch only.** Mark the first 15-minute candle (high and low) for SPY and QQQ: the ORB range (setup A: break on high volume, then trade the flag break). No entries. |
-| 9:45–2:30 | **Hunt:** score setups with the confluence card. Only A-grade or B-grade setups get proposed. Checks every 15 minutes; each one replays and re-arms its triggers (section 10). |
+| 9:45–11:45 | **Hunt (entry cutoff 11:45, owner 2026-12-11; was 2:30):** score setups with the confluence card. Only A-grade or B-grade setups get proposed. Checks every 15 minutes; each one replays and re-arms its triggers (section 10). |
 | By 3:30 | **Flat:** every 0DTE position closed. |
 | After close | **Journal:** log each trade, update running totals and the day-trade count. |
 
@@ -297,7 +297,7 @@ of the move, not the middle of it.
 From the missed-move review (journal/missed-moves.md): 4 of 7 sessions had
 this, each worth $2.70–4.60.
 
-- **When:** 11:00 AM–2:30 PM ET.
+- **When:** 11:00–11:45 AM ET (owner's 11:45 entry cutoff, 2026-12-11; was 2:30 PM).
 - **Squeeze:** SPY stays inside a range no wider than **$2.50** for at least
   **45 minutes** (tighter is better). Mark the range high and low.
 - **Trigger:** a 5-min candle **closes outside** the range on at least **1.0×**
@@ -521,7 +521,7 @@ and were already too far to chase by the next check. The fix: every check
 **arms** its triggers in writing before they happen, and the next check
 **replays** the bars to see whether one fired.
 
-### Arming (every check, 9:45 AM–2:15 PM ET)
+### Arming (every check, 9:45–11:42 AM ET; owner's 11:45 entry cutoff, 2026-12-11)
 
 End each check with an **Armed** list, at most 3 lines, each a complete plan.
 **Volume bar on E and F lines = the setup's own bar (1.0×, or 0.7× with the QQQ
@@ -562,7 +562,7 @@ range break), not 1.5×** (1.5× is only the retired ORB watch). Corrected
   trades won 5 of 22, −9.5R).
 - **Trail trigger on every line:** +1.5R on SPY, written as a price. Reaching
   it starts the trailing exit (section 7); it is not a sale.
-- Valid until: the next check, or 2:30 PM, whichever is sooner. A check
+- Valid until: the next check, or 11:45 AM, whichever is sooner. A check
   re-arms or drops each line.
 
 ### ORB flag lines (setup A, from 2026-10-27; 1-minute bars) — RETIRED with setup A, 2026-11-25

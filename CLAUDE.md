@@ -148,7 +148,9 @@ with the trade plan. Any "no" means no trade.
 **Timing and exits**
 - No entries in the first 15 minutes (9:30–9:45 AM ET), when direction is
   often fake.
-- No new 0DTE entries after 2:30 PM ET, when time decay is fastest.
+- **No new entries after 11:45 AM ET (owner, 2026-12-11).** This applies to every
+  setup, paper and real; it was 2:30 PM. After 11:45, only manage and exit open
+  trades.
 - Close every 0DTE position by 3:30 PM ET. Never hold one into expiration:
   an in-the-money SPY or QQQ contract that auto-exercises means buying 100
   shares (about $76,000 or $71,000), far beyond the account.
