@@ -10945,3 +10945,20 @@ Market data and analysis only, not investment advice.
     - No mapped level for a put target under S2 709.24.
     - B never got a pullback to VWAP.
   - The 3rd trend day in 8 sessions where E/B missed every leg.
+
+## 2026-12-11 (Fri)
+
+**Pre-market brief (8:35 ET).**
+- **SPY PDH $725.58 / PDL $702.75; pre $703.72.** QQQ PDH $657.43 / PDL $631.67; pre $634.29.
+- **Fix for the 12/10 EOD:** written at 3:47, before the last 13 minutes. The full-session low was **702.75** (3:47–4:00), not 704.21. The official close was **703.50** (QQQ 632.60), not ≈ 705.05; the day was −2.9%.
+- **Overnight:** SPY 697.95–706.84; it is flat to the close now. QQQ is +0.3%.
+- **Pivots (classic, from 12/10):**
+  - SPY: P 710.61 · R1 718.47 · R2 733.44 · S1 695.64 · S2 687.78.
+  - QQQ: P 640.57 · R1 649.47 · R2 666.33 · S1 623.71 · S2 614.81.
+- **SMAs:**
+  - SPY: 20-day 727.88, 50-day 750.09.
+  - QQQ: 20-day 653.75, 50-day 690.73.
+  - Both are far below their 20- and 50-day lines, so the bias is **bearish**. A bounce into P 710.6 / R1 718.5 is a fade zone. The open sits right at the PDL (702.75), so expect an A2 test of the PDL early.
+- **Events:** two web searches found no confirmed U.S. release or Fed speaker schedule for 12/11. Unknown, not clear. The FOMC (12/9) and CPI (12/10) have passed. Treat any 10:00 headline as a risk.
+- **Budget:** the week is at −$150, with $100 left. That is below A2's $125–175 premium, so **A2 is shadow-only today**. B/C/E/F are counted only if the premium is ≤ $100.
+- Today is Friday: EOD adds the weekly review (12/7–12/11) and the graduation check.
