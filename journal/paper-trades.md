@@ -11050,3 +11050,20 @@ Market data and analysis only, not investment advice.
   1. **E call:** a fresh 5-min close over the new high 707.44, within 708.19, on volume ≥ 1.0×. ADX ≥ 20 and rising. QQQ over 639.56. Entry is the next bar's close if it holds. Stop is the swing low − $0.05 (≈ 705.48). Target 710.61. Counted if the premium is ≤ $100.
   2. **B call:** a pullback that tags VWAP (≈ 704.2–704.6) and closes back up, with QQQ above 636. Stop under the tag low − $0.10. Target the day high and then 710.61.
   3. **Near-miss tracking:** the E line above (706.48 / 704.68 / 710.61), for the EOD missed-moves row.
+
+**10:57 check (replay 10:42–10:56).** Nothing fired.
+- **E call line (a close over 707.44):**
+  - The 10:50 bar closed **707.75** (inside the band), but on **212k = 0.62×** the prior 10-bar average of 343k.
+  - QQQ closed through its 45-min high (639.81 > 639.56), which lowers the bar to 0.7×. 0.62× is still under it, so **no E**.
+- **B:** no VWAP tag. The low since 10:42 is 705.95; VWAP is ≈ 704.6.
+- **Near-miss E (from 10:30):** the hypothetical 706.48 / 704.68 / 710.61. The high so far is 707.83 and the low 705.95, so it is still open on paper.
+- **ADX data note:** a query started at 10:30 returned ADX 21.4 for the 10:30 bar. The earlier query, warmed up from 12/10, gave 19.35. The short-warm-up value is less reliable, so the 10:42 "ADX < 20" call stands, flagged as **borderline**. ADX is now 25 and rising.
+- **F:** the base since 10:35 is 705.53–707.83 ($2.30). It qualifies at **11:20** if it holds.
+- **4H:** the 9:30 bar is green, ≈ +$4.9 off the open (context only).
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
+- **ARMED (to 11:12):**
+  1. **E call:** a fresh 5-min close over 707.83 on volume ≥ 1.0× (or ≥ 0.7× with a QQQ range break). QQQ over 639.97. ADX ≥ 20 and rising.
+     - Stop 706.32 (the swing low 706.37 − $0.05). Target P 710.61.
+     - For R/R ≥ 1.5 the close must be ≤ **708.04**.
+  2. **B call:** a VWAP tag (≈ 704.6–705) that closes back up, with QQQ above 637.
+  3. **F (from 11:20):** a 5-min close outside 705.53–707.83 on volume ≥ 1.0×, with QQQ breaking the same way.
