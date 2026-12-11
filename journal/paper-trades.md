@@ -10993,3 +10993,21 @@ Market data and analysis only, not investment advice.
   1. **A2 put (shadow):** a joint 1-min close under 702.65 that holds, with QQQ under 631.78. Buy a 0DTE ≈ 700P/701P at $1.25–1.75. Stop at the midpoint + $0.10 = 704.52. Half at +50%, out by 11:00.
   2. **A2 put swoop (shadow):** a poke at least $0.05 over 706.19 that closes back inside. Stop at the wick + $0.10.
   - The call side is used for the day (one per direction).
+
+**10:12 check (replay 9:57–10:11, 1-min bars).** Nothing fired.
+- **A2 put cross:**
+  - SPY closed under 702.65 at 9:59 (702.40) and 10:00 (702.38), with a low of **701.80**.
+  - QQQ closed 632.34 and 632.565, both above its low of 631.78. At 10:00 it poked 631.675 and closed back inside.
+  - There was no joint close, so no trade.
+- **A2 put swoop:** SPY never got near 706.19.
+- **The call side was already used at 9:45.** QQQ's 10:00 poke-and-reclaim of its low would have been a second call, so it isn't taken.
+- **Now:** SPY 703.20, QQQ 634.56.
+- **VWAP:** ≈ **703.65** (computed from the 5-min bars), flat. Price has crossed it about 6 times since 9:45, so the chop filter applies.
+- **B/C/E:** none. The 5-min volume bars are at or below average (331k–472k).
+- **F:** the 10:00–10:11 range is 701.80–704.31 ($2.51), just over the $2.50 cap. It can qualify from 11:00 if it tightens.
+- **4H:** the 9:30 bar, O 702.89, now 703.2. It has an inside-ish, small body (context only).
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
+- **ARMED (to 10:27):**
+  1. **A2 put (shadow, valid only until 10:15):** a joint 1-min close under SPY 702.65 and QQQ 631.78 that holds. Stop 704.52.
+  2. **Watch F after 11:00:** a base of at most $2.50 held for 45+ minutes. Edges are now ≈ 701.80 / 704.31.
+  - After 10:15, no A2 entries.
