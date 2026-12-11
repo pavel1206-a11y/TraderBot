@@ -11094,3 +11094,20 @@ Market data and analysis only, not investment advice.
      - Up: target 712.55, stop ≈ 707.50.
      - Down: target 702.25.
   - **No E call line:** a close over the high 708.43 can't make 1.5R to 710.61 with the swing stop 706.76; the maximum entry would be 708.30.
+
+**11:27 check (replay 11:12–11:26).** Nothing fired.
+- **B call:** no VWAP tag. The low since 11:12 was 707.54; VWAP ≈ 705.3.
+- **F:** the 10:45 base (706.37–708.43) broke **up at 11:15** (close 708.79). That was before it qualified at 11:30, so **not an F**.
+- SPY ran to **710.20** (11:20 bar close 709.73) and QQQ to 643.53.
+- **Near-misses (paper only):**
+  - #1 (E 10:30, 706.48 → target 710.61): high 710.20. Still $0.41 short; open.
+  - #2 (E 11:05, 708.10 → 710.61): same.
+- **The day so far:** the low 701.80 (10:00) to 710.20, ≈ **+$8.4**. A2's swoop call (−$10 shadow) was the only entry. The E gates (ADX 19.3 at 10:30, R/R 1.41 at 11:05) and the F timing kept every leg out. This is for the missed-moves log.
+- **4H:** the 9:30 bar is green, ≈ +$6.8 off the open (context only).
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
+- **ARMED (to 11:42):**
+  1. **E call:** a 5-min close over P **710.61**, within 710.91 (or 711.36 at ≥ 1.0×), on volume ≥ 1.0× (or ≥ 0.7× with QQQ over 643.53).
+     - ADX rising. Entry is the next bar's hold or a 9-EMA pullback.
+     - Stop is the swing low − $0.05 (≈ 708.56 if the 11:20 low holds). Target R1 718.47.
+  2. **B call:** a VWAP tag (≈ 705.3–706) that closes back up, with QQQ above 639. Target 710.2 and then 710.61.
+  3. **F:** no base (the range since 10:45 is now $3.8).
