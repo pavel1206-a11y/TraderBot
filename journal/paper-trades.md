@@ -11241,3 +11241,18 @@ Market data and analysis only, not investment advice.
 - **Owner's week realized: +$101 (+38.4%).**
 - **Comparison:** the bot's counted result today is $0 (#70 scratched at break-even). Its gates (E's ADX ≥ 20, R/R ≥ 1.5) kept it out of the exact leg the owner took.
 - **Proposed study (not a rule change):** replay E without the ADX gate, or with ADX ≥ 18, over at least 20 sessions. Per the standing rule, the playbook changes only if the replay beats the current rule.
+
+**12:57 check (replay 12:42–12:56).** Nothing fired.
+- **SPY:** stayed inside the F base **708.16–710.35** (high 709.92, low 708.42). Now 709.75. QQQ 643.70.
+- **B:** no VWAP tag (VWAP ≈ 706.5, estimated).
+- **F base:** 70 minutes old, $2.19 wide, edges unchanged.
+- **4H:** the 9:30 bar is green, ≈ +$6.9 off the open (context only).
+- **Owner's P&L calendar artifact** was set up at 12:57 with 12/11 = +$128 (2 trades).
+- **Scoreboard:** unchanged, 69 trades, 30W/38L/1 scratch, −$305.02. The week is −$150, with $100 left.
+- **ARMED (to 1:12):**
+  1. **F call:** a 5-min close over 710.35, within 711.10, on volume ≥ 1.0× the 10-bar average (≈ 180k), or ≥ 0.7× with QQQ over 645.28.
+     - Stop: the midpoint 709.26 or the breakout bar's low, whichever is closer, − $0.10.
+     - Target 714.73. A call ≤ $1.00 counts.
+  2. **F put:** a 5-min close under 708.16, within 707.41, with the same volume rule and QQQ under 641.37.
+     - Stop: the midpoint or the bar's high + $0.10. Target 703.78.
+  3. **B call:** a VWAP tag (≈ 706.5–707) that closes back up, with QQQ above 640.
