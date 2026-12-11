@@ -11215,3 +11215,20 @@ Market data and analysis only, not investment advice.
   1. **B call:** a VWAP tag (≈ 706.3–706.8) that closes back up, with QQQ above 640. Stop under the tag low − $0.10. Target 710.6. R/R ≥ 1.5. A premium ≤ $100 counts.
   2. **E put:** off the table. Price is above a rising VWAP, so that would be counter-trend.
   3. **F:** watch for a base of at most $2.50 to form (the earliest qualification is ≈ 1:10 if one starts now).
+
+**12:42 check (replay 12:27–12:41).** Nothing fired.
+- **B call:** no VWAP tag. The low was 708.18; VWAP ≈ 706.4 (estimated).
+- **SPY:** drifting 708.2–709.3, now 708.77. QQQ 642.50.
+- **F squeeze QUALIFIED:** SPY has held **708.16–710.35** ($2.19) since 11:45 (55 min).
+  - Up: target 714.73.
+  - Down: target 703.78. The down side is below VWAP ≈ 706.4, so a put needs a VWAP break to align.
+- **4H:** the 9:30 bar is green, ≈ +$5.9 off the open (context only).
+- **Scoreboard:** unchanged, 69 trades, 30W/38L/1 scratch, −$305.02. The week is −$150, with $100 left.
+- **ARMED (to 12:57):**
+  1. **F call:** a 5-min close over 710.35, within 711.10, on volume ≥ 1.0× the 10-bar average (≈ 230k), or ≥ 0.7× with QQQ over 644.15.
+     - Stop: the midpoint 709.26 or the breakout bar's low, whichever is closer, − $0.10.
+     - Target 714.73. A 0DTE call ≤ $1.00 counts.
+  2. **F put:** a 5-min close under 708.16, within 707.41, with the same volume rule and QQQ under 641.37.
+     - Stop: the midpoint or the breakout bar's high + $0.10. Target 703.78.
+     - Price is still above VWAP, so check the "SPY/QQQ agree" filter.
+  3. **B call:** a VWAP tag (≈ 706.4–706.9) that closes back up, with QQQ above 640.
