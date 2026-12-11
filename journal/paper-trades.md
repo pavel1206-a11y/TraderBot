@@ -10986,7 +10986,7 @@ Market data and analysis only, not investment advice.
   - The 9:46 bar hit a low of 702.34, so it was **stopped at 9:46**. The 707C was ≈ $1.30, so ≈ **−$10** (shadow).
 - **Put cross, not a trade.** SPY closed 702.34 under the low at 9:46, but QQQ held 632.10 > 631.78, so there was no joint cross. SPY closed back inside at 9:47 (703.09).
 - **Since then:** chop at 703–704.6, now 703.98. QQQ 635.02, inside its range.
-- **B/C/E/F:** none. Price is chopping across VWAP (≈ 703.9) and the open is flat, so the no-trade filter applies. F can't form before 11:00.
+- **B/C/E/F:** none. Price is chopping across VWAP (≈ 703.9, estimated from the bars, not computed) and the open is flat, so the no-trade filter applies. F can't form before 11:00.
 - **4H:** the 9:30 bar is opening near 702.9, still early (context only).
 - **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
 - **ARMED (to 10:12):**
