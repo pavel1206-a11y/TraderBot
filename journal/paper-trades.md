@@ -11256,3 +11256,14 @@ Market data and analysis only, not investment advice.
   2. **F put:** a 5-min close under 708.16, within 707.41, with the same volume rule and QQQ under 641.37.
      - Stop: the midpoint or the bar's high + $0.10. Target 703.78.
   3. **B call:** a VWAP tag (≈ 706.5–707) that closes back up, with QQQ above 640.
+
+**1:12 check (replay 12:57–1:11).** Nothing fired.
+- **SPY:** 709.14–709.91 inside the F base 708.16–710.35, now 709.72. QQQ 643.51.
+- **Volume:** thin (114–164k).
+- **F base:** 85 minutes old; the inner coil is now $0.77.
+- **Rules change (owner, 12:57):** A2 is now SPY break-and-retest, 9:45–11:00, SPY contracts only. See the changelog. It takes effect from Monday's checks; the routines are updated.
+- **Scoreboard:** unchanged, 69 trades, 30W/38L/1 scratch, −$305.02. The week is −$150, with $100 left.
+- **ARMED (to 1:27):**
+  1. **F call:** a 5-min close over 710.35, within 711.10, on volume ≥ 1.0× (≈ 170k) or ≥ 0.7× with QQQ over 645.28. Target 714.73.
+  2. **F put:** a 5-min close under 708.16, within 707.41, with the same volume rule and QQQ under 641.37. Target 703.78.
+  3. **B call:** a VWAP tag (≈ 706.6–707) that closes back up, with QQQ above 640.
