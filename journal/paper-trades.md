@@ -11159,3 +11159,41 @@ Market data and analysis only, not investment advice.
      - Void on a 5-min close under 708.11. Buy a 0DTE call ≤ $1.00.
   2. **B call:** a VWAP tag (≈ 706–706.5) that closes back up, with QQQ above 640.
   3. **QQQ confirmation:** back over 643.
+
+**12:12 check (replay 11:57–12:11).** **Trade #70 OPENED (armed, replayed): E call, counted.**
+- **Fill:** the 11:55 bar had a low of **708.86**, under the 9 EMA (709.05 prior / 709.10 on-bar), and closed **709.31**, above the EMA and under 712.25. The armed entry fired.
+- **#70:** a 0DTE **SPY 712C @ $0.85** (ask; last $0.83 at 11:59), entered at 12:00. **Premium $85**, within the 10% cap and the $100 left this week.
+  - **Stop (underlying):** 708.11, from the 11:50 swing low of 708.16.
+  - **Target:** R1 **718.47**.
+  - **Plan:** 1R = $1.20. At +1.5R (SPY 711.11) the 1.5R trail starts. Out by 3:30.
+- **Score card (E):**
+
+  | Factor | Reading | ✓ |
+  |---|---|---|
+  | Trigger | 11:30 close 710.85 through P 710.61 | ✓ |
+  | Volume | 1.19× | ✓ |
+  | ADX | 35, rising | ✓ |
+  | QQQ | confirms | ✓ |
+  | VWAP | above, rising | ✓ |
+  | Entry | first 9-EMA pullback that held (11:55) | ✓ |
+  | R/R | (718.47 − 709.31) / 1.20 = 7.6 | ✓ |
+  | Grade | **B** (a trend day after a choppy open; no stacked HTF level) | |
+
+- **0DTE checklist:**
+  1. Bullish: above a rising VWAP. ✓
+  2. Higher lows 708.16 → 708.44 → 708.81, plus a confirming EMA hold. ✓
+  3. No known scheduled event. The web search found none, so this is **unverified**. ✓
+  4. $85, within the cap and the budget. ✓
+- **Play-forward to 12:11:**
+  - SPY low 708.44 (12:00 bar), above the stop. High **710.17** (12:05 close).
+  - **712C high $1.12 (12:10), +32%.** Per section 6, +30% → the option stop goes to **break-even, $0.85**.
+  - Last **$0.98** (+15%). **OPEN.**
+- **Week:** −$150 realized; #70 risks $85.
+- **ARMED / management (to 12:27):**
+  1. **#70:**
+     - The option stop is break-even $0.85. The underlying stop is 708.11.
+     - At SPY ≥ 711.11 (+1.5R), the trail goes to 1.5R ($1.80) behind the best SPY price.
+     - The 30-min time stop is moot: it moved in favor.
+     - Target 718.47.
+  2. **No new entries while #70 is open.** Total-risk room is fine, but the week's budget is used.
+  3. **QQQ confirmation:** holds over 642.
