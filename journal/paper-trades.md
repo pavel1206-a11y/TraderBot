@@ -11286,3 +11286,5 @@ Market data and analysis only, not investment advice.
   1. **F call:** a 5-min close over 710.35, within 711.10, on volume ≥ 1.0× (≈ 150k) or ≥ 0.7× with QQQ over 645.28. Target 714.73.
   2. **F put:** a 5-min close under 708.16, within 707.41, with the same volume rule and QQQ under 641.37. Target 703.78.
   3. **B call:** a VWAP tag (≈ 706.8–707.2) that closes back up, with QQQ above 640.
+
+**1:46 owner rule: no new entries after 11:45 AM ET, effective now.** The 1:42 ARMED lines (F call, F put, B call) are **cancelled**. No paper trades are open. The rest of today is EOD only.
