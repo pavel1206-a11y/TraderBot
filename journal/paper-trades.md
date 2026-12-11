@@ -11138,3 +11138,24 @@ Market data and analysis only, not investment advice.
      - Buy a 0DTE SPY call at the ask, ≤ $1.00 (≈ 713–714C), so it counts.
   2. **B call:** a VWAP tag (≈ 705.8–706.5) that closes back up, with QQQ above 640.
   3. **QQQ confirmation:** holds over 643.
+
+**11:57 check (replay 11:42–11:56).** No counted trade. There is one **ambiguous fill**, flagged for the owner.
+- **E call entry line ("tags the 9 EMA (≈ 709.0–709.5) and closes back above it"):**
+  - The 11:40 bar had a low of **709.22** (inside the written zone) and closed 709.56, but the EMA itself was **709.15**. It missed a true tag by **$0.07**.
+  - **Ruled not filled.** The rule says "tags the 9 EMA", and the zone was only an approximation.
+  - **If it had filled:** entry 709.56, stop 708.56. The 11:45 bar hit a low of **708.355**, so it would have been **stopped** for an ≈ −$1.00 SPY move, ≈ −$30 on a ≈ $1 call (estimated, not checked against option bars).
+  - Noted so the ruling isn't read as convenient. **Fix for the future: write armed EMA lines as "low ≤ EMA", not as a price zone.**
+- **After that:**
+  - The 11:45 bar crossed the EMA (709.07) and closed 708.75, under it, so it didn't hold.
+  - The 11:50 bar had a low of **708.16** (under the 708.56 stop level) and closed 708.97, still under the EMA (709.05).
+  - No 5-min close under 708.56, so the setup is not voided, but the swing low is now 708.16.
+- **Now:** SPY 708.97, QQQ 642.16 (off 645.28). VWAP ≈ 706 (estimated), rising.
+- **F:** the base since 11:30 is 708.16–711.43 ($3.27), too wide.
+- **4H:** the 9:30 bar is green, ≈ +$6.1 off the open (context only).
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
+- **ARMED (to 12:12):**
+  1. **E call entry:** a 5-min bar with **low ≤ the 9 EMA (≈ 709.0)** that **closes above the EMA**, at or under 712.25.
+     - Stop 708.11 (the new swing low 708.16 − $0.05). Target 718.47.
+     - Void on a 5-min close under 708.11. Buy a 0DTE call ≤ $1.00.
+  2. **B call:** a VWAP tag (≈ 706–706.5) that closes back up, with QQQ above 640.
+  3. **QQQ confirmation:** back over 643.
