@@ -11067,3 +11067,30 @@ Market data and analysis only, not investment advice.
      - For R/R ≥ 1.5 the close must be ≤ **708.04**.
   2. **B call:** a VWAP tag (≈ 704.6–705) that closes back up, with QQQ above 637.
   3. **F (from 11:20):** a 5-min close outside 705.53–707.83 on volume ≥ 1.0×, with QQQ breaking the same way.
+
+**11:12 check (replay 10:57–11:11).** The E call **triggered but failed its R/R gate**. No trade.
+- **Trigger:** the 10:55 bar closed **707.96**, over 707.83 and within ≤ 708.04.
+  - Volume was 275k, **0.87×** the prior 10-bar average of 317k.
+  - QQQ closed 640.21, through its 45-min high of 639.97, which lowers the bar to **0.7×**, so the volume passes.
+  - ADX was 25 and rising. QQQ confirms. **The trigger passed.**
+- **Entry rule:**
+  - The 11:00 bar closed **706.88**, back under the level, so there was no hold.
+  - The first 9-EMA pullback that held was the 11:05 bar: low 706.82 vs EMA ≈ 706.86, close **708.10**.
+  - That gives an entry of 708.10.
+- **R/R:**
+  - The swing stop is 706.32 (the 10:50 swing low 706.37 − $0.05, farther than the breakout low 707.27 − $0.10).
+  - Risk is $1.78. The reward to P 710.61 is $2.51.
+  - **R/R 1.41 < 1.5, so it is skipped**, by $0.06 of entry (the 10:57 line said ≤ 708.04).
+  - Logged as near-miss #2 for the EOD.
+- **11:05 re-close at 708.10:** volume 249k = 0.82× (avg 303k), and QQQ made no range break. Volume fails anyway.
+- **Near-miss #1 (10:30 E, 706.48 / 704.68 / 710.61):** high 708.43. Still open on paper.
+- **VWAP:** ≈ **704.9** (computed), rising. SPY 708.1, QQQ 640.6.
+- **F:** the base since 10:45 is **706.37–708.43** ($2.06). It qualifies at **11:30**.
+- **4H:** the 9:30 bar is green, ≈ +$5.2 off the open (context only).
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
+- **ARMED (to 11:27):**
+  1. **B call:** a VWAP tag (≈ 704.9–705.4) that closes back up, with QQQ above 638. Stop under the tag low − $0.10. Target 708.43, then 710.61. R/R ≥ 1.5 is needed.
+  2. **F (from 11:30):** a 5-min close outside 706.37–708.43 on volume ≥ 1.0× (or ≥ 0.7× with a QQQ range break), with QQQ breaking the same way.
+     - Up: target 712.55, stop ≈ 707.50.
+     - Down: target 702.25.
+  - **No E call line:** a close over the high 708.43 can't make 1.5R to 710.61 with the swing stop 706.76; the maximum entry would be 708.30.
