@@ -10974,3 +10974,22 @@ Market data and analysis only, not investment advice.
   1. **A2 put:** a 1-min close under the range low / PDL (≈ 702.65) that holds, with QQQ under 631.80 / 631.67. Buy a 0DTE put at $1.25–1.75. Stop at the midpoint + $0.10. Half at +50%, trail, out by 11:00. Shadow.
   2. **A2 call:** a 1-min close over the range high (≈ 706.19) that holds, with QQQ over 636.58. Same contract band and management; stop at the midpoint − $0.10. This is counter-trend. Shadow.
   3. **A2 swoop:** a poke of at least $0.05 past either mark that closes back inside trades the other way. Stop at the wick ∓ $0.10. Shadow.
+
+**9:57 check (replay 9:42–9:56, 1-min bars).**
+- **Final A2 marks (9:30–9:44):**
+  - SPY H **706.19** / L **702.65**, a $3.54 range. Midpoint 704.42.
+  - QQQ H 636.58 / L 631.78.
+- **9:45 swoop call, fired; SHADOW (armed, replayed).** It counts as A2's call for the day.
+  - The 9:45 bar poked to 702.46 ($0.19 under the low and the PDL) and closed back inside at 702.685.
+  - QQQ did not poke its own low (632.19 vs 631.78).
+  - The 0DTE **707C** was about **$1.40** at the 9:45 close. The stop was the wick − $0.10 = **702.36**.
+  - The 9:46 bar hit a low of 702.34, so it was **stopped at 9:46**. The 707C was ≈ $1.30, so ≈ **−$10** (shadow).
+- **Put cross, not a trade.** SPY closed 702.34 under the low at 9:46, but QQQ held 632.10 > 631.78, so there was no joint cross. SPY closed back inside at 9:47 (703.09).
+- **Since then:** chop at 703–704.6, now 703.98. QQQ 635.02, inside its range.
+- **B/C/E/F:** none. Price is chopping across VWAP (≈ 703.9) and the open is flat, so the no-trade filter applies. F can't form before 11:00.
+- **4H:** the 9:30 bar is opening near 702.9, still early (context only).
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
+- **ARMED (to 10:12):**
+  1. **A2 put (shadow):** a joint 1-min close under 702.65 that holds, with QQQ under 631.78. Buy a 0DTE ≈ 700P/701P at $1.25–1.75. Stop at the midpoint + $0.10 = 704.52. Half at +50%, out by 11:00.
+  2. **A2 put swoop (shadow):** a poke at least $0.05 over 706.19 that closes back inside. Stop at the wick + $0.10.
+  - The call side is used for the day (one per direction).
