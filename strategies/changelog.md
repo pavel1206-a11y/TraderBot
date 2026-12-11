@@ -303,3 +303,23 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - Setup F's window shrinks to 11:00–11:45. Most F signals came later, so F is effectively parked. B, C and E run 9:45–11:45.
 - **Unchanged:** open trades are still managed to their stop, trail or target, and every 0DTE trade is closed by 3:30.
 - **Note:** today's 12:00 #70 (a scratch) and the 11:45+ near-misses would all have been outside the window.
+
+## 2026-12-11 EOD observations and Friday weekly review (12/7–12/11)
+- **Counted trades this week:** 3, all A2/E calls.
+  - #68 A2 −$55 (12/8)
+  - #69 A2 −$95 (12/9)
+  - #70 E $0 (12/11)
+  - **0W/2L/1 scratch, −$150.**
+  - Shadows: F put ≈ −$23, A2 swoop calls ≈ −$49 and ≈ −$10.
+- **Changelog entries this week:**
+  1. **A2 exit replay (12/7):** current exit kept. The weakness is the cross entries, which the owner has now replaced with break-and-retest.
+  2. **Change 8, the extended E/F band (12/9 review):** KEEP, next review 12/23. On 12/11 the 10:30 E close used the extended band (+$0.57); it failed on ADX, not the band.
+  3. **A2 "new rules" review (12/9):** 6 counted, −$339. The proposals to pause crosses and cap the range at ≈ $3.50 are **superseded by the owner's 12/11 break-and-retest rule**. The range cap is still open: 12/11's range was $3.54, at the proposed cap.
+  4. **Owner rule changes (12/11):** A2 = SPY break-and-retest 9:45–11:00 (exit by 11:30); SPY-only contracts; no new entries after 11:45. Effective Monday.
+- **E's ADX gate:** 2 of the last 3 trend days missed a leg on ADX 18–19.9. Study queued: E without ADX, or ADX ≥ 18, over ≥ 20 sessions. **Not changed today**; one day is not evidence.
+- **Missed moves this week:** 12/8, 12/9 and 12/10 were trend days missed by E/B; 12/11 was the morning run.
+- **Graduation check:** 69 paper trades (≥ 10 ✓).
+  - A-grade results: 1 trade (+$13.50, the flagged 10/6 arming error). Too few to judge.
+  - Overall: 30W/38L, −$305.02. A2 counted: 0W/8L.
+  - **NOT PASSED.** Keep paper trading.
+  - Next: break-and-retest A2 from Monday, plus the backtest of the new rule.

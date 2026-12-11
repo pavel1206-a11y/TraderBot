@@ -532,3 +532,11 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:40–11:05 | −$5.2 (716.36 → 711.18) | The failed PDL 714.55 reclaim; QQQ broke its PDL | E put | Nothing armed (chop at the PDL); the next level S2 was inside 1.5R. |
 | 11:35–12:00 | −$4.1 (713.3 → 709.24) | A 3× volume sweep of 710 that failed; a new low at S2 | E put | No mapped target under S2. |
 | 12:40–1:05 | −$4.6 (710.5 → 705.86) | A grind under S2 on ≈ 1.1×, before the base qualified | F put | The base broke 10 min before qualifying (45-min rule); no target level below S2. |
+
+### 2026-12-11
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 10:00–11:30 | +$9.6 (701.80 → 711.43) | The PDL/A2-low sweep reclaimed; 10:20 rip over VWAP; 10:30 close 706.76 over the A2 high 706.19 on 1.30×; QQQ over its high | A2 break-and-retest (new 12/11 rule) / E call | Old A2 = cross by 10:15 only. E: ADX 19.3 at 10:30 (gate 20); 11:05 entry R/R 1.41 (gate 1.5). The owner took it for real (+$116). |
+| 11:30–12:26 | −$3.25 (711.43 → 708.18) | A rejection at the HOD after P 710.61 was cleared; volume fading | none (counter-trend inside an up day) | No put setup above a rising VWAP; #70 (call) scratched at break-even in this leg. |
+| 1:50–2:25 | −$4.7 (710.12 → 705.42) | The 2+ hour F base 708.16–710.35 broke down ≈ 2:20 on 1.5–2× volume | F put | After the owner's new 11:45 entry cutoff (lines cancelled at 1:46). Under the old rule the target 703.78 was not reached (low 705.42). |

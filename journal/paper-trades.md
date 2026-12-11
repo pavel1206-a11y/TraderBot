@@ -11288,3 +11288,18 @@ Market data and analysis only, not investment advice.
   3. **B call:** a VWAP tag (≈ 706.8–707.2) that closes back up, with QQQ above 640.
 
 **1:46 owner rule: no new entries after 11:45 AM ET, effective now.** The 1:42 ARMED lines (F call, F put, B call) are **cancelled**. No paper trades are open. The rest of today is EOD only.
+
+**3:47 EOD (2026-12-11, Fri).** **One counted trade (#70, scratch). One shadow. No open positions.**
+- **#70:** E call SPY 712C @ $0.85 (12:00) → out at break-even $0.85 (12:14). **$0.** Under the owner's new 11:45 cutoff it would not have been taken.
+- **Shadow:** A2 swoop call 707C @ ≈ $1.40 (9:46) → stopped 9:46 at ≈ $1.30, **≈ −$10**.
+- **Day $0. Week −$150** (#68 −$55, #69 −$95, #70 $0).
+- **Scoreboard:** **69 trades, 30W/38L/1 scratch, −$305.02.**
+  - A2 counted: 8, 0W/8L, −$465.
+  - A2 shadows since 11/25: ≈ −$246 (8).
+- **Note:**
+  - **A2:** range 702.65–706.19 ($3.54).
+    - The 9:45 swoop call (shadow) was stopped in 1 minute. The 9:46 put cross had no QQQ joint cross.
+    - Under the new break-and-retest rule: the high broke at 10:30, the retest held at 10:35–10:40 (close 706.48), and SPY ran to 711.43 (+$4.95 SPY, ≈ 2.4× the $2.06 risk to 704.42).
+  - **The day:** a chop open, then a trend up 701.80 → 711.43 (10:00–11:30), then a midday fade and a late slide to ≈ 705.5 at the close.
+  - **E gates missed the run twice:** ADX 19.3 at 10:30, and R/R 1.41 at 11:05.
+  - **Owner (real):** 711C +$116 and +$12 = **+$128**. They took the 10:30 breakout the bot skipped.
