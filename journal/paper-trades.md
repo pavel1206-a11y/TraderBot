@@ -11026,3 +11026,27 @@ Market data and analysis only, not investment advice.
   1. **E call:** a 5-min close over the day high 706.19, within 706.49 (the close band), on volume ≥ 1.0×. QQQ above 637.77. Target P 710.61; stop under VWAP. Premium ≤ $100, so it counts.
   2. **B call:** a pullback that tags VWAP (≈ 703.8) and closes back up, if VWAP is sloping up. QQQ holds above 635.
   3. **E put:** a 5-min close under the day low 701.80, within 701.50, on volume ≥ 1.0×. QQQ under 631.67. Target S1 695.64.
+
+**10:42 check (replay 10:27–10:41).** Nothing fired. There is **one near-miss**.
+- **E call, armed and replayed but NOT triggered:**
+  - The 10:30 bar closed **706.76**, over the day high 706.19.
+  - The close was $0.57 past the level. That is inside the extended $0.75 band (change 8).
+  - Volume was 501k, **1.30×** the prior 10-bar average of 386k.
+  - QQQ closed 638.42, over 637.77.
+  - **ADX(14, 5-min) was 19.3 on that bar.** It was rising but under 20, so the E trigger fails.
+  - The 10:35 bar held at 706.48 (ADX 20.1), but it was not a fresh close through a level.
+  - **If it had counted:**
+    - Entry 706.48 at 10:40.
+    - Swing stop 704.68 (the 10:25 low 704.73 − $0.05).
+    - Target P 710.61.
+    - R/R 2.3.
+  - This is tracked as a **near-miss** for the missed-moves log. It is not counted.
+- **Now:** SPY 706.5, QQQ 638.0.
+- **VWAP:** ≈ **704.2**, turning up (computed from the 5-min bars).
+- **F:** no base. The range since 10:00 is 701.80–707.44.
+- **4H:** the 9:30 bar is green, O 702.89 → ≈ 706.5 (context only).
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
+- **ARMED (to 10:57):**
+  1. **E call:** a fresh 5-min close over the new high 707.44, within 708.19, on volume ≥ 1.0×. ADX ≥ 20 and rising. QQQ over 639.56. Entry is the next bar's close if it holds. Stop is the swing low − $0.05 (≈ 705.48). Target 710.61. Counted if the premium is ≤ $100.
+  2. **B call:** a pullback that tags VWAP (≈ 704.2–704.6) and closes back up, with QQQ above 636. Stop under the tag low − $0.10. Target the day high and then 710.61.
+  3. **Near-miss tracking:** the E line above (706.48 / 704.68 / 710.61), for the EOD missed-moves row.
