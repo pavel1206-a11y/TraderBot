@@ -10962,3 +10962,15 @@ Market data and analysis only, not investment advice.
 - **Events:** two web searches found no confirmed U.S. release or Fed speaker schedule for 12/11. Unknown, not clear. The FOMC (12/9) and CPI (12/10) have passed. Treat any 10:00 headline as a risk.
 - **Budget:** the week is at −$150, with $100 left. That is below A2's $125–175 premium, so **A2 is shadow-only today**. B/C/E/F are counted only if the premium is ≤ $100.
 - Today is Friday: EOD adds the weekly review (12/7–12/11) and the graduation check.
+
+**9:42 check (the opening range is forming; nothing to replay).**
+- **SPY 9:30–9:41:** H 706.19 / L **702.65**, now 703.23, a $3.54 range so far. The midpoint is ≈ 704.42, final at 9:45. The 9:41 bar poked $0.10 under the PDL (702.75) and closed back above it. That is inside the window, so it is not a signal.
+- **QQQ:** H 636.58 / L 631.80 (through 9:39), near the PDL 631.67.
+- **SPX:** H 7069.94 / L 7035.73, now 7040.76.
+- The open was a pop to 706.19, then a fade back to the PDL. The bias is still bearish (below the 20- and 50-day lines).
+- **Range width:** ≈ $3.5, right at the proposed $3.50 range cap. The owner has not adopted the cap, so it is noted only.
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The week is −$150 with $100 left, so **A2 is shadow-only**.
+- **ARMED / WATCH (9:45–10:12; the 9:45 marks replace these):**
+  1. **A2 put:** a 1-min close under the range low / PDL (≈ 702.65) that holds, with QQQ under 631.80 / 631.67. Buy a 0DTE put at $1.25–1.75. Stop at the midpoint + $0.10. Half at +50%, trail, out by 11:00. Shadow.
+  2. **A2 call:** a 1-min close over the range high (≈ 706.19) that holds, with QQQ over 636.58. Same contract band and management; stop at the midpoint − $0.10. This is counter-trend. Shadow.
+  3. **A2 swoop:** a poke of at least $0.05 past either mark that closes back inside trades the other way. Stop at the wick ∓ $0.10. Shadow.
