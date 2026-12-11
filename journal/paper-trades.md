@@ -11011,3 +11011,18 @@ Market data and analysis only, not investment advice.
   1. **A2 put (shadow, valid only until 10:15):** a joint 1-min close under SPY 702.65 and QQQ 631.78 that holds. Stop 704.52.
   2. **Watch F after 11:00:** a base of at most $2.50 held for 45+ minutes. Edges are now ≈ 701.80 / 704.31.
   - After 10:15, no A2 entries.
+
+**10:27 check (replay 10:12–10:26).** Nothing fired. The A2 window is closed (10:15).
+- **A2 put:** SPY stayed at 702.80 or higher, so there was no cross by 10:15. The day's A2 is the 9:45 swoop-call shadow only (≈ −$10).
+- **10:20 bar:** SPY ripped from 703.02 to a 5-min close of **705.44** (H 705.73), above VWAP (≈ 703.8) and the 10:00 range top. QQQ closed 637.22 (H 637.77), above its 9:30–9:45 high of 636.58.
+- **Why it isn't an E:**
+  - SPY's 343k is ≈ 0.85× the 10-bar average (≈ 400k, estimated). That is below the 1.0× bar.
+  - It closed under the day high (706.19), a strong level just overhead.
+  - So no E.
+- **F:** the base widened to 701.80–705.73 ($3.93), so it is reset.
+- **4H:** the 9:30 bar is now green (O 702.89, ≈ 705.4); context only.
+- **Scoreboard:** unchanged, 68 trades, −$305.02. The day's shadows total ≈ −$10.
+- **ARMED (to 10:42):**
+  1. **E call:** a 5-min close over the day high 706.19, within 706.49 (the close band), on volume ≥ 1.0×. QQQ above 637.77. Target P 710.61; stop under VWAP. Premium ≤ $100, so it counts.
+  2. **B call:** a pullback that tags VWAP (≈ 703.8) and closes back up, if VWAP is sloping up. QQQ holds above 635.
+  3. **E put:** a 5-min close under the day low 701.80, within 701.50, on volume ≥ 1.0×. QQQ under 631.67. Target S1 695.64.
