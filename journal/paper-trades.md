@@ -11197,3 +11197,21 @@ Market data and analysis only, not investment advice.
      - Target 718.47.
   2. **No new entries while #70 is open.** Total-risk room is fine, but the week's budget is used.
   3. **QQQ confirmation:** holds over 642.
+
+**12:27 check (replay 12:12–12:26).** **#70 CLOSED at break-even (12:14).**
+- **#70 SPY 712C:**
+  - The option stop had been raised to break-even ($0.85) at +30% (the high was $1.12 at 12:10).
+  - The 12:14 bar traded **$0.81**, through the stop, so it was **out ≈ $0.85, P/L ≈ $0** (a scratch; a real stop fill could be a cent or two lower).
+  - SPY at that moment was ≈ 709.6. The underlying stop of 708.11 was never hit (low 708.18 at 12:26).
+  - The 712C is now **$0.51**. The break-even rule saved ≈ $34.
+- **The fade:** SPY rolled from 710.35 to **708.18**. QQQ went 644.15 → 641.37.
+  - SPY is under the 9 EMA and above VWAP (≈ 706.3, estimated). It sits at the 11:50 swing low.
+- **F:** no base. The range since 11:30 is 708.16–711.43 ($3.27).
+- **4H:** the 9:30 bar is green, ≈ +$5.6 off the open (context only).
+- **Scoreboard:** **69 trades, 30W/38L/1 scratch, −$305.02.**
+  - Day: $0 counted; shadows ≈ −$10.
+  - **Week −$150** ($100 left).
+- **ARMED (to 12:42):**
+  1. **B call:** a VWAP tag (≈ 706.3–706.8) that closes back up, with QQQ above 640. Stop under the tag low − $0.10. Target 710.6. R/R ≥ 1.5. A premium ≤ $100 counts.
+  2. **E put:** off the table. Price is above a rising VWAP, so that would be counter-trend.
+  3. **F:** watch for a base of at most $2.50 to form (the earliest qualification is ≈ 1:10 if one starts now).
