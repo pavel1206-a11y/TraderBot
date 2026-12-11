@@ -103,6 +103,34 @@ itself is **not** the entry; it only tells us which way to look.
 
 ### A2. Owner's ORB direct read (owner, 2026-11-13; PRIMARY setup from 2026-11-17)
 
+> **CURRENT RULES: SPY break and retest (owner, 2026-12-11). These override
+> steps 2, 5 and 6 below where they differ.**
+> - **SPY only.** The trade is always a SPY 0DTE contract at $1.25–1.75.
+>   QQQ and SPX are noted only as confirmation or a warning; they are never
+>   required and never traded.
+> - **Break:** after 9:45, a 1-min close beyond the 9:30–9:45 high (calls)
+>   or low (puts).
+> - **Retest = the entry:** after the break, price comes back to the broken
+>   level, touching it or wicking through it, and a 1-min candle **closes
+>   back beyond the level** in the break direction. Enter at that close.
+>   - No retest, no trade.
+>   - A 1-min close back past the midpoint stop before a retest voids it.
+> - **Stop:** the range midpoint ∓ $0.10, unchanged ("somewhere in the
+>   middle of the 15-minute candle").
+> - **Window:** breaks and retests from 9:45 to **11:00**. One trade per
+>   direction per day.
+> - **Exit:** step 4 below (half at +50%, trail one 5-min bar), out by **11:30**.
+> - **The swoop rule (step 2, third bullet) is unchanged.** Its window is
+>   still 9:45–10:15.
+> - **Example (12/11):**
+>   - Range 702.65–706.19, midpoint 704.42.
+>   - The 10:30 bar broke the high (close 706.76).
+>   - The 10:35/10:40 bars retested: lows 705.53/705.95 wicked under 706.19,
+>     and they closed back above it (706.48).
+>   - Entry ≈ 706.48, stop 704.32. SPY ran to 711.43 by 11:30.
+>   - This is the owner's own +$116 trade (711C, $0.84 → $2.00).
+>
+
 The owner's own way of trading the first 15-minute candle. From 2026-11-17 it
 is the primary setup (owner: "focus on options trading and my rules"): checked
 first at every morning check, before A–F. It is still logged as its own setup

@@ -284,3 +284,13 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **Plan (needs evidence first, ≥ 20 sessions):** test, as one change for setup E, a **trend-day mode**: when SPY is ≥ $3 under a falling VWAP after 10:30, allow E continuation at ≥ 0.8× volume, with the target = the prior swing low − 1 ATR(5m) when no pivot level exists. Replay before any change. Change 8 stays as is meanwhile.
 - **A2 range width:** two days in a row of wide ranges (12/9 $4.54 → #69 −$95; 12/10 $7.73 → swoop shadow −$49). More support for the owner proposal of a range cap of ≈ $3.50.
 - **Sweep study (the owner's PDH/PDL read):** 3 samples today, all failed or small on a trend day: the 10:25/10:40 PDL reclaims gave ≤ $0.76 before failing; the 11:35 sweep of 710 failed. The candidate setup needs a trend filter (avoid fading a trend day).
+
+## 2026-12-11: A2 becomes SPY break-and-retest (OWNER rule change, not tuning)
+- **Owner's words:** "focus on SPY, all others are just for validation… after the first 15 minute candle… the break in either level and a retest. Stop loss somewhere in the middle of the 15 minute candle."
+- **Window:** the owner picked 9:45–11:00 for breaks and retests, with the exit by 11:30.
+- **What changed:**
+  - The entry is the retest close, not the first close beyond the level.
+  - SPY contracts only. QQQ and SPX are confirmation or a warning, never required.
+- **Unchanged:** the stop at the midpoint ∓ $0.10, the $1.25–1.75 contract, the half-at-+50% exit with the 5-min trail, and the swoop rule (9:45–10:15).
+- **Evidence so far:** one day. On 12/11 the break-and-retest call (entry ≈ 706.48 at 10:40) matches the owner's +$116 real trade. The old cross-and-hold logic missed it (outside 10:15).
+- **To do:** replay break-and-retest on the A2 backtest sessions (journal/backtests) for ≥ 20 sessions and report it in the Friday review.

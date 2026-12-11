@@ -88,16 +88,29 @@ stop, target, and result taken from real quotes. No Robinhood write actions
 
 ## Strategy
 
-**Focus (owner, 2026-11-17): options only, the owner's rules first.** Setup
-A2 (mark the 9:30–9:45 candle high/low and the previous day's high/low; after
-9:45 a cross that holds → calls or puts at $1.25–1.75; a swoop back inside
-→ the other way; entries 9:45–10:15 only; stop the range midpoint ∓ $0.10;
-half at +50%, trail the rest, out by 11:00) is the primary setup and is
-checked first every morning.
+**Focus (owner, 2026-12-11): SPY only, "SPY Boss".** Every trade is a SPY
+0DTE option. QQQ and SPX are read only to confirm or warn about the SPY
+read; they are never traded and never required.
+Setup A2 is the primary setup and is checked first every morning, as a
+**break and retest**. Owner, 2026-12-11; this replaces the 11/17 "cross and
+hold" entry.
+- **Levels:** mark the 9:30–9:45 candle high and low, plus the previous
+  day's high and low.
+- **Break:** after 9:45, a 1-min close beyond the high (calls) or the low
+  (puts).
+- **Entry, on the retest:** price comes back to the broken level (touching
+  it, or wicking through it), and a 1-min candle closes back beyond it in
+  the break direction. Enter at that close: SPY calls or puts at $1.25–1.75.
+- **Entry window:** 9:45–11:00. One trade per direction per day.
+- **Stop:** the middle of the 15-min candle (range midpoint ∓ $0.10).
+- **Exit:** half at +50%, trail the rest one 5-min bar, out by 11:30.
+- **The swoop rule is unchanged:** a poke back inside trades the other way,
+  9:45–10:15.
 
 **Scrapped (owner, 2026-11-25, after 8 weeks of paper results):** setup A
 (ORB flag: 0W/2L, overlaps A2's levels), setup D (4-hour Power of 3: never
-passed its gates), A2 entries after 10:15 (late crosses lost to decay), and
+passed its gates), A2 cross entries after 10:15 (late crosses lost to decay; the
+12/11 break-and-retest entry runs to 11:00), and
 QQQ stand-alone contracts (6 trades, −$12.93). QQQ is read only as
 confirmation for SPX/SPY. Kept: A2, B (VWAP pullback), C, E and F; E/F gates
 are under review for trend days.
