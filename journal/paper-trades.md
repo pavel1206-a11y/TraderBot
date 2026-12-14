@@ -11385,3 +11385,13 @@ Market data and analysis only, not investment advice.
   1. **#71:** out on SPY ≤ 708.735. Sell half at 712C ≥ $2.49. Out by 11:30.
   2. **A2 put, break and retest (only after #71 closes):** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935.
   3. **QQQ:** a loss of 645 is a warning.
+
+**10:42 check (replay 10:27–10:41).** #71 is still open.
+- **SPY:** a slow drift down to **708.90** (10:41), $0.165 above the 708.735 stop. Now 709.27.
+- **712C:** $0.44–0.87, now **$0.49 (−70%)**. The stop is underlying-based, so the premium at the stop will be ≈ $0.40 (≈ −$126).
+- **QQQ:** sliding, 646.3, still over its PDH 645.28.
+- **The A2 window for new entries closes at 11:00. #71 exits by 11:30.**
+- **ARMED / management (to 10:57):**
+  1. **#71:** out on SPY ≤ 708.735. Sell half at 712C ≥ $2.49. Out by 11:30.
+  2. **A2 put, break and retest (only after #71 closes; by 11:00):** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935.
+  3. **QQQ:** a loss of 645.28 confirms the fade.
