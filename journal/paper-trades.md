@@ -11414,3 +11414,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:12, shadow only):**
   1. **A2 put, break and retest (break by 11:00):** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935. Shadow.
   2. **QQQ:** a break of its PDH 645.28, toward its 9:30 low of 641, validates the put.
+
+**11:12 check (replay 10:57–11:11).** Nothing fired.
+- **A2 put:** no break. The SPY low was 707.55, over 706.74. The A2 window is closed.
+- **SPY:** 707.55–708.78, now 708.27. QQQ 644.5–646.3, around its PDH.
+- **B/C/E:** none. Price is chopping just under VWAP (≈ 709, estimated) and the volume is light, so the chop filter applies. The day budget left ($48) also makes any entry shadow only.
+- **F:** no 45-minute base before the 11:45 cutoff.
+- **Scoreboard:** 70 trades, −$432.02. Day −$127.
+- **ARMED (to 11:45):** none. There are no clean lines, and the budget makes anything shadow only.
