@@ -11324,3 +11324,17 @@ Market data and analysis only, not investment advice.
   - Nothing today rules out trading.
 - **Budget:** the week resets to $250. **A2 trades count again** (premium ≤ $175).
 - **A2 plan:** mark the 9:30–9:45 candle. After 9:45, a break, then a retest that closes back beyond the level, gives the entry (9:45–11:00). Stop at the midpoint ∓ $0.10. Half at +50%, trail, out by 11:30. No entries after 11:45.
+
+**9:42 check (the opening range is forming).**
+- **SPY 9:30–9:41:** H **710.93** / L **706.74**, a $4.19 range so far. Midpoint ≈ 708.84. Now 710.37.
+  - A steady climb into R1 710.55, just under the PDH 711.43.
+- **QQQ (validation):** 641.01 → 648.73, already **through its PDH 645.28 and R1 646.68**. It is the stronger of the two.
+- **Range width:** a $4.2 range is wide. Stops at the midpoint are about $1.5–2 away from a retest entry.
+- **Scoreboard:** 69 trades, −$305.02. The week is $0 of $250 used. A2 counts.
+- **WATCH (9:45–10:12; the final marks are set at 9:45):**
+  1. **A2 call, break and retest:**
+     - Break: a 1-min close over the range high (≈ 710.93). The PDH 711.43 sits right above.
+     - Retest: price comes back to the high and a 1-min candle closes back above it.
+     - Buy a SPY 0DTE call at $1.25–1.75. Stop at the midpoint − $0.10 (≈ 708.74). Half at +50%, trail, out by 11:30.
+  2. **A2 put, break and retest:** a 1-min close under the range low (≈ 706.74), then a retest that closes back under it. Stop at the midpoint + $0.10.
+  3. **A2 swoop (9:45–10:15):** a poke of at least $0.05 past a mark that closes back inside trades the other way. The likeliest spot is a PDH 711.43 rejection above the high.
