@@ -11303,3 +11303,24 @@ Market data and analysis only, not investment advice.
   - **The day:** a chop open, then a trend up 701.80 → 711.43 (10:00–11:30), then a midday fade and a late slide to ≈ 705.5 at the close.
   - **E gates missed the run twice:** ADX 19.3 at 10:30, and R/R 1.41 at 11:05.
   - **Owner (real):** 711C +$116 and +$12 = **+$128**. They took the 10:30 breakout the bot skipped.
+
+## 2026-12-14 (Mon)
+
+**Pre-market brief (8:35 ET).** This is the first day under the owner's 12/11 rules: SPY only, A2 break-and-retest from 9:45 to 11:00, and no new entries after 11:45.
+- **SPY:** PDH **$711.43** / PDL **$701.79**, close 705.29. Pre **$707.11**, between PDH and PDL ($4.32 under the PDH). Pre-market H/L 710.38 / 706.08.
+- **QQQ:** PDH **$645.28** / PDL **$631.68**, close 640.57. Pre **$640.99**, between them. Pre-market H/L 644.30 / 638.76.
+- **Pivots (classic, from 12/11):**
+  - SPY: P 706.17 · R1 710.55 · R2 715.81 · S1 700.91 · S2 696.53.
+  - QQQ: P 639.18 · R1 646.68 · R2 652.78 · S1 633.07 · S2 625.57.
+- **SMAs:**
+  - SPY: 20-day 725.29, 50-day 748.92.
+  - QQQ: 20-day 651.37, 50-day 688.70.
+  - Both are below their 20- and 50-day lines, so the daily trend is down. Friday was an up day off the PDL.
+  - **Bias: none to mildly bearish.** The open is just above P 706.17. Above it, the 710.4–711.4 (pre-market high, R1, PDH) cluster is the first resistance.
+- **Events (web, not fully confirmed):**
+  - Today, Monday: Fed's Williams and Musalem speak (times unconfirmed).
+  - **Retail sales Wed 12/16, 8:30.**
+  - Fri 12/18: triple witching.
+  - Nothing today rules out trading.
+- **Budget:** the week resets to $250. **A2 trades count again** (premium ≤ $175).
+- **A2 plan:** mark the 9:30–9:45 candle. After 9:45, a break, then a retest that closes back beyond the level, gives the entry (9:45–11:00). Stop at the midpoint ∓ $0.10. Half at +50%, trail, out by 11:30. No entries after 11:45.
