@@ -540,3 +540,10 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:00–11:30 | +$9.6 (701.80 → 711.43) | The PDL/A2-low sweep reclaimed; 10:20 rip over VWAP; 10:30 close 706.76 over the A2 high 706.19 on 1.30×; QQQ over its high | A2 break-and-retest (new 12/11 rule) / E call | Old A2 = cross by 10:15 only. E: ADX 19.3 at 10:30 (gate 20); 11:05 entry R/R 1.41 (gate 1.5). The owner took it for real (+$116). |
 | 11:30–12:26 | −$3.25 (711.43 → 708.18) | A rejection at the HOD after P 710.61 was cleared; volume fading | none (counter-trend inside an up day) | No put setup above a rising VWAP; #70 (call) scratched at break-even in this leg. |
 | 1:50–2:25 | −$4.7 (710.12 → 705.42) | The 2+ hour F base 708.16–710.35 broke down ≈ 2:20 on 1.5–2× volume | F put | After the owner's new 11:45 entry cutoff (lines cancelled at 1:46). Under the old rule the target 703.78 was not reached (low 705.42). |
+
+### 2026-12-14
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:30–9:48 | +$4.9 (706.74 → 711.64) | The open climb into R1 / PDH; QQQ over its PDH | none (inside the opening range) | The rally happened during the 9:30–9:45 range itself; A2 took the call at its top (#71). |
+| 11:20–12:30 | −$9.8 (709.05 → 699.22) | A slide under VWAP; 11:35 break of the A2 low 706.74 on a 1.5–2× 10-min bar (828k); the PDL 701.79 broke ≈ 12:10; QQQ lost its PDH 645.28 | A2 put (break and retest) / E put | The break came after A2's 11:00 window. Most of the leg came after the 11:45 entry cutoff. The day's budget ($48 left after #71) made it shadow-only. |

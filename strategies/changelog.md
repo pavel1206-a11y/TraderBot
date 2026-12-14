@@ -323,3 +323,13 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - Overall: 30W/38L, −$305.02. A2 counted: 0W/8L.
   - **NOT PASSED.** Keep paper trading.
   - Next: break-and-retest A2 from Monday, plus the backtest of the new rule.
+
+## 2026-12-14 EOD observations
+- **First A2 break-and-retest trade (#71) lost −$127.** The retest entry was $0.35 under the PDH and rejected there.
+- **Candidate filter for the queued replay study, not adopted:** skip a break-and-retest whose entry sits within $0.50 of an untested PDH/PDL beyond the break; wait for a close beyond that level instead.
+- **Open premium:** a 9:47 entry paid ≈ $0.40 of open-volatility premium that bled by 10:15. Waiting for a 10:00+ retest might cut that cost. That goes into the replay.
+- **Range width:** $4.19 (wide). The midpoint stop was $2.3 from entry, which made the premium at the stop ≈ 25% of entry. The ≈ $3.50 range-cap proposal from 12/9 is still open with the owner.
+- **The 11:20–12:30 reversal (−$9.8)** was a clean put leg after both windows.
+  - The owner's 11:00 / 11:45 cutoffs are owner rules, so no change.
+  - It is noted for the owner: 2 of the last 3 days had their best leg late morning (12/11 10:30–11:30 up, 12/14 11:20–12:30 down).
+- **No playbook changes today.**

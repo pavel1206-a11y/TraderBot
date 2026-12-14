@@ -11422,3 +11422,17 @@ Market data and analysis only, not investment advice.
 - **F:** no 45-minute base before the 11:45 cutoff.
 - **Scoreboard:** 70 trades, −$432.02. Day −$127.
 - **ARMED (to 11:45):** none. There are no clean lines, and the budget makes anything shadow only.
+
+**3:47 EOD (2026-12-14).** **One counted trade (#71, loss). No shadows. No open positions.**
+- **#71:** A2 break-and-retest call SPY 712C @ $1.66 (9:47) → stopped 10:48 at ≈ $0.39. **−$127.**
+- **Day −$127. Week −$127** ($123 left).
+- **Scoreboard:** **70 trades, 30W/39L/1 scratch, −$432.02.**
+  - A2 counted: 9, 0W/9L, −$592.
+  - A2 break-and-retest: 1, 0W/1L, −$127.
+- **Note:**
+  - **A2:** range 706.74–710.93 ($4.19, wide).
+    - It broke the high at 9:45, retested at 9:46, and the entry was 711.08, $0.35 under the PDH 711.43.
+    - It rejected at 711.64, chopped 709–711 for an hour, and the stop hit at 10:48.
+    - The open premium bled about −$0.40 before SPY moved much.
+  - **The day:** SPY reversed. It broke the A2 low ≈ 11:35 and the PDL 701.79 ≈ 12:10, a −$9.8 slide (709.05 → 699.22), and closed ≈ 699.8 (−0.8%).
+  - **The put leg came after the A2 window (11:00)** and mostly after the 11:45 cutoff. The day's budget ($48 left) would have made it shadow-only anyway.
