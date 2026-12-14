@@ -11338,3 +11338,27 @@ Market data and analysis only, not investment advice.
      - Buy a SPY 0DTE call at $1.25–1.75. Stop at the midpoint − $0.10 (≈ 708.74). Half at +50%, trail, out by 11:30.
   2. **A2 put, break and retest:** a 1-min close under the range low (≈ 706.74), then a retest that closes back under it. Stop at the midpoint + $0.10.
   3. **A2 swoop (9:45–10:15):** a poke of at least $0.05 past a mark that closes back inside trades the other way. The likeliest spot is a PDH 711.43 rejection above the high.
+
+**9:57 check (replay 9:42–9:56, 1-min bars).** **Trade #71 OPENED (armed, replayed): A2 call, break and retest. Counted.**
+- **Final A2 marks (9:30–9:44):** SPY H **710.93** / L **706.74** ($4.19). Midpoint **708.835**.
+- **Break:** the 9:45 bar closed **711.07** over 710.93.
+- **Retest:** the 9:46 bar wicked to 710.50, through the level, and closed **711.08**, back above it. **Entry 711.08 at 9:47.**
+- **#71:** a 0DTE **SPY 712C @ $1.66** (ask; last $1.64). **Premium $166**, under the A2 cap of $175.
+  - Stop: SPY **708.735** (the midpoint − $0.10).
+  - Exit plan: half at +50% (712C ≈ $2.49), trail the rest one 5-min bar, out by 11:30.
+- **0DTE checklist:**
+  1. Bullish: a steady climb from 706.74, above VWAP. ✓
+  2. Higher highs and higher lows on the 5-min chart. ✓
+  3. Fed's Williams and Musalem are speaking today, times unconfirmed. Nothing scheduled was found inside the window, but this is **unverified**. ✓ (flag)
+  4. $166, within the A2 cap and inside the $250 week / $175 day. ✓
+  - **Risk flag:** the PDH 711.43 sat $0.35 above the entry.
+- **Play-forward to 9:56:**
+  - SPY pushed to **711.64** (9:48, over the PDH), then **rejected**. 712C high $1.81 (+9%).
+  - SPY slid to 709.81 (9:56). 712C ≈ **$0.98 (−41%)**.
+  - SPY stop 708.735 **not hit**. **OPEN.**
+- **QQQ (validation):** 641.01 → 650.15, then 647.4. It is fading with SPY.
+- **Scoreboard:** 69 closed + #71 open. Week $0 realized; #71 at risk $166.
+- **ARMED / management (to 10:12):**
+  1. **#71:** out on SPY ≤ 708.735. Sell half if the 712C ≥ $2.49. Out by 11:30.
+  2. **A2 put, break and retest:** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935. **Only if #71 is closed first**: two A2 premiums would break the 20% total-risk cap.
+  3. **QQQ validation:** holding over its PDH 645.28 supports the call. A loss of 645 is a warning.
