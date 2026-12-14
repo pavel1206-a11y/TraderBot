@@ -11362,3 +11362,16 @@ Market data and analysis only, not investment advice.
   1. **#71:** out on SPY ≤ 708.735. Sell half if the 712C ≥ $2.49. Out by 11:30.
   2. **A2 put, break and retest:** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935. **Only if #71 is closed first**: two A2 premiums would break the 20% total-risk cap.
   3. **QQQ validation:** holding over its PDH 645.28 supports the call. A loss of 645 is a warning.
+
+**10:12 check (replay 9:57–10:11).** #71 is still open.
+- **#71 SPY 712C:**
+  - SPY low **708.87** (9:58). The stop 708.735 held by **$0.135**.
+  - SPY bounced to 710.99 (10:03) and is now 710.24.
+  - 712C range $0.72–1.39, now **$0.93 (−44%)**, even though SPY is only −$0.84 from the entry.
+- **Lesson forming:** the opening premium (an IV pop at the open) bled out. A 0DTE call bought at 9:47 lost ≈ $0.40 more than delta explains. Retest entries right after the open pay the open-volatility premium.
+- **QQQ:** 646.4–649.6, holding over its PDH 645.28 (supportive).
+- **Scoreboard:** 69 closed + #71 open (≈ −$73 open). The week is $0 realized.
+- **ARMED / management (to 10:27):**
+  1. **#71:** out on SPY ≤ 708.735. Sell half at 712C ≥ $2.49. Out by 11:30.
+  2. **A2 put, break and retest (only after #71 closes):** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935.
+  3. **QQQ validation:** a loss of 645 is a warning for #71.
