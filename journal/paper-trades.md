@@ -11395,3 +11395,22 @@ Market data and analysis only, not investment advice.
   1. **#71:** out on SPY ≤ 708.735. Sell half at 712C ≥ $2.49. Out by 11:30.
   2. **A2 put, break and retest (only after #71 closes; by 11:00):** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935.
   3. **QQQ:** a loss of 645.28 confirms the fade.
+
+**10:57 check (replay 10:42–10:56).** **#71 CLOSED: stopped at 10:48.**
+- **#71 SPY 712C:**
+  - The 10:48 bar traded **708.72**, through the stop 708.735. The 712C in that bar was $0.38–0.44 (close $0.39).
+  - **Out ≈ $0.39. P/L ≈ −$127** (−77%).
+  - SPY kept falling to 707.71. QQQ lost ground toward its PDH (645.00).
+- **Post-mortem:**
+  - Break and retest was correct as written.
+  - The retest came at the PDH 711.43, which was overhead resistance with only $0.35 of room. The rejection there decided the trade.
+  - The open-volatility premium also bled ≈ $0.40 in the first 25 minutes.
+  - Candidate filters for the replay study: (a) skip a break-and-retest when a PDH/PDL sits within $0.50 beyond the entry; (b) wait for a close beyond that level.
+- **Day −$127** (daily limit $175: **$48 left**). **Week −$127** ($123 left).
+- **Any further entry today is shadow only.** Every A2 premium ($125+) is over the $48 left today.
+- **Scoreboard:** **70 trades, 30W/39L/1 scratch, −$432.02.**
+  - A2 counted: 9, 0W/9L, −$592.
+  - A2 break-and-retest: 1, 0W/1L.
+- **ARMED (to 11:12, shadow only):**
+  1. **A2 put, break and retest (break by 11:00):** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935. Shadow.
+  2. **QQQ:** a break of its PDH 645.28, toward its 9:30 low of 641, validates the put.
