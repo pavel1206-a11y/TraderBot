@@ -11375,3 +11375,13 @@ Market data and analysis only, not investment advice.
   1. **#71:** out on SPY ≤ 708.735. Sell half at 712C ≥ $2.49. Out by 11:30.
   2. **A2 put, break and retest (only after #71 closes):** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935.
   3. **QQQ validation:** a loss of 645 is a warning for #71.
+
+**10:27 check (replay 10:12–10:26).** #71 is still open.
+- **#71:** SPY 709.13–710.76, now 709.91. The stop 708.735 held (closest 709.13).
+- **712C:** $0.65–1.04, now **$0.71 (−57%)**. Theta and IV bleed keep cutting the premium while SPY holds in a $1.7 band.
+- **Exit rule applied:** A2's own exit is the midpoint stop, the half at +50%, and out by 11:30. The section-7 30-minute time stop is not part of A2's rule set, so #71 is held to its A2 exit.
+- **QQQ:** 646.6–648.7, still over its PDH.
+- **ARMED / management (to 10:42):**
+  1. **#71:** out on SPY ≤ 708.735. Sell half at 712C ≥ $2.49. Out by 11:30.
+  2. **A2 put, break and retest (only after #71 closes):** a 1-min close under 706.74, then a retest that closes back under it. Stop 708.935.
+  3. **QQQ:** a loss of 645 is a warning.
