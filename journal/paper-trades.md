@@ -11502,3 +11502,20 @@ Market data and analysis only, not investment advice.
   1. **Shadow runner:** out on SPY ≥ the prior 5-min bar's high (now 697.65, ratcheting down). Out by 11:30.
   2. **E put:** a fresh 5-min close under 695.84 on volume ≥ 1.0× (≈ 330k) or ≥ 0.7× with QQQ under 632.88. ADX rising. Target S1 692.63. Counted if ≤ $100 (≈ 694P/693P).
   3. **QQQ:** holding under 635 validates the move.
+
+**10:27 check (replay 10:12–10:26).** **Shadow A2 put CLOSED (trail).**
+- **Shadow 696P (entry ≈ $1.55):**
+  - The trail ratcheted: 697.65, then 697.14 (the 10:10 bar high, from 10:15), then **696.12** (the 10:15 bar high, from 10:20).
+  - SPY made a low of **694.04** (10:15). The 696P peaked at **$3.71** (+139%).
+  - The 10:20 bar pushed to 696.40, through 696.12, so the **runner was out at 10:20 at ≈ $2.50** (estimated from the bar).
+  - **Shadow result:** half at $2.33 (+$39) plus the runner at ≈ $2.50 (+≈ $47.5) = **≈ +$86.5** on $155.
+- **E put check:**
+  - The 10:10 5-min bar closed **694.615**, under 695.84, on 438k ≈ 1.25×, with QQQ under 632.88.
+  - But the close was **$1.22 past the level**, beyond the $0.75 extended band. **Not taken** (no chase).
+- **Since then:** SPY bounced to 697.50 (10:24), now 695.56. QQQ 634.8 → back near 634.
+- **Scoreboard:** unchanged (shadow). 70 trades, −$432.02.
+  - **A2 break-and-retest:** 1 counted (−$127) + 1 shadow (≈ +$86.5).
+- **ARMED (to 10:42):**
+  1. **B put:** a 5-min bar tags VWAP (high ≥ VWAP, ≈ 697.5, estimated) and closes back under it, with QQQ under 634. Stop: the tag high + $0.10. Target the LOD 694.04, then S1 692.63. R/R ≥ 1.5. Counted if ≤ $100.
+  - **E put:** off. There is no R/R room to S1 from under 694.04 with a swing stop of ≈ 697.55.
+  - **The A2 window is open to 11:00**, but the put side is used.
