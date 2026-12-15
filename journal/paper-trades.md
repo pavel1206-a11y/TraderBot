@@ -11519,3 +11519,12 @@ Market data and analysis only, not investment advice.
   1. **B put:** a 5-min bar tags VWAP (high ≥ VWAP, ≈ 697.5, estimated) and closes back under it, with QQQ under 634. Stop: the tag high + $0.10. Target the LOD 694.04, then S1 692.63. R/R ≥ 1.5. Counted if ≤ $100.
   - **E put:** off. There is no R/R room to S1 from under 694.04 with a swing stop of ≈ 697.55.
   - **The A2 window is open to 11:00**, but the put side is used.
+
+**10:42 check (replay 10:27–10:41).** Nothing fired.
+- **B put:** no tag. VWAP (computed) was 697.96 at 10:20; the bounce high of 697.50 stayed under it. VWAP is now **697.60** and falling.
+- **SPY:** grinding 694.7–695.8, now 695.02. QQQ 631.9, at new lows.
+- **F:** the range since 10:15 is 694.04–697.50 ($3.46), too wide.
+- **Scoreboard:** unchanged. 70 trades, −$432.02. The day is $0 counted; shadows ≈ +$86.5.
+- **ARMED (to 10:57):**
+  1. **B put:** a 5-min bar with high ≥ VWAP (≈ 697.5) that closes back under it, with QQQ under 633.3. Stop: the tag high + $0.10. Target the LOD 694.04, then S1 692.63. R/R ≥ 1.5. Counted if ≤ $100.
+  - **E put:** still no R/R room to S1.
