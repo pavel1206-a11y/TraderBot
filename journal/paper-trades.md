@@ -11582,3 +11582,5 @@ Market data and analysis only, not investment advice.
   - **What differed from #71:** a narrow range (a tight stop), and no level in the way between the entry and the PDL break.
   - **The day:** a trend down. Lower highs all day, from 701.88 to ≈ 690.7 at the close (≈ −1.0%). Hot core PPI vs soft headline PPI.
   - **The 11:30 B put** was skipped on R/R 1.18. It would have worked: SPY made 692.70 by 12:25.
+
+**Owner's real result, 12/15 (owner-reported):** **+$69.85 over 21 trades.** Logged on the P&L calendar. December so far +$84.61 (26 trades). For comparison, the bot's shadow A2 put made ≈ +$86.5 on 1 trade.
