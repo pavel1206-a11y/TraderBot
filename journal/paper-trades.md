@@ -11551,3 +11551,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:27):**
   1. **B put:** a 5-min bar with high ≥ VWAP (≈ 697.1) that closes back under it, with QQQ under 635.5. Stop: the tag high + $0.10. Target 694.0, then the LOD 693.31. R/R ≥ 1.5. Counted if ≤ $100.
   2. **No entries after 11:45.**
+
+**11:27 check (replay 11:12–11:26).** Nothing fired.
+- **B put:** the 11:20 bar tagged VWAP (high 696.86 vs VWAP 696.84) and closed 696.80, just under it. But **QQQ was at 636.04, over the 635.5 limit**. QQQ invalidated it. **Not taken.**
+- **SPY:** now ≈ 696.8, back at a flattening VWAP. The bounce from the 693.31 LOD is +$3.5, so this is chop at VWAP.
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (to 11:42; the last list):**
+  1. **B put:** a 5-min bar with high ≥ VWAP (≈ 696.8) that closes back under it, with QQQ under 635.5. Stop: the tag high + $0.10. Target 694.0. R/R ≥ 1.5. Counted if ≤ $100.
+  - **No call side:** below a 50-day/20-day downtrend, and VWAP isn't rising.
