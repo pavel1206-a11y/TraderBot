@@ -11470,3 +11470,21 @@ Market data and analysis only, not investment advice.
   1. **A2 put, break and retest:** a 1-min close under ≈ 699.64, then a retest that closes back under it. Stop at the midpoint + $0.10 (≈ 700.86). The PDL 697.33 is the first target zone.
   2. **A2 call, break and retest:** a 1-min close over ≈ 701.88, then a retest that closes back over it. Stop ≈ 700.66. P 702.13 sits $0.25 above, the same level-ahead problem as #71.
   3. **Bowman at 10:00:** expect a headline spike. Treat a break at 9:58–10:05 with care.
+
+**9:57 check (replay 9:42–9:56, 1-min bars).** **A2 put, break and retest: SHADOW opened (armed, replayed).**
+- **Final marks (9:30–9:44):** SPY H **701.88** / L **699.64** ($2.24). Midpoint **700.76**.
+- **Break:** the 9:47 bar closed **699.60**, under 699.64.
+- **Retest:** the 9:48 bar's high 699.65 touched the level, and it closed **698.57**, back under. **Entry 698.57 at 9:49.**
+- **Shadow:** a 0DTE **SPY 696P @ ≈ $1.55** (ask; last $1.53). The 697P at $1.84 was over the $1.75 band.
+  - It is a shadow because every A2 premium is over the $123 left this week.
+  - Stop: SPY **700.86** (the midpoint + $0.10). Half at 696P ≈ $2.33 (+50%). Trail. Out by 11:30.
+- **Validation:** QQQ broke its 9:30 low (635.77) at 9:48 too, now 634.1.
+- **Bowman** testifies at 10:00.
+- **Play-forward to 9:56:**
+  - SPY bounced to 700.37 (9:52), below the stop. It is now **697.95**, with the low 697.78, just over the PDL 697.33.
+  - 696P range $1.05–1.82, now **$1.74 (+12%)**. **OPEN (shadow).**
+- **Scoreboard:** unchanged, 70 trades, −$432.02. The week is −$127.
+- **ARMED / management (to 10:12):**
+  1. **Shadow put:** out on SPY ≥ 700.86. Half at 696P ≥ $2.33, then trail one 5-min bar (the prior bar's high). Out by 11:30.
+  2. **The PDL 697.33** is the next level. A 5-min close under it on volume ≥ 1.0× would be an **E put** (counted if ≤ $100), target S1 692.63.
+  3. **QQQ validation:** staying under 635.77 supports the put.
