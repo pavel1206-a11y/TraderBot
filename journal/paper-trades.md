@@ -11436,3 +11436,5 @@ Market data and analysis only, not investment advice.
     - The open premium bled about −$0.40 before SPY moved much.
   - **The day:** SPY reversed. It broke the A2 low ≈ 11:35 and the PDL 701.79 ≈ 12:10, a −$9.8 slide (709.05 → 699.22), and closed ≈ 699.8 (−0.8%).
   - **The put leg came after the A2 window (11:00)** and mostly after the 11:45 cutoff. The day's budget ($48 left) would have made it shadow-only anyway.
+
+**Owner's real result, 12/14 (owner-reported):** −$113.24 realized. No trade details given. Logged on the P&L calendar. For comparison, the bot's paper result was −$127 (#71).
