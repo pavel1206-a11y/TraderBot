@@ -11559,3 +11559,14 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42; the last list):**
   1. **B put:** a 5-min bar with high ≥ VWAP (≈ 696.8) that closes back under it, with QQQ under 635.5. Stop: the tag high + $0.10. Target 694.0. R/R ≥ 1.5. Counted if ≤ $100.
   - **No call side:** below a 50-day/20-day downtrend, and VWAP isn't rising.
+
+**11:42 check (replay 11:27–11:41; the last entry check).** The B put triggered, but it **failed R/R**. No trade.
+- **B put:**
+  - The 11:25 bar tagged VWAP (high 696.84 vs VWAP 696.82) and closed **695.59**, under it.
+  - QQQ was at 634.60 (under 635.5). VWAP was falling.
+  - Stop 696.94 (the tag high + $0.10), so the risk is $1.35. The armed target 694.0 (the 10:15 low 694.04 is the nearest level) is a $1.59 reward.
+  - **R/R 1.18 < 1.5, so it is skipped.** To the LOD 693.31 it would have been 1.69, but the nearest level governs.
+  - **Near-miss:** SPY fell to 694.31 by 11:39. It had not reached 694.0 as of this check.
+- **SPY:** 694.33, under a falling VWAP (696.73). QQQ 633.3.
+- **Day:** $0 counted. Shadow A2 put ≈ +$86.5. **No entries after 11:45.**
+- **Scoreboard:** unchanged. 70 trades, −$432.02. The week is −$127, with $123 left.
