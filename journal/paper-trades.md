@@ -11460,3 +11460,13 @@ Market data and analysis only, not investment advice.
   - Nothing rules out the day, but **flag entries 9:55–10:15 (Bowman)**.
 - **Budget:** the week is −$127, with **$123 left**. Every A2 premium ($125–175) is over that, so **A2 is shadow-only** unless the budget changes. B/C/E/F count at ≤ $100.
 - **Owner's real P&L:** 12/14 −$113.24 (3 trades). December so far +$14.76.
+
+**9:42 check (the opening range is forming).**
+- **SPY 9:30–9:41:** H **701.88** / L **699.64**, a $2.24 range (tight). Midpoint ≈ 700.76. Now 700.25.
+  - It opened 701.15, under P 702.13 and off the pre-market high 704.36, so the pre-market pop faded.
+  - The PDL 697.33 is $2.3 below.
+- **QQQ (validation):** 635.77–639.23, now 636.6.
+- **WATCH (9:45–10:12; A2 shadow only, since the week has $123 left; the 9:45 marks set the final levels):**
+  1. **A2 put, break and retest:** a 1-min close under ≈ 699.64, then a retest that closes back under it. Stop at the midpoint + $0.10 (≈ 700.86). The PDL 697.33 is the first target zone.
+  2. **A2 call, break and retest:** a 1-min close over ≈ 701.88, then a retest that closes back over it. Stop ≈ 700.66. P 702.13 sits $0.25 above, the same level-ahead problem as #71.
+  3. **Bowman at 10:00:** expect a headline spike. Treat a break at 9:58–10:05 with care.
