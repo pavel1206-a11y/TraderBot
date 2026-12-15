@@ -11488,3 +11488,17 @@ Market data and analysis only, not investment advice.
   1. **Shadow put:** out on SPY ≥ 700.86. Half at 696P ≥ $2.33, then trail one 5-min bar (the prior bar's high). Out by 11:30.
   2. **The PDL 697.33** is the next level. A 5-min close under it on volume ≥ 1.0× would be an **E put** (counted if ≤ $100), target S1 692.63.
   3. **QQQ validation:** staying under 635.77 supports the put.
+
+**10:12 check (replay 9:57–10:11).** **The shadow A2 put hit its half target.**
+- **Shadow 696P (entry ≈ $1.55):**
+  - Bowman's 10:00 spike: SPY 696.89 → 698.74, well under the 700.86 stop. The 696P dipped to $1.47.
+  - SPY then broke the PDL 697.33 and slid to **695.84**.
+  - 696P hit **$2.41 at 10:10**, so **half sold at $2.33 (+$39 on the half)**.
+  - The runner trails one 5-min bar behind: the prior bar's high, now **697.65** (under the 698.57 entry). 696P is now $2.55.
+- **E put check:** the 10:05 5-min bar closed **696.78**, under the PDL 697.33, but on 230k ≈ **0.65×** the average (≈ 356k). QQQ did not break its own range. **Not an E.**
+- **QQQ:** 633.0, a new low. It validates the put.
+- **Scoreboard:** unchanged (shadow). 70 trades, −$432.02. The week is −$127.
+- **ARMED / management (to 10:27):**
+  1. **Shadow runner:** out on SPY ≥ the prior 5-min bar's high (now 697.65, ratcheting down). Out by 11:30.
+  2. **E put:** a fresh 5-min close under 695.84 on volume ≥ 1.0× (≈ 330k) or ≥ 0.7× with QQQ under 632.88. ADX rising. Target S1 692.63. Counted if ≤ $100 (≈ 694P/693P).
+  3. **QQQ:** holding under 635 validates the move.
