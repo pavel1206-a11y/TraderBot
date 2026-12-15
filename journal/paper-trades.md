@@ -11528,3 +11528,16 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:57):**
   1. **B put:** a 5-min bar with high ≥ VWAP (≈ 697.5) that closes back under it, with QQQ under 633.3. Stop: the tag high + $0.10. Target the LOD 694.04, then S1 692.63. R/R ≥ 1.5. Counted if ≤ $100.
   - **E put:** still no R/R room to S1.
+
+**10:57 check (replay 10:42–10:56).** Nothing fired.
+- **B put:** no VWAP tag. VWAP (computed) is 697.28, falling. SPY's high was 695.83.
+- **SPY:** 694.13–695.83, now 694.25, back near the LOD 694.04. QQQ 632.05.
+- **F base forming:** **694.13–695.83** ($1.70) since 10:30. It qualifies at **11:15**, inside the 11:00–11:45 F window.
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (to 11:12):**
+  1. **F put (from 11:15):** a 5-min close under 694.13, within 693.38, on volume ≥ 1.0× (≈ 260k), or ≥ 0.7× with QQQ under 631.45.
+     - Stop: the midpoint 694.98 or the breakout bar's high, whichever is closer, + $0.10.
+     - Target 690.73 (the measured move). S1 692.63 is on the way.
+     - Counted if ≤ $100.
+  2. **B put:** a 5-min bar with high ≥ VWAP (≈ 697.3) that closes back under it, with QQQ under 633.7. Counted if ≤ $100.
+  3. **QQQ:** a fresh low under 631.45 validates a breakdown.
