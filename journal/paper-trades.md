@@ -11438,3 +11438,25 @@ Market data and analysis only, not investment advice.
   - **The put leg came after the A2 window (11:00)** and mostly after the 11:45 cutoff. The day's budget ($48 left) would have made it shadow-only anyway.
 
 **Owner's real result, 12/14 (owner-reported):** −$113.24 realized. No trade details given. Logged on the P&L calendar. For comparison, the bot's paper result was −$127 (#71).
+
+## 2026-12-15 (Tue)
+
+**Pre-market brief (8:35 ET).**
+- **SPY:** PDH **$711.64** / PDL **$697.33**, close 697.43. Pre **$702.05** (+0.66%), between them: $4.72 over the PDL, $9.59 under the PDH. Pre-market H/L 704.36 / 700.29.
+- **QQQ:** PDH **$650.16** / PDL **$631.74**, close 631.80. Pre **$637.53** (+0.9%), between them. Pre-market H/L 640.03 / 634.40.
+- **Pivots (classic, from 12/14):**
+  - SPY: P 702.13 · R1 706.94 · R2 716.44 · S1 692.63 · S2 687.82.
+  - QQQ: P 637.90 · R1 644.06 · R2 656.32 · S1 625.64 · S2 619.48.
+- **SMAs:**
+  - SPY: 20-day 722.45, 50-day 747.47.
+  - QQQ: 20-day 648.96, 50-day 686.34.
+  - Far below both. **Bias: bearish on the daily, bouncing pre-market.**
+  - The open sits on P 702.13. The 12/14 slide zone 703–706.9 (R1) is overhead. The PDL 697.33 is the downside line.
+- **Events (web; dates partly conflicting):**
+  - PPI and Empire 8:30 (already out by the open).
+  - **Fed's Bowman testifies to the Senate at 10:00, inside the A2 window**, a headline risk.
+  - Williams at 1:15, after the cutoff.
+  - Retail sales Wed 8:30. Triple witching Fri.
+  - Nothing rules out the day, but **flag entries 9:55–10:15 (Bowman)**.
+- **Budget:** the week is −$127, with **$123 left**. Every A2 premium ($125–175) is over that, so **A2 is shadow-only** unless the budget changes. B/C/E/F count at ≤ $100.
+- **Owner's real P&L:** 12/14 −$113.24 (3 trades). December so far +$14.76.
