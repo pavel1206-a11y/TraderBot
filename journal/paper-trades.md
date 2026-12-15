@@ -11541,3 +11541,13 @@ Market data and analysis only, not investment advice.
      - Counted if ≤ $100.
   2. **B put:** a 5-min bar with high ≥ VWAP (≈ 697.3) that closes back under it, with QQQ under 633.7. Counted if ≤ $100.
   3. **QQQ:** a fresh low under 631.45 validates a breakdown.
+
+**11:12 check (replay 10:57–11:11).** Nothing fired.
+- **F:** the base broke down at **10:55** (close 693.53, a new LOD 693.31). That was before it qualified (11:15), so **not an F**.
+- **SPY:** it then reversed up to 696.02 (11:05 bar close 695.83, on 291k). The range since 10:30 is now 693.31–696.02 ($2.71), too wide.
+- **QQQ:** 634.8, bouncing.
+- **B put:** no tag yet. VWAP ≈ 697.1 (estimated from the falling series). SPY is rallying toward it.
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (to 11:27):**
+  1. **B put:** a 5-min bar with high ≥ VWAP (≈ 697.1) that closes back under it, with QQQ under 635.5. Stop: the tag high + $0.10. Target 694.0, then the LOD 693.31. R/R ≥ 1.5. Counted if ≤ $100.
+  2. **No entries after 11:45.**
