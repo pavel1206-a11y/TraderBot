@@ -187,3 +187,12 @@ with the trade plan. Any "no" means no trade.
 Log every trade in `journal/trades.md` using the template there: the entry
 plan before the trade, then the outcome and lesson after it closes. Review the
 journal weekly with the owner to see which setups actually work.
+
+## Owner's P&L calendar
+
+- The owner's real daily P&L lives on the calendar artifact
+  https://claude.ai/artifact/JxsTacWp47A6TydmkhN3ib, in the `days`
+  collection: one doc per date (YYYY-MM-DD) with date, pnl, trades and note.
+- **Owner request (2026-12-14):** every time a day is added or changed,
+  open the updated calendar for the owner (`Artifact` action "open") and
+  give the month total in the reply.
