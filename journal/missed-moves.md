@@ -547,3 +547,12 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 |---|---|---|---|---|
 | 9:30–9:48 | +$4.9 (706.74 → 711.64) | The open climb into R1 / PDH; QQQ over its PDH | none (inside the opening range) | The rally happened during the 9:30–9:45 range itself; A2 took the call at its top (#71). |
 | 11:20–12:30 | −$9.8 (709.05 → 699.22) | A slide under VWAP; 11:35 break of the A2 low 706.74 on a 1.5–2× 10-min bar (828k); the PDL 701.79 broke ≈ 12:10; QQQ lost its PDH 645.28 | A2 put (break and retest) / E put | The break came after A2's 11:00 window. Most of the leg came after the 11:45 entry cutoff. The day's budget ($48 left after #71) made it shadow-only. |
+
+### 2026-12-15
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:47–10:15 | −$5.6 (699.6 → 694.04) | A2 low break and retest; the PDL broke at 10:05; QQQ under its 9:30 low | A2 put | **Caught, as a shadow** (≈ +$86.5). It was a shadow only because the week's budget ($123) is under the A2 premium floor ($125). |
+| 10:15–10:24 | +$3.5 (694.04 → 697.50) | A counter-trend bounce to just under VWAP | none | A counter-trend bounce; no setup for it. |
+| 11:25–12:25 | −$4.1 (696.84 → 692.70) | A VWAP tag-and-reject at 11:25; QQQ under 635 | B put | It triggered, but R/R was 1.18 to the nearest level (694.04). The move ran past it to 692.70, mostly after the 11:45 cutoff. |
+| 1:00–1:06 | +$3.8 (692.27 → 696.07) | An afternoon spike (Williams at 1:15?, unconfirmed), fully faded by 1:20 | none | After the 11:45 cutoff. A spike-and-fade. |

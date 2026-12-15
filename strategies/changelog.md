@@ -333,3 +333,12 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - The owner's 11:00 / 11:45 cutoffs are owner rules, so no change.
   - It is noted for the owner: 2 of the last 3 days had their best leg late morning (12/11 10:30–11:30 up, 12/14 11:20–12:30 down).
 - **No playbook changes today.**
+
+## 2026-12-15 EOD observations
+- **The A2 break-and-retest put worked (shadow, ≈ +$86.5).** Running record: 1 counted loss (12/14, entry $0.35 under the PDH), 1 shadow win (12/15, clear room to the PDL).
+  - It supports the "level within $0.50 ahead" filter idea (12/14), but 2 samples is far from the 20 needed.
+- **Budget note for the owner:** with $123 left this week, every A2 signal is shadow-only (premium floor $125).
+  - This is a rule interaction, not a fault: a $1.25–1.75 A2 contract can't fit after one A2 loss in a week.
+  - **Not changed:** the loss limits and caps are the owner's call.
+- **B's nearest-level R/R gate** skipped a working put (11:30, R/R 1.18). That makes 3 near-misses from R/R gates in 4 days (12/11 ×1, 12/15 ×1, plus the E band skip at 10:10). It goes in the queued replay study alongside E's ADX gate. **No change** without the 20-session evidence.
+- **No playbook changes today.**

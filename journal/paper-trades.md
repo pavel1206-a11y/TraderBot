@@ -11570,3 +11570,15 @@ Market data and analysis only, not investment advice.
 - **SPY:** 694.33, under a falling VWAP (696.73). QQQ 633.3.
 - **Day:** $0 counted. Shadow A2 put ≈ +$86.5. **No entries after 11:45.**
 - **Scoreboard:** unchanged. 70 trades, −$432.02. The week is −$127, with $123 left.
+
+**3:47 EOD (2026-12-15).** **No counted trades. One shadow, closed. No open positions.**
+- **Shadow A2 break-and-retest put:** 696P @ ≈ $1.55 (9:49), half sold at $2.33 (10:10), runner trailed out ≈ $2.50 (10:20). **≈ +$86.5.**
+- **Day $0 counted. Week −$127** ($123 left).
+- **Scoreboard:** **70 trades, 30W/39L/1 scratch, −$432.02.**
+  - A2 counted: 9, 0W/9L, −$592.
+  - A2 break-and-retest: 1 counted (−$127), 1 shadow (≈ +$86.5).
+- **Note:**
+  - **A2:** a tight range 699.64–701.88 ($2.24). The low broke at 9:47 and the retest came at 9:48 (entry 698.57). The trade survived Bowman's 10:00 spike, broke the PDL 697.33, and hit +50% at 10:10. The trail took the runner out on the 10:20 bounce.
+  - **What differed from #71:** a narrow range (a tight stop), and no level in the way between the entry and the PDL break.
+  - **The day:** a trend down. Lower highs all day, from 701.88 to ≈ 690.7 at the close (≈ −1.0%). Hot core PPI vs soft headline PPI.
+  - **The 11:30 B put** was skipped on R/R 1.18. It would have worked: SPY made 692.70 by 12:25.
