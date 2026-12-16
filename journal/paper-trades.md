@@ -11676,3 +11676,17 @@ Market data and analysis only, not investment advice.
      - Stop: the swing high 692.29 + $0.05 = 692.34. Target S1 684.05.
      - **R/R from 688.15 ≈ 1.03, which fails the 1.5 rule.** The line only counts if the stop tightens to a newer swing high ≤ 690.9.
   2. **B put:** a 5-min bar with high ≥ VWAP that closes back under it, with QQQ under 633.5. Stop: the tag high + $0.10. Target the PDL 688.45. R/R ≥ 1.5. Counted if ≤ $100.
+
+**10:57 check (replay 10:42–10:56).** The B put pattern printed but was **filtered out (chop)**. No trade.
+- **B put pattern:** the 10:50 bar tagged VWAP (high 690.89 vs VWAP **690.69**) and closed 690.63, $0.06 under it. QQQ was at 632.85 (under 633.5).
+- **Filtered out:**
+  - VWAP is **flat**: 690.71 → 690.69 over 15 min. 0DTE checklist item 1 needs a VWAP sloping down for a put.
+  - Price has crossed VWAP back and forth since 10:05: above at 10:10–10:25, under at 10:30–10:45, at it now. That is the no-trade chop filter.
+  - R/R would have been fine (stop 690.99, target 688.45), but direction is not clear.
+- **E put:** no close under the PDL (low 689.36).
+- **SPY:** 690.63 at a flat VWAP. QQQ 632.8.
+- **F:** the range since 10:05 is 689.22–692.66 ($3.44). The range since 10:25 is 689.36–692.29 ($2.93). Both are too wide.
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (to 11:12):**
+  1. **E put:** a 5-min close under the PDL 688.45 on volume ≥ 1.0×, with QQQ under 630.6. Stop: the latest swing high (now 690.89) + $0.05 = 690.94. Target S1 684.05 (R/R ≈ 1.6 from 688.15). Counted if ≤ $100.
+  2. **E call:** a 5-min close over P 692.97 on volume ≥ 1.0×, with QQQ over 636.42. Stop 689.31. Target R1 697.49. Counted if ≤ $100.
