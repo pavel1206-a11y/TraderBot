@@ -11604,3 +11604,13 @@ Market data and analysis only, not investment advice.
   - Nothing rules out the day, but an open after a data print can be whippy.
 - **Budget:** the week is −$127, with $123 left. **A2 is shadow-only** (premium floor $125). B/C/E/F count at ≤ $100.
 - **Owner's P&L calendar:** December +$84.61 (26 trades); this week −$43.39.
+
+**9:42 check (the opening range is forming).**
+- **SPY 9:30–9:41:** H **692.37** / L **690.83**, a **$1.54 range (very tight)**. Midpoint ≈ 691.60. Now 691.68.
+  - It opened 691.90, under P 692.97. The pre-market bounce has stalled.
+  - The PDL 688.45 is $2.4 below. The pre-market high 694.46 is above.
+- **QQQ (validation):** 634.05–636.32, holding over its R1 635.06 (the stronger of the two).
+- **WATCH (9:45–10:12; A2 shadow only, since the week has $123 left; the 9:45 marks set the final levels):**
+  1. **A2 call, break and retest:** a 1-min close over ≈ 692.37, then a retest that closes back over it. Stop ≈ 691.50. **P 692.97 is $0.60 above**, close to the "level ahead" problem.
+  2. **A2 put, break and retest:** a 1-min close under ≈ 690.83, then a retest that closes back under it. Stop ≈ 691.70. Room down to the PDL 688.45.
+  3. **SPY/QQQ divergence** (QQQ strong, SPY flat): treat a put with care unless QQQ loses 634.
