@@ -11702,3 +11702,12 @@ Market data and analysis only, not investment advice.
      - Stop: the latest swing high 690.51 + $0.05 = **690.56**. Target S1 684.05 (R/R ≈ 1.7 from 688.15).
      - Counted if ≤ $100.
   2. **No entries after 11:45.**
+
+**11:27 check (replay 11:12–11:26).** Nothing fired.
+- **E put:** the 11:10 bar wicked to **687.77** (under the PDL) but **closed 689.32**, back over it. That is a PDL sweep and reclaim, not a breakdown. **No E.**
+- **SPY:** 689.42, held 687.77–690.52. QQQ bounced 627.8 → 630.2.
+- **The PDL 688.45 has now been defended 3 times** (9:55, 11:05, 11:10). A sweep-and-reclaim call would fit the owner's candidate "sweep" read, but that setup isn't in the playbook (study queued). **Logged, not traded.**
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (to 11:42; the last list):**
+  1. **E put:** a 5-min close under 688.45 (within 688.15 / 687.70), on volume ≥ 1.0× or ≥ 0.7× with QQQ under 627.8. Stop 690.57 (the 11:20 high 690.52 + $0.05). Target S1 684.05. Counted if ≤ $100.
+  2. **No entries after 11:45.**
