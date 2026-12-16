@@ -11635,3 +11635,22 @@ Market data and analysis only, not investment advice.
      - Stop: the swing high 690.38 + $0.05 = 690.43. Target S1 684.05 (R/R ≈ 1.9).
      - Counted if ≤ $100.
   3. **QQQ validation:** staying under 632 supports the puts.
+
+**10:12 check (replay 9:57–10:11).** **The A2 put retest fired. SHADOW (armed, replayed), stopped.**
+- **E put:** the PDL 688.45 held on closes. There was a 688.33 wick (9:55) but no 5-min close under it. **Not an E.**
+- **A2 put retest:**
+  - The 10:06 1-min bar touched 690.98 (over the broken 690.83) and **closed 690.42**, back under. That is the retest, so the **entry is 690.42 at 10:07** (shadow; budget).
+  - The void check passed: no 1-min close over 691.70 before it.
+  - The 10:09 high was 691.69, $0.01 short of the stop.
+  - The 10:10 bar traded **692.02**, so it was **stopped at 691.70**.
+  - **≈ −$58 (estimated from delta; option bars not pulled).**
+- **Today's shadows:** swoop call ≈ −$25, B&R put ≈ −$58. Both A2 sides are used.
+- **The move:** a V-reversal off the PDL. SPY 688.33 → 692.02. QQQ 630.6 → 635.7 (it led).
+- **Lesson:** the break came on a fast flush into the PDL. The retest came only after the PDL bounce, so the midpoint stop was inside the bounce.
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (to 10:27):**
+  1. **E call:** a 5-min close over **P 692.97**, within 693.27, on volume ≥ 1.0× (≈ 420k), or ≥ 0.7× with QQQ over 636.32.
+     - Stop: the swing low 691.45 − $0.05. Target R1 697.49.
+     - Counted if ≤ $100.
+  2. **E put:** a 5-min close under the PDL 688.45 on volume ≥ 1.0×, with QQQ under 630.6. Stop 690.43. Target S1 684.05.
+  3. **QQQ:** a hold over 635 supports the call side.
