@@ -11614,3 +11614,24 @@ Market data and analysis only, not investment advice.
   1. **A2 call, break and retest:** a 1-min close over ≈ 692.37, then a retest that closes back over it. Stop ≈ 691.50. **P 692.97 is $0.60 above**, close to the "level ahead" problem.
   2. **A2 put, break and retest:** a 1-min close under ≈ 690.83, then a retest that closes back under it. Stop ≈ 691.70. Room down to the PDL 688.45.
   3. **SPY/QQQ divergence** (QQQ strong, SPY flat): treat a put with care unless QQQ loses 634.
+
+**9:57 check (replay 9:42–9:56, 1-min bars).**
+- **Final A2 marks (9:30–9:44):** SPY H **692.37** / L **690.83** ($1.54). Midpoint **691.60**.
+- **9:46 A2 swoop call, SHADOW (armed, replayed), stopped:**
+  - The 9:46 bar poked to 690.67 ($0.16 under the low) and closed back inside at 691.11.
+  - Shadow call at 691.11, stop at the wick − $0.10 = 690.57.
+  - The 9:47 bar traded 690.46, so it was **stopped at 9:47**.
+  - **≈ −$25 (estimated; option bars not pulled).** The call side is used for the day.
+- **A2 put, break and retest: break, no retest.**
+  - The 9:47 bar closed **690.46**, under 690.83 (the break).
+  - SPY never came back to 690.83: the highs after were 690.75 (9:48), 690.38, and lower.
+  - **No entry** (the rule needs the retest). SPY ran to **688.33**, a −$2.5 move without us.
+- **QQQ:** it validated the move, falling from 636.3 to 630.6 (it lost 634 at 9:44).
+- **SPY:** now 688.61, sitting on the **PDL 688.45**.
+- **Scoreboard:** unchanged. 70 trades, −$432.02. Shadow today ≈ −$25.
+- **ARMED (to 10:12):**
+  1. **A2 put retest (to 11:00):** price returns to 690.83 (touch or wick) and a 1-min bar closes back under it. Stop 691.70. Void on a 1-min close over 691.70 first. Shadow (budget).
+  2. **E put:** a 5-min close under the **PDL 688.45**, within 688.15 (or 687.70 at ≥ 1.0×), on volume ≥ 1.0× the 10-bar average.
+     - Stop: the swing high 690.38 + $0.05 = 690.43. Target S1 684.05 (R/R ≈ 1.9).
+     - Counted if ≤ $100.
+  3. **QQQ validation:** staying under 632 supports the puts.
