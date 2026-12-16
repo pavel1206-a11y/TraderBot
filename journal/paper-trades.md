@@ -11690,3 +11690,15 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:12):**
   1. **E put:** a 5-min close under the PDL 688.45 on volume ≥ 1.0×, with QQQ under 630.6. Stop: the latest swing high (now 690.89) + $0.05 = 690.94. Target S1 684.05 (R/R ≈ 1.6 from 688.15). Counted if ≤ $100.
   2. **E call:** a 5-min close over P 692.97 on volume ≥ 1.0×, with QQQ over 636.42. Stop 689.31. Target R1 697.49. Counted if ≤ $100.
+
+**11:12 check (replay 10:57–11:11).** Nothing fired.
+- **E put:** SPY pressed the PDL. The low was **688.42** ($0.03 under), but the 5-min closes were 688.81 and 688.74, both over 688.45. **No close through.**
+- **QQQ:** broke its 630.6 low and is now 628.9, under its PDL area. It validates the downside.
+- **E call:** no.
+- **SPY:** 688.74, under a flat-to-falling VWAP (≈ 690.6).
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (to 11:27):**
+  1. **E put:** a 5-min close under the PDL 688.45, within 688.15 (or 687.70 at ≥ 1.0×), on volume ≥ 1.0× (≈ 330k), or **≥ 0.7× since QQQ is already breaking** (QQQ under 628.8 on the same bar).
+     - Stop: the latest swing high 690.51 + $0.05 = **690.56**. Target S1 684.05 (R/R ≈ 1.7 from 688.15).
+     - Counted if ≤ $100.
+  2. **No entries after 11:45.**
