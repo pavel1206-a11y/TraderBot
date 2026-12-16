@@ -342,3 +342,10 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - **Not changed:** the loss limits and caps are the owner's call.
 - **B's nearest-level R/R gate** skipped a working put (11:30, R/R 1.18). That makes 3 near-misses from R/R gates in 4 days (12/11 ×1, 12/15 ×1, plus the E band skip at 10:10). It goes in the queued replay study alongside E's ADX gate. **No change** without the 20-session evidence.
 - **No playbook changes today.**
+
+## 2026-12-16 EOD observations
+- **A2 break-and-retest:** the put retest came 19 minutes after the break (10:06), after most of the move, and failed. The record is now 1 counted loss and 3 shadows (1W/2L, ≈ +$3.5 net).
+  - Candidate study: a retest-time limit (for example, within 10 minutes of the break). Queued with the post-10:00 retest study. **No change** (needs 20 sessions).
+- **PDL sweep and reclaim:** the PDL was defended 4 times and swept at 11:10. The move after it (+$5.35) went untraded. This is the 2nd sweep-and-reclaim day in the queued study.
+- **Cutoff cost:** the biggest move of the day (+$5.9, 1:35–1:50) came after 11:45. This is noted for the owner only; the cutoff is the owner's rule.
+- **No playbook changes today.**

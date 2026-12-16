@@ -556,3 +556,12 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:15–10:24 | +$3.5 (694.04 → 697.50) | A counter-trend bounce to just under VWAP | none | A counter-trend bounce; no setup for it. |
 | 11:25–12:25 | −$4.1 (696.84 → 692.70) | A VWAP tag-and-reject at 11:25; QQQ under 635 | B put | It triggered, but R/R was 1.18 to the nearest level (694.04). The move ran past it to 692.70, mostly after the 11:45 cutoff. |
 | 1:00–1:06 | +$3.8 (692.27 → 696.07) | An afternoon spike (Williams at 1:15?, unconfirmed), fully faded by 1:20 | none | After the 11:45 cutoff. A spike-and-fade. |
+
+### 2026-12-16
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:45–9:55 | −$3.5 (691.87 → 688.33) | A2 low break at 9:47 (690.83); volume ≈ 1.2×; QQQ under its 9:30 low | A2 put | The break ran with no retest. The retest came at 10:06, after the bottom, and was stopped (shadow ≈ −$58). |
+| 10:00–10:15 | +$3.9 (688.74 → 692.66) | PDL defense, then a V reversal through VWAP at 10:05 (volume ≈ 1.1×); QQQ +$5 | none (E call needed a close over P 692.97) | A counter-trend V off the PDL. The sweep-and-reclaim setup is not in the playbook (study queued). |
+| 11:10–11:45 | +$5.35 (687.77 → 693.12) | A PDL sweep at 11:10 (low 687.77, close 689.32), then a VWAP reclaim; the 11:40 bar volume ≈ 1.6× | sweep-and-reclaim (not in playbook); E call | No sweep setup. The breakout bar closed at 11:45, after the last check (11:42) and at the cutoff. |
+| 1:35–1:50 | +$5.9 (692.76 → 698.62) | A range break over 694; volume ≈ 2×; QQQ +$7 | F (squeeze) | After the 11:45 cutoff (owner rule). |

@@ -11717,3 +11717,15 @@ Market data and analysis only, not investment advice.
 - **SPY:** 690.13, grinding up. QQQ 630.4.
 - **Day:** $0 counted. Shadows ≈ −$83 (A2 swoop call ≈ −$25, A2 B&R put ≈ −$58). **No entries after 11:45.**
 - **Scoreboard:** unchanged. 70 trades, −$432.02. The week is −$127, with $123 left.
+
+**EOD 12/16.** No counted trades. Day $0 counted, shadows ≈ −$83 (estimated from delta).
+- **A2:** range 690.83–692.37 (midpoint 691.60).
+  - The 9:46 swoop call (shadow) was stopped at 9:47, ≈ −$25.
+  - The put broke at 9:47; the retest came at 10:06 (entry 690.42, shadow). It was stopped at 691.70 at 10:10, ≈ −$58.
+  - Both were shadows because the week's budget left ($123) is under the A2 floor ($125).
+- **Day:** a morning chop around a flat VWAP. The PDL 688.45 was defended 4 times; the low was 687.77 at 11:10 (a sweep and reclaim).
+  - Then it trended up after the cutoff: 11:40 breakout, 1:35–1:50 spike to 698.62. Close ≈ 697.2 (+$5.3 from the open, ≈ +$9.4 off the low).
+  - QQQ matched: 627.8 low → 641.9.
+- **Scoreboard:** 70 trades, 30W/39L/1 scratch, −$432.02. A2 counted 9 (0W/9L, −$592).
+  - A2 break-and-retest: 1 counted (−$127), 3 shadows (+$86.5, −$25 swoop, −$58).
+  - Week: −$127 counted, $123 left.
