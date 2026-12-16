@@ -11665,3 +11665,14 @@ Market data and analysis only, not investment advice.
   1. **E call:** a 5-min close over P 692.97, within 693.27, on volume ≥ 1.0× (≈ 390k), or ≥ 0.7× with QQQ over 636.42. Stop: the swing low 690.60 − $0.05. Target R1 697.49. Counted if ≤ $100.
   2. **E put:** a 5-min close under the PDL 688.45 on volume ≥ 1.0×, with QQQ under 630.6. Stop 690.43 (or the latest swing high + $0.05). Target S1 684.05.
   3. **Chop filter:** price is around 691–692 with VWAP likely near (unverified). Both lines need the volume bar to filter the chop.
+
+**10:42 check (replay 10:27–10:41).** Nothing fired.
+- **E call / E put:** no closes through P 692.97 or the PDL 688.45.
+- **SPY:** drifting down 692.29 → **690.20** (low 689.95). QQQ 632.5.
+- **F:** the range since 10:05 is 689.22–692.66 ($3.44), too wide.
+- **Scoreboard:** unchanged. 70 trades, −$432.02. Shadows today ≈ −$83.
+- **ARMED (to 10:57):**
+  1. **E put:** a 5-min close under the **PDL 688.45**, within 688.15 (or 687.70 at ≥ 1.0×), on volume ≥ 1.0× (≈ 330k), or ≥ 0.7× with QQQ under 630.6.
+     - Stop: the swing high 692.29 + $0.05 = 692.34. Target S1 684.05.
+     - **R/R from 688.15 ≈ 1.03, which fails the 1.5 rule.** The line only counts if the stop tightens to a newer swing high ≤ 690.9.
+  2. **B put:** a 5-min bar with high ≥ VWAP that closes back under it, with QQQ under 633.5. Stop: the tag high + $0.10. Target the PDL 688.45. R/R ≥ 1.5. Counted if ≤ $100.
