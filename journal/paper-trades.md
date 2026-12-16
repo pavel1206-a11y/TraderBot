@@ -11711,3 +11711,9 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42; the last list):**
   1. **E put:** a 5-min close under 688.45 (within 688.15 / 687.70), on volume ≥ 1.0× or ≥ 0.7× with QQQ under 627.8. Stop 690.57 (the 11:20 high 690.52 + $0.05). Target S1 684.05. Counted if ≤ $100.
   2. **No entries after 11:45.**
+
+**11:42 check (replay 11:27–11:41; the last entry check).** Nothing fired.
+- **E put:** no close under the PDL. The 11:30 bar wicked 688.37 and closed 689.43. **That is the 4th PDL defense.**
+- **SPY:** 690.13, grinding up. QQQ 630.4.
+- **Day:** $0 counted. Shadows ≈ −$83 (A2 swoop call ≈ −$25, A2 B&R put ≈ −$58). **No entries after 11:45.**
+- **Scoreboard:** unchanged. 70 trades, −$432.02. The week is −$127, with $123 left.
