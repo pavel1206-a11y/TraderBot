@@ -11584,3 +11584,23 @@ Market data and analysis only, not investment advice.
   - **The 11:30 B put** was skipped on R/R 1.18. It would have worked: SPY made 692.70 by 12:25.
 
 **Owner's real result, 12/15 (owner-reported):** **+$69.85 over 21 trades.** Logged on the P&L calendar. December so far +$84.61 (26 trades). For comparison, the bot's shadow A2 put made ≈ +$86.5 on 1 trade.
+
+## 2026-12-16 (Wed)
+
+**Pre-market brief (8:35 ET).**
+- **SPY:** PDH **$701.89** / PDL **$688.45**, close 688.57 (−1.4%, a trend day). Pre **$692.40** (+0.56%), between them: $3.95 over the PDL, $9.49 under the PDH. Pre-market H/L 694.46 / 691.56.
+- **QQQ:** PDH **$639.23** / PDL **$626.34**, close 626.53. Pre **$634.89** (+1.33%; chips lead), between them. Pre-market H/L 635.96 / 631.47.
+- **Pivots (classic, from 12/15):**
+  - SPY: P 692.97 · R1 697.49 · R2 706.41 · S1 684.05 · S2 679.53.
+  - QQQ: P 630.70 · R1 635.06 · R2 643.59 · S1 622.17 · S2 617.81.
+- **SMAs:**
+  - SPY: 20-day 719.88, 50-day 745.75.
+  - QQQ: 20-day 647.20, 50-day 683.75.
+  - **Bias: bearish on the daily (3 down days, 711 → 688). It is bouncing pre-market (a relief rally in QQQ chips).**
+  - SPY opens near P 692.97. Overhead: 694.5 (pre-market high), then R1 697.5. Below: the PDL 688.45.
+- **Events:**
+  - **Nov retail sales 8:30.** Consensus 0.0% m/m (ex-autos −0.1%). The figures weren't found yet.
+  - Global indexes are at 8-month lows before this bounce. Triple witching Fri.
+  - Nothing rules out the day, but an open after a data print can be whippy.
+- **Budget:** the week is −$127, with $123 left. **A2 is shadow-only** (premium floor $125). B/C/E/F count at ≤ $100.
+- **Owner's P&L calendar:** December +$84.61 (26 trades); this week −$43.39.
