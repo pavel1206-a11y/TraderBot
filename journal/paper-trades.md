@@ -11758,3 +11758,19 @@ Market data and analysis only, not investment advice.
   2. **A2 put:** a 1-min close under the range low (≈ 704.86), then a retest and a close back under → puts. Stop: midpoint + $0.10.
   3. **Swoop:** a poke past either edge that closes back inside → the other way (9:45–10:15).
 - **Note:** the range is near $3.10, close to the ~$3.50 range-cap idea still pending with the owner.
+
+**9:57 check.** No trade. The A2 call broke but hasn't retested.
+- **A2 range (9:30–9:45):** high **708.72**, low **704.86** ($3.86 wide, over the ~$3.50 cap idea still pending with the owner). Midpoint 706.79, so the call stop is 706.69.
+  - **Break:** the 9:46 1-min close of 708.94 is over 708.72. The call break is in.
+  - **Retest:** none. The lowest low since is 708.83 (9:47), $0.11 short of touching 708.72. Price ran to 710.87.
+  - **Swoop:** none. No poke past a mark closed back inside.
+- **SPY:** 710.85, $2.9 over VWAP 707.91, which slopes up strongly. QQQ 657.9 makes new highs and agrees.
+- **B/C/E/F:**
+  - B: no VWAP pullback.
+  - E: no fresh level close within the bands (+$2.1 over 708.72, past the $0.75 no-chase limit).
+  - F: no 45-minute range yet.
+- **4H:** the 9:30 candle is in its expansion phase (up).
+- **Scoreboard:** unchanged. 70 trades, −$432.02. Week −$127, with $123 left.
+- **ARMED (to 10:12):**
+  1. **A2 call retest (shadow):** a 1-min low ≤ 708.72 and a 1-min close > 708.72, before 11:00 and before any 1-min close < 706.69. Calls $1.25–1.75, stop 706.69.
+  2. **B call:** a 5-min low ≤ VWAP (≈ 708.0 and rising) and a close back over it, with VWAP still sloping up and QQQ over 654.5. Stop: the bar low − $0.05. Target 712.7 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
