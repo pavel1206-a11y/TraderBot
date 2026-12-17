@@ -11825,3 +11825,11 @@ Market data and analysis only, not investment advice.
 - **Stop:** SPY 712.31 (bar low 712.41, closer than the midpoint 712.00, − $0.10). **Target:** SPY 716.48 (measured move). Trail under each higher 5-min low.
 - **Since entry:** SPY low 712.92 (stop safe). 715C quote $0.81/$0.82 at 11:12 (≈ +$8 open).
 - **ARMED / management (to 11:27):** no new entries except via this list. #72 stops on a 5-min close ≤ 712.31 or a print through it. Take it at 716.48 or a stall at a strong level. The 3:30 time stop stands.
+
+**11:27 check (#72 managed).** #72 is open and working.
+- **SPY:** 714.40, high 714.68. Each 5-min low has been higher: 712.92 → 713.40 → 713.84. QQQ 662.1 makes new highs and agrees.
+- **#72 715C:** bid $1.26 / ask $1.27, **≈ +$53 open (+73%)** from $0.73.
+- **Trail:** the stop moves up to under the last completed 5-min low: 713.84 − $0.05 = **SPY 713.79** (was 712.31). Target 716.48 unchanged.
+- **New entries:** none. No fresh setup; F already traded.
+- **4H:** expansion up.
+- **ARMED / management (to 11:42):** #72 stops on SPY ≤ 713.79 (the stop moves up only, to each new higher 5-min low − $0.05). Take it at 716.48. The 3:30 time stop stands. No new entries after 11:45.
