@@ -11800,3 +11800,14 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:57):**
   1. **A2 call retest (shadow):** a 1-min low ≤ 708.72 and a close > 708.72, before 11:00 and before any close < 706.69. Stop 706.69.
   2. **B call:** a 5-min low ≤ VWAP (≈ 710.2) and a close back over it, VWAP still rising, QQQ over 657. Stop: the bar low − $0.05. Target 712.86 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
+
+**10:57 check (replay 10:42–10:56).** Nothing fired.
+- **SPY:** 712.32, back up near the day high (712.90). VWAP 710.44 (rising). QQQ 659.4, near its 660.0 high.
+- **A2 retest / B:** no touch. The A2 window closes at 11:00. **E:** none. **4H:** expansion up.
+- **F squeeze:** 711.11–712.90 ($1.79) since 10:15, so it qualifies at 11:00. Average volume ≈ 290k.
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (11:00–11:12):**
+  1. **F call:** a 5-min close > 712.90 and ≤ 713.65, on volume ≥ 1.0× (≈ 290k), or ≥ 0.7× if QQQ closes > 660.0 on the same bar.
+     - Stop: midpoint 712.00 or the bar low, whichever is closer, − $0.10. Target 716.48 (measured move).
+     - Counted if ≤ $100.
+  2. **F put:** not armed. A break under 711.11 would still be over the rising VWAP (0DTE checklist item 1 fails).
