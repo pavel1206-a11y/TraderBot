@@ -11791,3 +11791,12 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:42):**
   1. **A2 call retest (shadow):** a 1-min low ≤ 708.72 and a close > 708.72, before 11:00 and before any close < 706.69. Stop 706.69.
   2. **B call:** a 5-min low ≤ VWAP (≈ 710.0, rising) and a close back over it, QQQ over 657. Stop: the bar low − $0.05. Target 712.86 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
+
+**10:42 check (replay 10:27–10:41).** Nothing fired.
+- **SPY:** 711.54, a tight drift lower. Low 711.11, $0.95 over VWAP 710.16 (rising more slowly). QQQ 658.1.
+- **A2 retest / B:** no touch. **E:** none. **4H:** expansion up.
+- **F:** the range since 10:15 is 711.11–712.86 ($1.75, 30 minutes). It qualifies at 45+ minutes from 11:00.
+- **Scoreboard:** unchanged. 70 trades, −$432.02.
+- **ARMED (to 10:57):**
+  1. **A2 call retest (shadow):** a 1-min low ≤ 708.72 and a close > 708.72, before 11:00 and before any close < 706.69. Stop 706.69.
+  2. **B call:** a 5-min low ≤ VWAP (≈ 710.2) and a close back over it, VWAP still rising, QQQ over 657. Stop: the bar low − $0.05. Target 712.86 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
