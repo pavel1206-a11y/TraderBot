@@ -11748,3 +11748,13 @@ Market data and analysis only, not investment advice.
   - Micron, Nike and Accenture report after the close.
   - Nothing rules out the 9:45–11:45 window.
 - **A2:** mark the 9:30–9:45 candle high/low and its midpoint. Breaks and retests run 9:45–11:00. A2 is shadow-only this week (budget $123 < the $125 floor).
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 704.86–707.96 (≈ $3.10 wide; midpoint ≈ 706.41). Last 707.76.
+  - It opened over the PDH 698.62 and R2 705.03 and climbed steadily: higher lows every minute. The gap is not filling so far.
+- **QQQ:** 650.19–654.46, last 654.0. It agrees (strong, over its R2 650.32).
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 is shadow-only this week, budget $123 < $125):
+  1. **A2 call:** a 1-min close over the range high (≈ 708.0), then a retest of it and a 1-min close back over → calls $1.25–1.75. Stop: midpoint − $0.10 (≈ 706.31).
+  2. **A2 put:** a 1-min close under the range low (≈ 704.86), then a retest and a close back under → puts. Stop: midpoint + $0.10.
+  3. **Swoop:** a poke past either edge that closes back inside → the other way (9:45–10:15).
+- **Note:** the range is near $3.10, close to the ~$3.50 range-cap idea still pending with the owner.
