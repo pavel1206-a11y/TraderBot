@@ -11846,3 +11846,14 @@ Market data and analysis only, not investment advice.
 - **#72 715C:** bid $1.90 / ask $1.91, **≈ +$117 open (+160%)**.
 - **Trail raised:** SPY **715.53** (the last completed 5-min low 715.58 − $0.05). Target 716.48.
 - **Management:** #72 exits at SPY ≤ 715.53, 716.48, or 3:30.
+
+**12:12 check: #72 CLOSED, trailing stop hit. +$101.**
+- **Exit:** at 12:00 the 1-min bar wicked to SPY **715.34**, through the trail at 715.53.
+  - The 715C was ≈ $1.76 at that bar's open, dipped to $1.65, and closed $1.98. Exit taken at **$1.74** (estimated fill at the stop, ≈ the bar open − 1 tick).
+  - **#72: 715C $0.73 → $1.74 = +$101 (+138%).** Held 50 minutes.
+- **After the exit:** SPY hit the 716.48 target at 12:05 (high 716.53; the 715C ≈ $2.36), then faded to 715.59.
+  - The tight trail cost ≈ $60 vs the target. A one-tick wick took it out, then the target printed 5 minutes later. Worth noting for the F-trail study (trail on 5-min **closes** vs prints).
+- **Grade/setup:** F, grade B, counted.
+- **Scoreboard:** **71 trades, 31W/39L/1 scratch, −$331.02.** F setup: this is the first F trade since the 11:45 cutoff.
+  - Day **+$101**. Week **−$26** ($224 left; A2 is countable again, since $224 ≥ $125).
+- **Open:** none. No new entries (after 11:45).
