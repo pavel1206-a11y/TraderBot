@@ -11857,3 +11857,10 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** **71 trades, 31W/39L/1 scratch, −$331.02.** F setup: this is the first F trade since the 11:45 cutoff.
   - Day **+$101**. Week **−$26** ($224 left; A2 is countable again, since $224 ≥ $125).
 - **Open:** none. No new entries (after 11:45).
+
+**EOD 12/17.** 1 counted trade: **#72 F call +$101.** Day **+$101**. No shadows.
+- **A2:** range 704.86–708.72 ($3.86; midpoint 706.79). Call break at 9:46 (close 708.94). **No retest:** the nearest pullback was 708.83, $0.11 short. Price ran to 712.86 by 10:10. No trade.
+- **#72 F call:** squeeze 711.11–712.90 (10:15–11:05). Broke at 11:10 (713.16, 0.75× with QQQ over 660). 715C $0.73 → $1.74 on a 1-min wick through the 715.53 trail at 12:00. The target 716.48 printed at 12:05.
+- **Day:** a gap-and-go trend day. Open ≈ 704.9, close ≈ 716.6 (+$20.5 vs the 12/16 close 696.15), high 718.59 at 3:25. The gap never filled. QQQ 650 → 666.5.
+- **Scoreboard:** **71 trades, 31W/39L/1 scratch, −$331.02.** A2 counted 9 (0W/9L, −$592). A2 break-and-retest: 1 counted (−$127), 3 shadows (+$86.5, −$25, −$58).
+  - Week: **−$26** counted ($224 left).

@@ -565,3 +565,10 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:00–10:15 | +$3.9 (688.74 → 692.66) | PDL defense, then a V reversal through VWAP at 10:05 (volume ≈ 1.1×); QQQ +$5 | none (E call needed a close over P 692.97) | A counter-trend V off the PDL. The sweep-and-reclaim setup is not in the playbook (study queued). |
 | 11:10–11:45 | +$5.35 (687.77 → 693.12) | A PDL sweep at 11:10 (low 687.77, close 689.32), then a VWAP reclaim; the 11:40 bar volume ≈ 1.6× | sweep-and-reclaim (not in playbook); E call | No sweep setup. The breakout bar closed at 11:45, after the last check (11:42) and at the cutoff. |
 | 1:35–1:50 | +$5.9 (692.76 → 698.62) | A range break over 694; volume ≈ 2×; QQQ +$7 | F (squeeze) | After the 11:45 cutoff (owner rule). |
+
+### 2026-12-17
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 9:45–10:10 | +$4.6 (708.28 → 712.86) | A2 call break at 9:46 (708.94); gap over the PDH and R2; QQQ new highs | A2 call | **No retest.** The nearest pullback was 708.83, $0.11 short of 708.72. B never tagged VWAP, and E was past the no-chase limit. |
+| 12:20–1:30 | +$3.05 (714.80 → 717.85) | A slow trend grind; volume under 1×; QQQ the same | none (after the cutoff) | After the 11:45 cutoff (owner rule). #72 had already been trailed out at 12:00. |

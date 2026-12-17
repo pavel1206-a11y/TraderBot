@@ -349,3 +349,10 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **PDL sweep and reclaim:** the PDL was defended 4 times and swept at 11:10. The move after it (+$5.35) went untraded. This is the 2nd sweep-and-reclaim day in the queued study.
 - **Cutoff cost:** the biggest move of the day (+$5.9, 1:35–1:50) came after 11:45. This is noted for the owner only; the cutoff is the owner's rule.
 - **No playbook changes today.**
+
+## 2026-12-17 EOD observations
+- **F worked: #72 +$101**, the first F trade since the 11:45 cutoff. The trail on 1-min prints exited at 12:00 on a $0.19 wick. The target printed 5 minutes later; holding would have made ≈ +$163.
+  - Queued study: trail F on **5-min closes** instead of prints, replayed over the journal's F signals. **No change** until it's replayed (needs 20 signals).
+- **A2 break with no retest, 2nd day running** (12/16 put: late retest that failed; 12/17 call: no retest, $0.11 short). On strong trend days the retest often never comes.
+  - Joins the queued studies: a retest tolerance (for example, within $0.15 of the level) and a retest-time limit. **No change.**
+- **No playbook changes today.**
