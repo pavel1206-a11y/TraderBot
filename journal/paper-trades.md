@@ -11840,3 +11840,9 @@ Market data and analysis only, not investment advice.
 - **Trail raised:** SPY **714.49** (714.54 − $0.05). Target 716.48.
 - **No new entries** (cutoff 11:45).
 - **Management:** #72 exits at SPY ≤ 714.49 (raised under each new higher 5-min low), at 716.48, or at 3:30.
+
+**11:57 check (#72 managed).** #72 is still running.
+- **SPY:** 715.83, high 716.06, $0.42 under the target. It is grinding in a tight 715.4–716.1 band. The trail (714.49) was never touched.
+- **#72 715C:** bid $1.90 / ask $1.91, **≈ +$117 open (+160%)**.
+- **Trail raised:** SPY **715.53** (the last completed 5-min low 715.58 − $0.05). Target 716.48.
+- **Management:** #72 exits at SPY ≤ 715.53, 716.48, or 3:30.
