@@ -11833,3 +11833,10 @@ Market data and analysis only, not investment advice.
 - **New entries:** none. No fresh setup; F already traded.
 - **4H:** expansion up.
 - **ARMED / management (to 11:42):** #72 stops on SPY ≤ 713.79 (the stop moves up only, to each new higher 5-min low − $0.05). Take it at 716.48. The 3:30 time stop stands. No new entries after 11:45.
+
+**11:42 check (#72 managed; the last entry check).** #72 is still running.
+- **SPY:** 715.51, a new high at 715.55. 5-min lows keep rising: 714.09 → 714.46 → 714.54. The trail (713.79) was never touched.
+- **#72 715C:** bid $1.85 / ask $1.86, **≈ +$112 open (+153%)** from $0.73.
+- **Trail raised:** SPY **714.49** (714.54 − $0.05). Target 716.48.
+- **No new entries** (cutoff 11:45).
+- **Management:** #72 exits at SPY ≤ 714.49 (raised under each new higher 5-min low), at 716.48, or at 3:30.
