@@ -11811,3 +11811,17 @@ Market data and analysis only, not investment advice.
      - Stop: midpoint 712.00 or the bar low, whichever is closer, − $0.10. Target 716.48 (measured move).
      - Counted if ≤ $100.
   2. **F put:** not armed. A break under 711.11 would still be over the rising VWAP (0DTE checklist item 1 fails).
+
+**11:12 check (replay 10:57–11:11).** **#72 F call opened (armed, replayed).**
+- **Trigger:** the 11:05–11:10 5-min bar closed **713.16**, over the squeeze high 712.90 (band ≤ 713.65).
+  - Volume 231k = **0.75×** the 10-bar average (306k). That passes the 0.7× bar because QQQ closed **660.15**, over 660.0, on the same bar.
+- **Score card:** F trigger ✓ · QQQ breaks the same way ✓ · over a rising VWAP (710.64) ✓ · higher highs and higher lows on 5-min ✓ (trend day) · news (chip/AI rally; Micron after the close) ✓ · volume only 0.75× (allowed minimum) ✗ → **grade B**.
+- **0DTE checklist:**
+  1. Direction ✓ (over a rising VWAP).
+  2. Candles ✓.
+  3. News ✓ (no event before the exit).
+  4. Risk ✓ ($73 ≤ $100; the week has $123 left).
+- **Contract:** SPY 12/17 **715C @ $0.73** (ask, from the 11:09 bar close $0.72; the 714C was $1.07, over the $100 cap). **Counted.**
+- **Stop:** SPY 712.31 (bar low 712.41, closer than the midpoint 712.00, − $0.10). **Target:** SPY 716.48 (measured move). Trail under each higher 5-min low.
+- **Since entry:** SPY low 712.92 (stop safe). 715C quote $0.81/$0.82 at 11:12 (≈ +$8 open).
+- **ARMED / management (to 11:27):** no new entries except via this list. #72 stops on a 5-min close ≤ 712.31 or a print through it. Take it at 716.48 or a stall at a strong level. The 3:30 time stop stands.
