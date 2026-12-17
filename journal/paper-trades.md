@@ -11724,8 +11724,27 @@ Market data and analysis only, not investment advice.
   - The put broke at 9:47; the retest came at 10:06 (entry 690.42, shadow). It was stopped at 691.70 at 10:10, ≈ −$58.
   - Both were shadows because the week's budget left ($123) is under the A2 floor ($125).
 - **Day:** a morning chop around a flat VWAP. The PDL 688.45 was defended 4 times; the low was 687.77 at 11:10 (a sweep and reclaim).
-  - Then it trended up after the cutoff: 11:40 breakout, 1:35–1:50 spike to 698.62. Close ≈ 697.2 (+$5.3 from the open, ≈ +$9.4 off the low).
+  - Then it trended up after the cutoff: 11:40 breakout, 1:35–1:50 spike to 698.62. Close 696.15 (official; +$4.25 from the open, +$8.4 off the low).
   - QQQ matched: 627.8 low → 641.9.
 - **Scoreboard:** 70 trades, 30W/39L/1 scratch, −$432.02. A2 counted 9 (0W/9L, −$592).
   - A2 break-and-retest: 1 counted (−$127), 3 shadows (+$86.5, −$25 swoop, −$58).
   - Week: −$127 counted, $123 left.
+
+## 2026-12-17 (Thu)
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH 698.62 / PDL 687.77, close 696.15 (corrects the 12/16 EOD estimate of ≈ 697.2).
+  - Pre-market 703.4: **gap up, $4.80 over the PDH**. Pre-market range 702.34–705.69.
+- **QQQ:** PDH 641.92 / PDL 627.83, close 638.94.
+  - Pre-market 648.5: **$6.54 over the PDH**. Pre-market range 647.91–651.89 (one 638.46 print looks bad and is ignored).
+- **Pivots:**
+  - SPY: P 694.18, R1 700.59, R2 705.03, S1 689.74, S2 683.33.
+  - QQQ: P 636.23, R1 644.63, R2 650.32, S1 630.54, S2 622.14.
+- **SMAs:** SPY 20-day 718.06, 50-day 744.09; QQQ 20-day 646.30, 50-day 681.33. Both are under their 50-day; QQQ's pre-market is just over its 20-day.
+- **Bias: bullish for the open.** A gap-and-go above the PDH is in play, led by a chip/AI rebound (Nasdaq 100 futures up ≈ 460 points). It is counter to the daily downtrend, so watch for a gap fade toward 698.62.
+- **Events:**
+  - 8:30: jobless claims, Philly Fed, housing starts (all before the open).
+  - Lutnick testimony today (time unconfirmed).
+  - Micron, Nike and Accenture report after the close.
+  - Nothing rules out the 9:45–11:45 window.
+- **A2:** mark the 9:30–9:45 candle high/low and its midpoint. Breaks and retests run 9:45–11:00. A2 is shadow-only this week (budget $123 < the $125 floor).
