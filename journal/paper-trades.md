@@ -11969,3 +11969,7 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42; the last list):**
   1. **B call:** a 5-min low ≤ VWAP (≈ 720.7) and a close back over it. Stop: the bar low − $0.05. Target 726.1 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
   2. No entries after 11:45.
+
+**11:42 check (replay 11:27–11:41; the last entry check).** Nothing fired.
+- **SPY:** grinding higher, 726.83, high 727.09, ≈ $6 over VWAP. No pullback to VWAP (the B line didn't trigger). No new entries after 11:45.
+- **Day:** **+$98** (#73 −$12, #74 +$110). Nothing open. Week **+$72**. Scoreboard: 73 trades, 32W/40L/1 scratch, −$233.02.
