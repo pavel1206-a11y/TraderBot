@@ -11961,3 +11961,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:27):**
   1. **B call:** a 5-min low ≤ VWAP (≈ 720.2) and a close back over it, QQQ over 669. Stop: the bar low − $0.05. Target 725.5 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
   2. **E call:** none until a new level. R2 728.79 is $3.3 away, and price is extended.
+
+**11:27 check (replay 11:12–11:26).** Nothing fired.
+- **SPY:** consolidating 724.45–726.12 (high 726.12 at 11:10). Now 725.81, $5.3 over VWAP 720.52. QQQ 673.7.
+- **B:** no pullback. **E:** no new level (R2 728.79).
+- **F:** the range since 11:05 is $1.67, but it can't reach 45 minutes before the 11:45 cutoff, so no F today.
+- **ARMED (to 11:42; the last list):**
+  1. **B call:** a 5-min low ≤ VWAP (≈ 720.7) and a close back over it. Stop: the bar low − $0.05. Target 726.1 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
+  2. No entries after 11:45.
