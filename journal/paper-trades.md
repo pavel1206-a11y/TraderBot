@@ -11930,3 +11930,13 @@ Market data and analysis only, not investment advice.
   - **Trail:** one 5-min bar behind, the prior completed 5-min low = SPY **719.56** (the 10:20 bar). The 10:25 bar's low (721.17) becomes the trail once it closes.
   - Out by 11:30.
 - **ARMED (to 10:42):** #74 runner on the trail. No new A2 entries (both directions used). **B call:** a 5-min low ≤ VWAP (≈ 718.3) and a close back over it, QQQ over 666.8. Stop: the bar low − $0.05. Target 723.97 R1 (R/R ≥ 1.5). Counted if ≤ $100 (the week is +$3.50 realized: −$26 − $12 + $41.50).
+
+**10:42 check: #74 CLOSED (runner trailed out). #74 total +$110.**
+- **Runner exit:** at 10:30 the trail moved to the 10:25 bar low **721.15**. The 10:31 bar fell to 720.91, through it. The 719C was ≈ $3.26 at that bar's open (SPY 721.46), so the exit at SPY 721.15 is est. **$3.02** (delta ≈ 0.72; bar low $2.91).
+  - Runner: half × ($3.02 − $1.65) = **+$68.50**.
+- **#74 total:** +$41.50 (half at $2.48) + $68.50 = **+$110** on $165 (+67%).
+- **After the exit:** SPY dipped to 720.29 at 10:34, then rebounded to 722.35. The runner would have been ≈ $3.79 now. The tight 1-bar trail cost ≈ $38 on the half.
+- **Day:** #73 −$12, #74 +$110 = **+$98**. Week **+$72**.
+- **Scoreboard:** **73 trades, 32W/40L/1 scratch, −$233.02.** A2 counted 11 (1W/10L, −$494). A2 break-and-retest: 2 counted (1W/1L, −$17).
+- **ARMED (to 10:57):** no new A2 (both directions used).
+  1. **B call:** a 5-min low ≤ VWAP (≈ 718.6, rising) and a close back over it, QQQ over 666.8. Stop: the bar low − $0.05. Target R1 723.97 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
