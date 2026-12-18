@@ -11929,4 +11929,4 @@ Market data and analysis only, not investment advice.
   - **Runner (half):** bid $3.29 / ask $3.31, ≈ +$82 open on the half.
   - **Trail:** one 5-min bar behind, the prior completed 5-min low = SPY **719.56** (the 10:20 bar). The 10:25 bar's low (721.17) becomes the trail once it closes.
   - Out by 11:30.
-- **ARMED (to 10:42):** #74 runner on the trail. No new A2 entries (both directions used). **B call:** a 5-min low ≤ VWAP (≈ 718.3) and a close back over it, QQQ over 666.8. Stop: the bar low − $0.05. Target 723.97 R1 (R/R ≥ 1.5). Counted if ≤ $100 (the week has $221 left after −$12 + $41.50 realized).
+- **ARMED (to 10:42):** #74 runner on the trail. No new A2 entries (both directions used). **B call:** a 5-min low ≤ VWAP (≈ 718.3) and a close back over it, QQQ over 666.8. Stop: the bar low − $0.05. Target 723.97 R1 (R/R ≥ 1.5). Counted if ≤ $100 (the week is +$3.50 realized: −$26 − $12 + $41.50).
