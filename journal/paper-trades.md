@@ -11940,3 +11940,12 @@ Market data and analysis only, not investment advice.
 - **Scoreboard:** **73 trades, 32W/40L/1 scratch, −$233.02.** A2 counted 11 (1W/10L, −$494). A2 break-and-retest: 2 counted (1W/1L, −$17).
 - **ARMED (to 10:57):** no new A2 (both directions used).
   1. **B call:** a 5-min low ≤ VWAP (≈ 718.6, rising) and a close back over it, QQQ over 666.8. Stop: the bar low − $0.05. Target R1 723.97 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
+
+**10:57 check (replay 10:42–10:56).** Nothing fired.
+- **SPY:** 723.94, a new high at 724.19, pressing R1 723.97. VWAP 719.41 (rising). QQQ 671.7, new highs, agrees.
+- **B:** no VWAP pullback (the lows stayed $1.3+ over VWAP). **F:** none (trending). **4H:** expansion up after the 9:30 two-sided start.
+- **ARMED (to 11:12):**
+  1. **E call:** a 5-min close > R1 723.97 and ≤ 724.27 (band $0.30), on volume ≥ 1.0× the 10-bar average (≈ 320k), QQQ over 672.1.
+     - Stop: the swing low 722.51 − $0.05 = 722.46. Target R2 728.79 (R/R ≈ 2.5).
+     - Counted if ≤ $100.
+  2. **B call:** a 5-min low ≤ VWAP (≈ 719.6) and a close back over it. Stop: the bar low − $0.05. Target 724.2 (R/R ≥ 1.5 or skip).
