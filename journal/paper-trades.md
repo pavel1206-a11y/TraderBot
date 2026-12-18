@@ -11973,3 +11973,11 @@ Market data and analysis only, not investment advice.
 **11:42 check (replay 11:27–11:41; the last entry check).** Nothing fired.
 - **SPY:** grinding higher, 726.83, high 727.09, ≈ $6 over VWAP. No pullback to VWAP (the B line didn't trigger). No new entries after 11:45.
 - **Day:** **+$98** (#73 −$12, #74 +$110). Nothing open. Week **+$72**. Scoreboard: 73 trades, 32W/40L/1 scratch, −$233.02.
+
+**EOD 12/18 (quad witching).** 2 counted trades: **#73 A2 swoop put −$12, #74 A2 break-and-retest call +$110.** Day **+$98**. No shadows.
+- **A2:** range 714.70–718.13 ($3.43; midpoint 716.415).
+  - The 9:45 bar poked 718.30 and closed back inside, a swoop → 717P @ $1.70, stopped 9:47 (−$12).
+  - Call break 9:46 (718.33), retest 9:55–9:56 (low 717.58, close 718.18) → 719C @ $1.65. Half at $2.48 (10:21); the runner trailed out at ≈ $3.02 (10:31). **+$110.** This is A2's first counted win.
+- **Day:** the gap-down open faded (pre-market 714.2, ex-dividend), then trended up all morning. High 728.45 (12:20); close ≈ 726.6. QQQ 663 → 673.
+- **Scoreboard:** **73 trades, 32W/40L/1 scratch, −$233.02.** A2 counted 11 (1W/10L, −$494). A2 break-and-retest: 2 counted (1W/1L, −$17), 3 shadows (+$3.5 net).
+- **Week (12/14–12/18):** 4 counted trades, 2W/2L, **+$72** (#71 −$127, #72 +$101, #73 −$12, #74 +$110). Shadows +$3.5.

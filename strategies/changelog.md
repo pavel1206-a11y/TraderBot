@@ -356,3 +356,30 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **A2 break with no retest, 2nd day running** (12/16 put: late retest that failed; 12/17 call: no retest, $0.11 short). On strong trend days the retest often never comes.
   - Joins the queued studies: a retest tolerance (for example, within $0.15 of the level) and a retest-time limit. **No change.**
 - **No playbook changes today.**
+
+## 2026-12-18 EOD observations and Friday weekly review (12/14–12/18)
+- **Counted trades this week:** 4, 2W/2L, **+$72**.
+  - #71 A2 break-and-retest call −$127 (12/14)
+  - #72 F call +$101 (12/17)
+  - #73 A2 swoop put −$12 (12/18)
+  - #74 A2 break-and-retest call +$110 (12/18)
+  - **Shadows:** 12/15 A2 break-and-retest put ≈ +$86.5; 12/16 swoop call ≈ −$25 and break-and-retest put ≈ −$58.
+- **A2 break-and-retest record after week 1:** 2 counted (1W/1L, −$17) + 3 shadows (1W/2L, +$3.5).
+  - The winners had clean retests with room to the next level (12/15, 12/18).
+  - The losers had a level in the way (12/14 PDH) or a late retest (12/16, 19 min after the break).
+  - One day (12/17) never retested.
+  - **No change:** 5 signals is far from the 20 needed.
+- **Recurring theme: trailing stops on prints are too tight.** #72 (12/17) and #74's runner (12/18) were both trailed out on 1-bar wicks, then price kept going: ≈ $60 and ≈ $38 left on the table.
+  - Study queued: trail on 5-min closes vs prints for F and the A2 runner, over the journal's signals. **No change** until replayed.
+- **E near-miss (12/18 10:55):** QQQ was $0.14 short of its confirmation line, and the close was out of the band. E's gates (ADX, QQQ, band) have now filtered 4 working legs in 6 sessions.
+  - It joins the queued E study. **No change.**
+- **Changelog entries this week:** none tuned by Claude.
+  - Owner changes from 12/11 took effect: A2 break-and-retest, SPY only, 11:45 cutoff.
+  - Change 8 (extended E/F band) is still under review; next verdict 12/23.
+- **Swoop stop note:** both swoops this week (12/16 call, 12/18 put) used the wick ± $0.10 stop, because the midpoint stop sits on the wrong side of a swoop entry.
+  - The playbook text says "midpoint"; **owner to confirm** the wick ± $0.10 stop for swoops.
+- **Graduation check:** 73 paper trades (≥ 10 ✓).
+  - A-grade results: still 1 trade (+$13.50, the flagged 10/6 arming error). Almost every trade is B-grade, so the A-grade test can't be judged.
+  - Overall: 32W/40L, −$233.02 (+$72 this week, the first green week since early December).
+  - **NOT PASSED.** Keep paper trading.
+- **No playbook changes today.**

@@ -572,3 +572,10 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 |---|---|---|---|---|
 | 9:45–10:10 | +$4.6 (708.28 → 712.86) | A2 call break at 9:46 (708.94); gap over the PDH and R2; QQQ new highs | A2 call | **No retest.** The nearest pullback was 708.83, $0.11 short of 708.72. B never tagged VWAP, and E was past the no-chase limit. |
 | 12:20–1:30 | +$3.05 (714.80 → 717.85) | A slow trend grind; volume under 1×; QQQ the same | none (after the cutoff) | After the 11:45 cutoff (owner rule). #72 had already been trailed out at 12:00. |
+
+### 2026-12-18
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 10:34–11:10 | +$5.8 (720.29 → 726.12) | Continuation after #74's runner was trailed out; QQQ new highs; above VWAP all morning | E call (R1 723.97) / B | E closed through R1 at 10:55, but QQQ was $0.14 short of its line and the close was out of the band. B never tagged VWAP. #74's runner left early on a 1-bar trail. |
+| 12:20–12:50 | −$3.4 (728.45 → 725.02) | Pullback from the high; quad-witching flows | none | After the 11:45 cutoff. |
