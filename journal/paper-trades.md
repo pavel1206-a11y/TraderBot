@@ -11861,6 +11861,28 @@ Market data and analysis only, not investment advice.
 **EOD 12/17.** 1 counted trade: **#72 F call +$101.** Day **+$101**. No shadows.
 - **A2:** range 704.86–708.72 ($3.86; midpoint 706.79). Call break at 9:46 (close 708.94). **No retest:** the nearest pullback was 708.83, $0.11 short. Price ran to 712.86 by 10:10. No trade.
 - **#72 F call:** squeeze 711.11–712.90 (10:15–11:05). Broke at 11:10 (713.16, 0.75× with QQQ over 660). 715C $0.73 → $1.74 on a 1-min wick through the 715.53 trail at 12:00. The target 716.48 printed at 12:05.
-- **Day:** a gap-and-go trend day. Open ≈ 704.9, close ≈ 716.6 (+$20.5 vs the 12/16 close 696.15), high 718.59 at 3:25. The gap never filled. QQQ 650 → 666.5.
+- **Day:** a gap-and-go trend day. Open 704.91, close **719.14** (official, a closing-print jump from ≈ 716.6; +$22.99 vs 696.15), high 719.24. The gap never filled. QQQ 650 → 666.5.
 - **Scoreboard:** **71 trades, 31W/39L/1 scratch, −$331.02.** A2 counted 9 (0W/9L, −$592). A2 break-and-retest: 1 counted (−$127), 3 shadows (+$86.5, −$25, −$58).
   - Week: **−$26** counted ($224 left).
+
+## 2026-12-18 (Fri), quad witching
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **719.24** / PDL **704.86**, close 719.14.
+  - **SPY is ex-dividend today:** the adjusted previous close is 716.80, so the raw levels are ≈ $2.34 higher than an adjusted chart.
+  - Pre-market 714.24: between the levels, $5.00 under the PDH ($2.56 under the adjusted close). Pre-market range 713.31–716.01.
+- **QQQ:** PDH **667.68** / PDL **650.19**, close 667.39.
+  - Pre-market 662.66: between, $5.02 under the PDH. Pre-market range 662.02–666.89.
+- **Pivots (raw):**
+  - SPY: P 714.41, R1 723.97, R2 728.79, S1 709.59, S2 700.03.
+  - QQQ: P 661.75, R1 673.32, R2 679.24, S1 655.83, S2 644.26.
+- **SMAs:**
+  - SPY: 20-day 717.51, 50-day 742.93. Pre-market is under the 20-day.
+  - QQQ: 20-day 646.70, 50-day 679.53.
+- **Bias: none to mildly bearish.** This is a giveback after the +$23 day: Micron fell on its guidance despite beating, and the BoJ hiked to 1.5%. Nasdaq futures −0.5–0.8%.
+  - Price sits right at the pivot (714.4), so the first 15 minutes will decide.
+- **Events:**
+  - **Quad witching:** expect volatile, pin-prone moves and heavy volume into the close.
+  - No US data before the open. Nothing rules out the 9:45–11:45 window, but chop risk is high: respect the chop filter.
+- **A2:** mark the 9:30–9:45 high, low and midpoint. Countable again: the week has $224 left, over the $125 floor (one A2 loss would still fit the weekly limit).
+- **Friday:** the weekly review and the graduation check come at the EOD.
