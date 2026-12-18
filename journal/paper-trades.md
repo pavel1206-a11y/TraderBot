@@ -11897,3 +11897,20 @@ Market data and analysis only, not investment advice.
   2. **A2 put:** a 1-min close under the range low (≈ 714.70), then a retest and a close back under → puts. Stop: midpoint + $0.10.
   3. **Swoop:** a poke past either edge that closes back inside → the other way (9:45–10:15).
 - **Quad witching:** expect chop. If the 9:45 range ends up over $3.50, note it against the pending range-cap idea.
+
+**9:57 check: two A2 signals (armed, replayed).**
+- **A2 range (9:30–9:45):** high **718.13** (9:44), low **714.70** ($3.43; midpoint 716.415). Call stop 716.32, put stop 716.52.
+- **#73 A2 swoop put (counted): −$12.**
+  - The 9:45 bar wicked to 718.30, over the high, and closed **718.08**, back inside (red). By the owner's swoop read, enter on that close.
+  - **717P @ $1.70** (ask, bar close $1.69). Stop at the wick + $0.10 = SPY 718.40, the swoop stop as on 12/16. The midpoint is below entry and can't serve as a put stop.
+  - The 9:46 bar closed 718.33 (over the high), and the 9:47 bar hit 718.71, stopping it.
+  - Exit ≈ **$1.58** (est. at SPY 718.40, the 9:47 open $1.62 − delta). **−$12.**
+- **#74 A2 call, break and retest (counted, open).**
+  - **Break:** the 9:46 1-min close 718.33 > 718.13. No close under 716.32 before the retest.
+  - **Retest:** the 9:55 bar low 718.02 touched the level (close 718.11, still under). The 9:56 bar wicked 717.58 and **closed 718.18, back over 718.13 → entry.**
+  - **719C @ $1.65** (ask; bar close $1.64). The 720C at $1.23 was under the $1.25 floor.
+  - **Score card:** A2 break-and-retest ✓ · QQQ broke its 9:45 high (666.77 → 669.15) ✓, but it has since faded to 666.3 ✗ · over VWAP ≈ 717.2 ✓ · higher lows since 9:34 ✓ · news mixed (Micron −, quad witching) ✗ → **grade B**.
+  - **Stop:** SPY 716.32. **Exits:** half at +50% ($2.48), trail the rest one 5-min bar, out by 11:30.
+  - **Risk note:** the day is −$12, so $163 of daily room is left vs the $165 premium (the full-premium-as-risk view overshoots by $2). The real stop is the SPY midpoint (≈ −$85 est.).
+  - **Now:** the 719C quote is $1.51/$1.52 (≈ −$14 open). SPY ≈ 717.9.
+- **ARMED (to 10:12):** #74 is managed per A2 (stop 716.32; half at $2.48). No other entries: one A2 per direction is used (call #74, put #73).
