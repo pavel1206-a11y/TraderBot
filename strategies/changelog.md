@@ -380,6 +380,6 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - The playbook text says "midpoint"; **owner to confirm** the wick ± $0.10 stop for swoops.
 - **Graduation check:** 73 paper trades (≥ 10 ✓).
   - A-grade results: still 1 trade (+$13.50, the flagged 10/6 arming error). Almost every trade is B-grade, so the A-grade test can't be judged.
-  - Overall: 32W/40L, −$233.02 (+$72 this week, the first green week since early December).
+  - Overall: 32W/40L, −$233.02 (+$72 this week; last week was −$150).
   - **NOT PASSED.** Keep paper trading.
 - **No playbook changes today.**
