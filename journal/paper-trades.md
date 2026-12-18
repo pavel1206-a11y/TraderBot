@@ -11922,3 +11922,11 @@ Market data and analysis only, not investment advice.
 - **F:** no 45-minute range yet. **4H:** the first 4H candle is two-sided.
 - **ARMED (to 10:27):** #74 is managed per A2 (stop 716.32; half at $2.48; trail after; out by 11:30). No new A2 (both directions used).
   - **B/E:** nothing armed. Chop around 718 under quad witching; QQQ diverging.
+
+**10:27 check (#74 managed). Half sold at +50%.**
+- **SPY:** broke out of the chop at 10:19 and ran to **721.64**. Now 721.41. QQQ confirms: 669.4, a new high over 669.15.
+- **#74 719C:** +50% = $2.48 printed in the 10:21 bar (high $2.60). **Half sold at $2.48 → +$41.50 on that half.**
+  - **Runner (half):** bid $3.29 / ask $3.31, ≈ +$82 open on the half.
+  - **Trail:** one 5-min bar behind, the prior completed 5-min low = SPY **719.56** (the 10:20 bar). The 10:25 bar's low (721.17) becomes the trail once it closes.
+  - Out by 11:30.
+- **ARMED (to 10:42):** #74 runner on the trail. No new A2 entries (both directions used). **B call:** a 5-min low ≤ VWAP (≈ 718.3) and a close back over it, QQQ over 666.8. Stop: the bar low − $0.05. Target 723.97 R1 (R/R ≥ 1.5). Counted if ≤ $100 (the week has $221 left after −$12 + $41.50 realized).
