@@ -11886,3 +11886,14 @@ Market data and analysis only, not investment advice.
   - No US data before the open. Nothing rules out the 9:45–11:45 window, but chop risk is high: respect the chop filter.
 - **A2:** mark the 9:30–9:45 high, low and midpoint. Countable again: the week has $224 left, over the $125 floor (one A2 loss would still fit the weekly limit).
 - **Friday:** the weekly review and the graduation check come at the EOD.
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 714.70–717.68 (≈ $2.98; midpoint ≈ 716.19). Last 716.90.
+  - It opened 716.94, over the pre-market (714.2). It dropped to 714.70 at 9:34 (just over the pivot 714.41), then bounced back to the middle. Two-sided: no direction yet.
+- **QQQ:** 663.34–666.77, last 666.4 (the upper half of its range).
+- **Levels:** SPY PDH 719.24 / PDL 704.86. QQQ PDH 667.68 / PDL 650.19.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; **A2 counts today**, budget $224 ≥ $125):
+  1. **A2 call:** a 1-min close over the range high (≈ 717.68), then a retest of it and a 1-min close back over → calls $1.25–1.75. Stop: midpoint − $0.10.
+  2. **A2 put:** a 1-min close under the range low (≈ 714.70), then a retest and a close back under → puts. Stop: midpoint + $0.10.
+  3. **Swoop:** a poke past either edge that closes back inside → the other way (9:45–10:15).
+- **Quad witching:** expect chop. If the 9:45 range ends up over $3.50, note it against the pending range-cap idea.
