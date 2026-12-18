@@ -11949,3 +11949,15 @@ Market data and analysis only, not investment advice.
      - Stop: the swing low 722.51 − $0.05 = 722.46. Target R2 728.79 (R/R ≈ 2.5).
      - Counted if ≤ $100.
   2. **B call:** a 5-min low ≤ VWAP (≈ 719.6) and a close back over it. Stop: the bar low − $0.05. Target 724.2 (R/R ≥ 1.5 or skip).
+
+**11:12 check (replay 10:57–11:11).** Nothing fired.
+- **E call:** the 10:55 bar closed **724.60**, over R1 723.97, but:
+  - It was $0.63 past R1, outside the $0.30 band.
+  - Volume was ≈ 1.0× (316k vs ≈ 315k).
+  - **QQQ closed 671.96, not over 672.1.**
+  - The QQQ condition failed, so no fill.
+- **SPY:** 725.44, a new high at 725.55, $5.4 over VWAP 720.01. QQQ 673.1, new highs.
+- **B:** no pullback. **F:** none. **4H:** expansion up.
+- **ARMED (to 11:27):**
+  1. **B call:** a 5-min low ≤ VWAP (≈ 720.2) and a close back over it, QQQ over 669. Stop: the bar low − $0.05. Target 725.5 (R/R ≥ 1.5 or skip). Counted if ≤ $100.
+  2. **E call:** none until a new level. R2 728.79 is $3.3 away, and price is extended.
