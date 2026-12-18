@@ -11914,3 +11914,11 @@ Market data and analysis only, not investment advice.
   - **Risk note:** the day is −$12, so $163 of daily room is left vs the $165 premium (the full-premium-as-risk view overshoots by $2). The real stop is the SPY midpoint (≈ −$85 est.).
   - **Now:** the 719C quote is $1.51/$1.52 (≈ −$14 open). SPY ≈ 717.9.
 - **ARMED (to 10:12):** #74 is managed per A2 (stop 716.32; half at $2.48). No other entries: one A2 per direction is used (call #74, put #73).
+
+**10:12 check (#74 managed).** #74 is open.
+- **SPY:** chopping 717.19–719.08 around the range high 718.13. Now 718.81. QQQ 665.3, weaker (under its 9:45 high 666.77; a warning).
+- **#74 719C:** high $2.07 (10:00), low $1.22 (10:06). Now bid $1.86 / ask $1.87, **≈ +$21 open**.
+  - The +50% target ($2.48) has not printed. The stop stays at SPY **716.32** (the low since entry is 717.19).
+- **F:** no 45-minute range yet. **4H:** the first 4H candle is two-sided.
+- **ARMED (to 10:27):** #74 is managed per A2 (stop 716.32; half at $2.48; trail after; out by 11:30). No new A2 (both directions used).
+  - **B/E:** nothing armed. Chop around 718 under quad witching; QQQ diverging.
