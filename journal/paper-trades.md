@@ -11981,3 +11981,28 @@ Market data and analysis only, not investment advice.
 - **Day:** the gap-down open faded (pre-market 714.2, ex-dividend), then trended up all morning. High 728.45 (12:20); close ≈ 726.6. QQQ 663 → 673.
 - **Scoreboard:** **73 trades, 32W/40L/1 scratch, −$233.02.** A2 counted 11 (1W/10L, −$494). A2 break-and-retest: 2 counted (1W/1L, −$17), 3 shadows (+$3.5 net).
 - **Week (12/14–12/18):** 4 counted trades, 2W/2L, **+$72** (#71 −$127, #72 +$101, #73 −$12, #74 +$110). Shadows +$3.5.
+
+## 2026-12-21 (Mon), Christmas week (Dec 24 half day, Dec 25 closed)
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **728.45** / PDL **714.69**, close 727.39.
+  - Pre-market 731.28: **over the PDH by $2.83**, just under R1 732.33. Pre-market range 729.76–731.75.
+- **QQQ:** PDH **678.00** / PDL **663.33**, close 677.90.
+  - **QQQ is ex-dividend today:** the adjusted close is 676.72.
+  - Pre-market 679.31: over the PDH by $1.31. Pre-market range 677.39–681.88. It is sitting right on its 50-day SMA (678.13).
+- **Pivots:**
+  - SPY: P 723.51, R1 732.33, R2 737.27, S1 718.57, S2 709.75.
+  - QQQ: P 673.08, R1 682.83, R2 687.75, S1 668.16, S2 658.41.
+- **SMAs:**
+  - SPY: 20-day 718.09, 50-day 742.00 (under the 50-day).
+  - QQQ: 20-day 648.34, 50-day 678.13 (testing it).
+- **Bias: mildly bullish.** The 3-day rally carries over; pre-market is over the PDH and near R1.
+  - **Seasonal:** this Monday was up 12 of 19 years (median +0.24%), but the gains mostly come in the gap and the intraday range is small.
+  - **Risk:** R1 732.33 is right overhead, so watch for a gap fade back to the 728.45 PDH.
+- **Events:**
+  - Today: no major US data found.
+  - PCE and Q3 GDP Wed 12/23 (per a preview calendar; unconfirmed).
+  - Dec 24 half day; Dec 25 closed. Holiday volume will be thin.
+- **A2:** mark the 9:30–9:45 high, low and midpoint. Countable: a new week, so the $250 budget resets.
+  - If the range forms under R1 732.33, that is the "level in the way" risk (12/14).
+- **Targets (from the weekend read):** upside 732.33 (R1) / 737.27 (R2); a fade below 723.51 targets 718.57.
