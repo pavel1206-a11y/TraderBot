@@ -12081,3 +12081,8 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42; the last list):**
   1. **E put:** a 5-min close < PDH 728.45 and ≥ 728.15 on volume ≥ 1.0×, QQQ < 674. Stop: the swing high 731.11 + $0.05 = 731.16. Target the pivot 723.51 (R/R ≈ 1.7). Counted only if ≤ $77 (daily room).
   2. No entries after 11:45.
+
+**11:42 check (replay 11:27–11:41; the last entry check).** Nothing fired.
+- **SPY:** flat at 730.0–730.9, now 730.45. No close near the PDH 728.45, so no E put. QQQ 674.7.
+- **Day:** **−$98** (#75). Nothing open. No new entries after 11:45.
+- **Scoreboard:** 74 trades, 32W/41L/1 scratch, −$331.02. Week −$98 ($152 left).
