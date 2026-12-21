@@ -12016,3 +12016,12 @@ Market data and analysis only, not investment advice.
      - The PDH 728.45 sits ≈ $1.8 below: a level in the way, so note R/R.
   2. **A2 call:** a 1-min close over the range high (≈ 733.45), then a retest and a close back over → calls. Stop: midpoint − $0.10.
   3. **Swoop:** a poke past either edge that closes back inside → the other way (9:45–10:15; stop the wick ± $0.10).
+
+**9:57 check.** No trade yet. The A2 put broke at 9:56; waiting for the retest.
+- **A2 range (9:30–9:45):** high **733.45**, low **729.84** ($3.61, over the ~$3.50 cap idea pending with the owner). Midpoint 731.64, so the put stop is 731.74 and the call stop 731.54.
+- **9:45–9:55:** a tight drift, 729.88–730.90, with closes 730.03–730.65. No swoop: the 9:55 low equalled 729.84 without poking past it.
+- **Put break:** the 9:56 1-min close **729.44** < 729.84. QQQ confirms: 674.0, well under its PDH and 50-day.
+- **Caution:** the PDH 728.45 is only $1.0 under the break. That is the same "level in the way" as the 12/14 loss (filter queued, not adopted).
+- **ARMED (to 10:12):**
+  1. **A2 put retest:** a 1-min high ≥ 729.84 and a 1-min close < 729.84, before 11:00 and before any 1-min close > 731.74. Puts $1.25–1.75 at the ask. Stop SPY 731.74. Half at +50%, trail 1 bar, out by 11:30. Counted (week budget $250).
+  2. **E put:** a 5-min close < PDH 728.45 (band ≤ $0.30 → ≥ 728.15) on volume ≥ 1.0×, QQQ < 673.8. Stop: the latest swing high + $0.05. Target the pivot 723.51 (R/R ≥ 1.5). Counted if ≤ $100.
