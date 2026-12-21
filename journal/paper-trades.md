@@ -12074,3 +12074,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:27):**
   1. **F call** (from 11:32, if the range holds): a 5-min close > 733.10 and ≤ 733.85 on volume ≥ 1.0× (or ≥ 0.7× with QQQ > 677.4). Stop: the midpoint 732.34 or the bar low, whichever is closer, − $0.10. Target 736.14. Counted only if ≤ $77 (daily room).
   2. **F put:** mirror under 731.58, but only if under VWAP. Same caps.
+
+**11:27 check (replay 11:12–11:26).** Nothing fired.
+- **F:** the range 731.58–733.10 broke **down** at the 11:15 bar (close 730.83), before it had 45 minutes (it needed until ≈ 11:32). Not a qualified squeeze, so no F.
+- **SPY:** 730.54. The 11:20 bar ran 646k volume (≈ 4× average) with a small range (730.44–731.11), likely holiday/rebalance flow. Under VWAP (≈ 731.3). QQQ ≈ 675.8.
+- **ARMED (to 11:42; the last list):**
+  1. **E put:** a 5-min close < PDH 728.45 and ≥ 728.15 on volume ≥ 1.0×, QQQ < 674. Stop: the swing high 731.11 + $0.05 = 731.16. Target the pivot 723.51 (R/R ≈ 1.7). Counted only if ≤ $77 (daily room).
+  2. No entries after 11:45.
