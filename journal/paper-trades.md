@@ -12025,3 +12025,16 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:12):**
   1. **A2 put retest:** a 1-min high ≥ 729.84 and a 1-min close < 729.84, before 11:00 and before any 1-min close > 731.74. Puts $1.25–1.75 at the ask. Stop SPY 731.74. Half at +50%, trail 1 bar, out by 11:30. Counted (week budget $250).
   2. **E put:** a 5-min close < PDH 728.45 (band ≤ $0.30 → ≥ 728.15) on volume ≥ 1.0×, QQQ < 673.8. Stop: the latest swing high + $0.05. Target the pivot 723.51 (R/R ≥ 1.5). Counted if ≤ $100.
+
+**10:12 check: #75 A2 put opened (armed, replayed).**
+- **Retest:** the 9:59 1-min bar's high 729.93 ≥ 729.84 and its close **729.60** < 729.84 → entry at the 9:59 close. There was no close > 731.74 before it.
+- **Score card:** A2 break-and-retest ✓ · QQQ under its PDH and 50-day ✓ · under VWAP (≈ 730.8) ✓ · lower highs since 9:32 ✓ · news neutral (holiday week) ✓ · PDH 728.45 only $1.15 below (a level in the way) ✗ → **grade B**. Counted (week budget $250).
+- **Contract:** SPY 12/21 **729P @ $1.37** (ask; bar close $1.36). The 730P at $1.81 was over the $1.75 cap.
+- **Plan:** stop SPY **731.74**. Half at +50% = **$2.06**, then trail 1 bar. Out by 11:30.
+- **Since entry:**
+  - SPY range 728.71–730.37 (stop safe). It chops at the PDH: lows 728.71–728.86 held just over 728.45.
+  - 729P high $1.69 (10:03); +50% not reached.
+  - Now bid $1.16 / ask $1.17 → **≈ −$21 open.**
+- **ARMED / management (to 10:27):**
+  1. #75: stop SPY 731.74. Half at $2.06. Out by 11:30.
+  2. **E put** (still armed): a 5-min close < PDH 728.45 and ≥ 728.15 on volume ≥ 1.0×, QQQ < 673. With #75 open, total open risk stays ≤ $200: only ≤ $63 more premium would be allowed, so it is logged as a shadow if it fires.
