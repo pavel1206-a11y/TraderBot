@@ -12046,3 +12046,11 @@ Market data and analysis only, not investment advice.
 - **ARMED / management (to 10:42):**
   1. #75: stop SPY 731.74. Half at $2.06. Out by 11:30.
   2. E put: unchanged (shadow if it fires, open-risk cap).
+
+**10:42 check (#75 managed).** #75 is open, deeper red.
+- **SPY:** grinding up to 731.52 (high), $0.22 under the 731.74 stop. Now 730.89. QQQ 675.2.
+- **#75 729P:** bid $0.45 / ask $0.46 → **≈ −$92 open.** Theta and the bounce.
+- **No new setups:** the PDH held; no E close under it. The A2 call side would need a close over 733.45.
+- **ARMED / management (to 10:57):**
+  1. #75: stop SPY 731.74. Out by 11:30 (the A2 time stop) if not stopped.
+  2. A2 call (still valid to 11:00): a 1-min close > 733.45, then a retest and a close back over. Stop 731.54. Counted only if the daily loss so far + premium ≤ $175.
