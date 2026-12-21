@@ -12054,3 +12054,16 @@ Market data and analysis only, not investment advice.
 - **ARMED / management (to 10:57):**
   1. #75: stop SPY 731.74. Out by 11:30 (the A2 time stop) if not stopped.
   2. A2 call (still valid to 11:00): a 1-min close > 733.45, then a retest and a close back over. Stop 731.54. Counted only if the daily loss so far + premium ≤ $175.
+
+**10:57 check: #75 CLOSED, stopped. −$98.**
+- **Exit:** the 10:44 1-min bar hit **731.78**, through the 731.74 stop. The 729P traded $0.38–0.49 in that bar; exit est. **$0.39** at the stop.
+  - **#75: 729P $1.37 → $0.39 = −$98.**
+- **Lesson:** the PDH 728.45 sat $1.15 under the entry and held 4×. This is the **2nd break-and-retest loss with a level in the way** (12/14 PDH ahead of a call, 12/21 PDH ahead of a put).
+  - It strengthens the queued filter (skip when the entry is within ~$1.25 of an untested PDH/PDL beyond the break). That is a playbook change and needs the replay evidence first.
+- **SPY:** 732.85, back over R1 732.33 and inside the opening range. QQQ 677.0, still under its PDH 678.
+- **Day:** **−$98**. Week −$98 ($152 left). Daily room left $77 is under the $125 A2 floor, so further A2 signals today are **shadow only**.
+- **Scoreboard:** **74 trades, 32W/41L/1 scratch, −$331.02.** A2 counted 12 (1W/11L, −$592). A2 break-and-retest: 3 counted (1W/2L, −$115).
+- **E call check:** closes over R1 since 10:47, but QQQ is under its PDH and volume is < 1.0×. No E.
+- **ARMED (to 11:12):**
+  1. **A2 call (shadow):** a 1-min close > 733.45, then a retest and a close back over, by 11:00. Stop 731.54.
+  2. **E call:** a 5-min close > 733.45 (OR high) and ≤ 733.75 on volume ≥ 1.0×, with QQQ > 678. Stop: the swing low − $0.05. Target R2 737.27 (R/R ≥ 1.5). Counted if ≤ $77 (daily room).
