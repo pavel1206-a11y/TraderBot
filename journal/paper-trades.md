@@ -12006,3 +12006,13 @@ Market data and analysis only, not investment advice.
 - **A2:** mark the 9:30–9:45 high, low and midpoint. Countable: a new week, so the $250 budget resets.
   - If the range forms under R1 732.33, that is the "level in the way" risk (12/14).
 - **Targets (from the weekend read):** upside 732.33 (R1) / 737.27 (R2); a fade below 723.51 targets 718.57.
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 730.29–733.45 (≈ $3.16; midpoint ≈ 731.87). Last 730.29, **at the low**.
+  - It opened 731.34 and popped over R1 (732.33) to 733.45 at 9:32, then faded below the open: **an R1 rejection**. It is still over the PDH 728.45.
+- **QQQ:** faded harder, 681.60 → 676.58, now **under its PDH 678.00** and its 50-day (678.13). A warning against calls.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 counts, the week budget is $250):
+  1. **A2 put:** a 1-min close under the range low (≈ 730.29), then a retest and a close back under → puts $1.25–1.75. Stop: midpoint + $0.10.
+     - The PDH 728.45 sits ≈ $1.8 below: a level in the way, so note R/R.
+  2. **A2 call:** a 1-min close over the range high (≈ 733.45), then a retest and a close back over → calls. Stop: midpoint − $0.10.
+  3. **Swoop:** a poke past either edge that closes back inside → the other way (9:45–10:15; stop the wick ± $0.10).
