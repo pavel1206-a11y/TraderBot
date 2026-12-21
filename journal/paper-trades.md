@@ -12038,3 +12038,11 @@ Market data and analysis only, not investment advice.
 - **ARMED / management (to 10:27):**
   1. #75: stop SPY 731.74. Half at $2.06. Out by 11:30.
   2. **E put** (still armed): a 5-min close < PDH 728.45 and ≥ 728.15 on volume ≥ 1.0×, QQQ < 673. With #75 open, total open risk stays ≤ $200: only ≤ $63 more premium would be allowed, so it is logged as a shadow if it fires.
+
+**10:27 check (#75 managed).** #75 is open and losing.
+- **SPY:** bounced off the PDH zone back into 729.5–731.1, now 730.54. The stop 731.74 was not touched (high 731.10). QQQ 674.5, still under its PDH.
+- **#75 729P:** bid $0.77 / ask $0.78 → **≈ −$60 open.** Time decay plus the bounce; the PDH held 4× (728.71–728.86 lows).
+- **E put:** did not fire (no 5-min close under 728.45).
+- **ARMED / management (to 10:42):**
+  1. #75: stop SPY 731.74. Half at $2.06. Out by 11:30.
+  2. E put: unchanged (shadow if it fires, open-risk cap).
