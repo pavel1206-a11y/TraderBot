@@ -383,3 +383,12 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - Overall: 32W/40L, −$233.02 (+$72 this week; last week was −$150).
   - **NOT PASSED.** Keep paper trading.
 - **No playbook changes today.**
+
+## 2026-12-21 EOD observations
+- **A2 break-and-retest #75 −$98:** the put entry was $1.15 above an untested PDH, which held 4× and reversed the trade.
+  - This is the **2nd counted loss with a PDH/PDL in the way** (12/14 call under the PDH, 12/21 put over the PDH).
+  - Winners so far (12/15 shadow, 12/18 #74) had ≥ $2.5 of room to the next level.
+  - The proposed filter (skip when the entry is within ~$1.25 of an untested PDH/PDL beyond the break) is now 2-for-2 on losers and 0 winners filtered (n = 6). **Still below 20 signals: no change**, but it moves to the front of the replay queue.
+- **Range width:** $3.61, over the ~$3.50 cap idea (owner decision pending). Wide ranges put the midpoint stop far from entry, which makes the loss at the stop larger.
+- **PDH/PDL defense:** a 3rd day of a level holding repeatedly and then reversing (12/16 PDL, 12/21 PDH). Sweep-and-reclaim stays queued.
+- **No playbook changes today.**

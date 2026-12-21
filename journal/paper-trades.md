@@ -12086,3 +12086,11 @@ Market data and analysis only, not investment advice.
 - **SPY:** flat at 730.0–730.9, now 730.45. No close near the PDH 728.45, so no E put. QQQ 674.7.
 - **Day:** **−$98** (#75). Nothing open. No new entries after 11:45.
 - **Scoreboard:** 74 trades, 32W/41L/1 scratch, −$331.02. Week −$98 ($152 left).
+
+**EOD 12/21 (Christmas-week Monday).** 1 counted trade: **#75 A2 put −$98.** Day **−$98**. No shadows.
+- **A2:** range 729.84–733.45 ($3.61; midpoint 731.64). Put break 9:56 (729.44), retest 9:59 (729.60) → 729P @ $1.37.
+  - The PDH 728.45 held 4× underneath. SPY reversed to 731.78 at 10:44, stopping it at ≈ $0.39. **−$98.**
+- **Day:** the gap-up open (731.3) tagged R1 (733.45 high vs R1 732.33, the weekend target) and faded to 728.35 (12:10). It held the PDH zone and closed ≈ 731.1.
+  - That is ≈ +0.5% vs Friday's 727.39, in line with the seasonal read. Narrow $5.1 range, holiday tape.
+- **Scoreboard:** **74 trades, 32W/41L/1 scratch, −$331.02.** A2 counted 12 (1W/11L, −$592). A2 break-and-retest: 3 counted (1W/2L, −$115), 3 shadows (+$3.5).
+  - Week: **−$98** ($152 left).

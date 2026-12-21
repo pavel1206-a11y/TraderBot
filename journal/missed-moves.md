@@ -579,3 +579,10 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 |---|---|---|---|---|
 | 10:34–11:10 | +$5.8 (720.29 → 726.12) | Continuation after #74's runner was trailed out; QQQ new highs; above VWAP all morning | E call (R1 723.97) / B | E closed through R1 at 10:55, but QQQ was $0.14 short of its line and the close was out of the band. B never tagged VWAP. #74's runner left early on a 1-bar trail. |
 | 12:20–12:50 | −$3.4 (728.45 → 725.02) | Pullback from the high; quad-witching flows | none | After the 11:45 cutoff. |
+
+### 2026-12-21
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 10:15–10:56 | +$4.4 (728.71 → 733.10) | PDH 728.45 held 4×, then a grind back over VWAP; QQQ lagged (under its PDH) | sweep-and-reclaim (not in playbook) / E call over R1 | We were short (#75) into it. E closed over R1 at 10:47, but QQQ was under its PDH (no confirmation) and volume < 1.0×. There is still no PDH-defense setup. |
+| 11:00–12:10 | −$4.75 (733.10 → 728.35) | Failure under the OR high 733.45; the squeeze range broke down at 11:15 before qualifying; 4× volume bar at 11:20 | F put | The range had only ~30 min, not the 45 F needs. The rest was after the 11:45 cutoff. |
