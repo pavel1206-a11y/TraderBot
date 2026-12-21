@@ -12067,3 +12067,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:12):**
   1. **A2 call (shadow):** a 1-min close > 733.45, then a retest and a close back over, by 11:00. Stop 731.54.
   2. **E call:** a 5-min close > 733.45 (OR high) and ≤ 733.75 on volume ≥ 1.0×, with QQQ > 678. Stop: the swing low − $0.05. Target R2 737.27 (R/R ≥ 1.5). Counted if ≤ $77 (daily room).
+
+**11:12 check (replay 10:57–11:11).** Nothing fired.
+- **SPY:** a tight 732.00–733.10, under the OR high 733.45. No A2 call break by 11:00, so the window closed. No E. Now 732.25. QQQ 676.4 (under its PDH).
+- **F:** the range since 10:47 is 731.58–733.10 ($1.52). It qualifies at 45 minutes from ≈ 11:32.
+- **ARMED (to 11:27):**
+  1. **F call** (from 11:32, if the range holds): a 5-min close > 733.10 and ≤ 733.85 on volume ≥ 1.0× (or ≥ 0.7× with QQQ > 677.4). Stop: the midpoint 732.34 or the bar low, whichever is closer, − $0.10. Target 736.14. Counted only if ≤ $77 (daily room).
+  2. **F put:** mirror under 731.58, but only if under VWAP. Same caps.
