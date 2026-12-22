@@ -12183,3 +12183,11 @@ Market data and analysis only, not investment advice.
 - **SPY:** 726.95, drifting under VWAP (≈ 727.4). QQQ 666.2, near its lows.
 - **E put:** the next level is S2 726.00 / today's low 725.87. A close under it targets nothing within R/R 1.5 (no level until ≈ 723), so it is not armed.
 - **ARMED (to 11:27):** none. B put only if a 5-min high ≥ VWAP (≈ 727.4) and a close back under it with VWAP sloping down. The chop filter is likely to apply.
+
+**11:27 check (replay 11:12–11:26).** No trade. An E put pattern printed but failed the R/R gate.
+- **SPY:** broke to a new day low. The 11:20 bar closed **725.80**, under S2 726.00 and the 10:08 low 725.87, inside the $0.30 band.
+  - Volume 179k ≈ **1.5×** the 10-bar average (121k). QQQ broke its own low (664.50).
+- **Skipped (R/R):** stop at the swing high 727.58 + $0.05 = 727.63 (risk $1.83). There is no level below within R/R 1.5 (it would need ≤ 723.05). Not armed and not taken, per the playbook gate.
+- **ARMED (to 11:42; the last list):**
+  1. **B put:** a 5-min high ≥ VWAP (≈ 727.2) and a close back under it, VWAP sloping down, QQQ < 666. Stop: the bar high + $0.05. Target 725.72 (R/R ≥ 1.5 or skip). Counted if ≤ $88.
+  2. No entries after 11:45.
