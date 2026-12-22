@@ -12191,3 +12191,8 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 11:42; the last list):**
   1. **B put:** a 5-min high ≥ VWAP (≈ 727.2) and a close back under it, VWAP sloping down, QQQ < 666. Stop: the bar high + $0.05. Target 725.72 (R/R ≥ 1.5 or skip). Counted if ≤ $88.
   2. No entries after 11:45.
+
+**11:42 check (replay 11:27–11:41; the last entry check).** Nothing fired.
+- **SPY:** bounced from the 725.72 low to 726.72; still under VWAP (≈ 727.2). No VWAP tag, so no B put. QQQ 666.0.
+- **Day:** **−$64** (#76). Nothing open. No new entries after 11:45.
+- **Scoreboard:** 75 trades, 32W/42L/1 scratch, −$395.02. Week −$162 ($88 left; A2 shadow-only).
