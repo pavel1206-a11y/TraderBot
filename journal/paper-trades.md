@@ -12125,3 +12125,13 @@ Market data and analysis only, not investment advice.
   2. **A2 call:** a 1-min close over the range high (≈ 728.95, also back over the PDL), then a retest and a close back over → calls. Stop: midpoint − $0.10.
   3. **Swoop:** a poke past either edge that closes back inside → the other way (9:45–10:15; stop the wick ± $0.10).
 - **Consumer Confidence at 10:00:** expect a spike; one-sided breaks right at 10:00 are suspect.
+
+**9:57 check.** No trade. The A2 put broke at 9:54; the 9:56 retest closed back inside, so no entry yet.
+- **A2 range (9:30–9:45):** high **728.95**, low **727.035** ($1.92, narrow; midpoint 727.99). Put stop 728.09, call stop 727.89.
+- **Put break:** the 9:54 1-min close **726.83** < 727.035 (low 726.56 at 9:55). QQQ confirms: a new low at 666.00.
+- **Retest:** the 9:56 bar wicked to 727.42 but **closed 727.42, back inside the range**, not back under the level. So no entry.
+  - The break stays valid until a 1-min close > 728.09 (the midpoint stop).
+- **Caution:** S2 726.00 sits only ≈ $1 below, and Consumer Confidence lands at 10:00.
+- **ARMED (to 10:12):**
+  1. **A2 put retest:** a 1-min high ≥ 727.035 and a 1-min close < 727.035, before 11:00 and before any 1-min close > 728.09. Puts $1.25–1.75. Stop SPY 728.09. Half at +50%, trail 1 bar, out by 11:30. Counted (the week has $152).
+  2. **A2 call:** a 1-min close > 728.95 (back over the PDL 728.35 too), then a retest and a close back over. Stop 727.89.
