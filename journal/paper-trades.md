@@ -12094,3 +12094,23 @@ Market data and analysis only, not investment advice.
   - That is ≈ +0.5% vs Friday's 727.39, in line with the seasonal read. Narrow $5.1 range, holiday tape.
 - **Scoreboard:** **74 trades, 32W/41L/1 scratch, −$331.02.** A2 counted 12 (1W/11L, −$592). A2 break-and-retest: 3 counted (1W/2L, −$115), 3 shadows (+$3.5).
   - Week: **−$98** ($152 left).
+
+## 2026-12-22 (Tue)
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **733.45** / PDL **728.35**, close 731.48.
+  - Pre-market 728.16: **under the PDL by $0.19**. Pre-market range 726.80–730.27.
+- **QQQ:** PDH **681.60** / PDL **672.93**, close 677.99.
+  - Pre-market 668.85: **under the PDL by $4.08** and under its 50-day (676.67). Pre-market range 666.68–672.30.
+- **Pivots:**
+  - SPY: P 731.09, R1 733.83, R2 736.19, S1 728.74, S2 726.00.
+  - QQQ: P 677.51, R1 682.09, R2 686.18, S1 673.42, S2 668.84.
+- **SMAs:**
+  - SPY: 20-day 720.17, 50-day 741.06.
+  - QQQ: 20-day 651.82, 50-day 676.67 (lost).
+- **Bias: bearish.** Chip selloff after Congress cleared AI-chip export curbs (Nvidia ≈ −4% pre-market); Nasdaq futures −1 to −1.2%. The 10-year yield is reported at ≈ 5.0%. QQQ leads down; SPY is weaker but holding near its PDL.
+  - **Watch:** a PDL sweep-and-reclaim (728.35) vs a breakdown toward S2 726.00.
+- **Events:**
+  - **Consumer Confidence at 10:00** (inside the window; a volatility spike is possible, so treat the 9:55–10:05 bars with care).
+  - PCE/GDP reported for Wed 12/23 (unconfirmed). Dec 24 half day.
+- **A2:** mark the 9:30–9:45 high, low and midpoint. The week has $152 left: A2 still counts ($152 ≥ $125), but one more A2 loss would make the rest of the week shadow-only.
