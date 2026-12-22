@@ -12169,3 +12169,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:57):**
   1. **A2 call (shadow):** a 1-min close > 728.95 + retest, by 11:00. Stop 727.89.
   2. **E call:** as before (a 5-min close > 728.95 ≤ 729.25, volume ≥ 1.0×, QQQ > 670.27). Counted if ≤ $88.
+
+**10:57 check (replay 10:42–10:56).** Nothing fired.
+- **SPY:** 727.36–728.23, now ≈ 727.5. No close over 728.95. The A2 window closes at 11:00. QQQ 667.1.
+- **F:** the range since 10:16 is 727.25–728.79 ($1.54). It qualifies at 45 minutes from 11:01.
+- **ARMED (11:01–11:12):**
+  1. **F put:** a 5-min close < 727.25 and ≥ 726.50 on volume ≥ 1.0× (or ≥ 0.7× with QQQ < 666.8), under VWAP. Stop: the midpoint 728.02 or the bar high, whichever is closer, + $0.10. Target 724.17. Counted if ≤ $88.
+  2. **F call:** a 5-min close > 728.79 and ≤ 729.54 on volume ≥ 1.0× (or ≥ 0.7× with QQQ > 669.8). Stop: the midpoint or the bar low, whichever is closer, − $0.10. Target 731.87. Counted if ≤ $88.
