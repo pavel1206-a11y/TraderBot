@@ -12161,3 +12161,11 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:42):**
   1. **A2 call (shadow):** a 1-min close > 728.95, then a retest and a close back over, by 11:00. Stop 727.89.
   2. **E call:** a 5-min close > 728.95 and ≤ 729.25 on volume ≥ 1.0×, QQQ > 670.27 (its OR high). Stop: the swing low − $0.05. Target the pivot 731.09 (R/R ≥ 1.5 or skip). Counted only if ≤ $88 (week budget).
+
+**10:42 check (replay 10:27–10:41).** Nothing fired.
+- **SPY:** chopping inside the OR, 727.25–728.79, now 727.89. No close over 728.95, so no A2 call (shadow) and no E. QQQ 667.7, faded again.
+- **Chop filter:** crosses of VWAP (≈ 727.5) and the PDL 728.35 both ways since 10:15. No B.
+- **F:** none yet (the range since 10:16 is 727.25–728.79, 26 minutes).
+- **ARMED (to 10:57):**
+  1. **A2 call (shadow):** a 1-min close > 728.95 + retest, by 11:00. Stop 727.89.
+  2. **E call:** as before (a 5-min close > 728.95 ≤ 729.25, volume ≥ 1.0×, QQQ > 670.27). Counted if ≤ $88.
