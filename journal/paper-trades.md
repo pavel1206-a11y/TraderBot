@@ -12148,3 +12148,16 @@ Market data and analysis only, not investment advice.
   - 726P high $1.57 (10:07–10:08); +50% not reached.
   - Now bid $1.20 / ask $1.21 → **≈ −$11 open.**
 - **ARMED / management (to 10:27):** #76: stop SPY 728.09. Half at $1.97. Out by 11:30. No other entries: one A2 put is used; an A2 call would need a close > 728.95.
+
+**10:27 check: #76 CLOSED, stopped. −$64.**
+- **Exit:** SPY V-reversed off 725.87. The 10:16 1-min bar hit **728.18**, through the 728.09 stop. The 726P traded $0.66–0.81 in that bar; exit est. **$0.67**.
+  - **#76: 726P $1.31 → $0.67 = −$64.**
+- **What happened:** the S2 726.00 level sat $0.67 under the entry. Price undercut it by $0.13 (725.87), then reversed hard, a sweep-and-reclaim.
+  - It reclaimed the PDL 728.35 by 10:17. QQQ V-bottomed too (665.55 → 669.8).
+  - This is the 3rd break-and-retest loss with a level just beyond the entry (12/14, 12/21, 12/22).
+- **Day:** **−$64**. Week **−$162** ($88 left), **under the $125 A2 floor, so A2 is shadow-only for the rest of the week.** Daily room $111.
+- **Scoreboard:** **75 trades, 32W/42L/1 scratch, −$395.02.** A2 counted 13 (1W/12L, −$656). A2 break-and-retest: 4 counted (1W/3L, −$179).
+- **SPY now:** 728.61, back over the PDL and into the OR (727.04–728.95). VWAP ≈ 727.4.
+- **ARMED (to 10:42):**
+  1. **A2 call (shadow):** a 1-min close > 728.95, then a retest and a close back over, by 11:00. Stop 727.89.
+  2. **E call:** a 5-min close > 728.95 and ≤ 729.25 on volume ≥ 1.0×, QQQ > 670.27 (its OR high). Stop: the swing low − $0.05. Target the pivot 731.09 (R/R ≥ 1.5 or skip). Counted only if ≤ $88 (week budget).
