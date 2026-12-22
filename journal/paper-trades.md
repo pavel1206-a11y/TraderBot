@@ -12176,3 +12176,10 @@ Market data and analysis only, not investment advice.
 - **ARMED (11:01–11:12):**
   1. **F put:** a 5-min close < 727.25 and ≥ 726.50 on volume ≥ 1.0× (or ≥ 0.7× with QQQ < 666.8), under VWAP. Stop: the midpoint 728.02 or the bar high, whichever is closer, + $0.10. Target 724.17. Counted if ≤ $88.
   2. **F call:** a 5-min close > 728.79 and ≤ 729.54 on volume ≥ 1.0× (or ≥ 0.7× with QQQ > 669.8). Stop: the midpoint or the bar low, whichever is closer, − $0.10. Target 731.87. Counted if ≤ $88.
+
+**11:12 check (replay 10:57–11:11).** Nothing fired.
+- **F put:** the range low 727.25 broke on the 10:55 bar (close 726.99 at 11:00). That was 44 minutes into the range, one short of qualifying, so no F.
+  - The 11:05 bar's close of 726.95 also failed the volume bar: 89k ≈ 0.6× even with QQQ under 666.8 (needs 0.7×).
+- **SPY:** 726.95, drifting under VWAP (≈ 727.4). QQQ 666.2, near its lows.
+- **E put:** the next level is S2 726.00 / today's low 725.87. A close under it targets nothing within R/R 1.5 (no level until ≈ 723), so it is not armed.
+- **ARMED (to 11:27):** none. B put only if a 5-min high ≥ VWAP (≈ 727.4) and a close back under it with VWAP sloping down. The chop filter is likely to apply.
