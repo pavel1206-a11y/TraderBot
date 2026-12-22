@@ -12135,3 +12135,16 @@ Market data and analysis only, not investment advice.
 - **ARMED (to 10:12):**
   1. **A2 put retest:** a 1-min high ≥ 727.035 and a 1-min close < 727.035, before 11:00 and before any 1-min close > 728.09. Puts $1.25–1.75. Stop SPY 728.09. Half at +50%, trail 1 bar, out by 11:30. Counted (the week has $152).
   2. **A2 call:** a 1-min close > 728.95 (back over the PDL 728.35 too), then a retest and a close back over. Stop 727.89.
+
+**10:12 check: #76 A2 put opened (armed, replayed).**
+- **Retest:** the 10:00 1-min bar's high 727.47 ≥ 727.035 and its close **726.67** < 727.035 → entry at the 10:00 close. There was no close > 728.09 before it.
+  - Earlier touches (9:56–9:59) closed back inside, so they didn't count.
+- **Score card:** A2 break-and-retest ✓ · QQQ new lows (665.8) ✓ · under VWAP ✓ · lower highs ✓ · news bearish (chip curbs) ✓ · S2 726.00 only $0.67 below (a level in the way) ✗ · entry on the Consumer Confidence minute ✗ → **grade B**.
+  - Counted (week budget $152 ≥ $131).
+- **Contract:** SPY 12/22 **726P @ $1.31** (ask; bar close $1.30). The 727P at $1.75 was at the cap; the cheaper strike was chosen.
+- **Plan:** stop SPY **728.09**. Half at +50% = **$1.97**, then trail 1 bar. Out by 11:30.
+- **Since entry:**
+  - SPY low 725.87 (10:08, under S2 726.00 by $0.13), then a bounce to 726.61. Stop safe.
+  - 726P high $1.57 (10:07–10:08); +50% not reached.
+  - Now bid $1.20 / ask $1.21 → **≈ −$11 open.**
+- **ARMED / management (to 10:27):** #76: stop SPY 728.09. Half at $1.97. Out by 11:30. No other entries: one A2 put is used; an A2 call would need a close > 728.95.
