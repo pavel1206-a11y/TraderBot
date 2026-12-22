@@ -12196,3 +12196,10 @@ Market data and analysis only, not investment advice.
 - **SPY:** bounced from the 725.72 low to 726.72; still under VWAP (≈ 727.2). No VWAP tag, so no B put. QQQ 666.0.
 - **Day:** **−$64** (#76). Nothing open. No new entries after 11:45.
 - **Scoreboard:** 75 trades, 32W/42L/1 scratch, −$395.02. Week −$162 ($88 left; A2 shadow-only).
+
+**EOD 12/22.** 1 counted trade: **#76 A2 put −$64.** Day **−$64**. No shadows.
+- **A2:** range 727.035–728.95 ($1.92, narrow; midpoint 727.99). Put break 9:54 (726.83), retest on the 10:00 Consumer Confidence bar (726.67) → 726P @ $1.31.
+  - SPY undercut S2 726.00 by $0.13 (725.87 at 10:08), then V-reversed to 728.18 at 10:16, stopping it at ≈ $0.67. **−$64.**
+- **Day:** a chip-curb selloff open. Morning chop around the PDL 728.35, then a midday leg down to **724.55** (12:30), then a slow recovery to close ≈ 728.45, back at the PDL. QQQ 664.5 low.
+- **Scoreboard:** **75 trades, 32W/42L/1 scratch, −$395.02.** A2 counted 13 (1W/12L, −$656). A2 break-and-retest: 4 counted (1W/3L, −$179), 3 shadows (+$3.5).
+  - Week: **−$162** ($88 left; A2 shadow-only Wed–Fri).

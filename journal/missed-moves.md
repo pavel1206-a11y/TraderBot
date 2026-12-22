@@ -586,3 +586,11 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 |---|---|---|---|---|
 | 10:15–10:56 | +$4.4 (728.71 → 733.10) | PDH 728.45 held 4×, then a grind back over VWAP; QQQ lagged (under its PDH) | sweep-and-reclaim (not in playbook) / E call over R1 | We were short (#75) into it. E closed over R1 at 10:47, but QQQ was under its PDH (no confirmation) and volume < 1.0×. There is still no PDH-defense setup. |
 | 11:00–12:10 | −$4.75 (733.10 → 728.35) | Failure under the OR high 733.45; the squeeze range broke down at 11:15 before qualifying; 4× volume bar at 11:20 | F put | The range had only ~30 min, not the 45 F needs. The rest was after the 11:45 cutoff. |
+
+### 2026-12-22
+
+| Time | Move | How it started | Setup that should catch it | Why it didn't |
+|---|---|---|---|---|
+| 10:08–10:22 | +$2.9 (725.87 → 728.79) | S2 726.00 swept by $0.13, then a V-reversal back over VWAP and the PDL; QQQ V-bottomed too | sweep-and-reclaim (not in playbook) | We were short (#76). No setup buys a level sweep and reclaim. |
+| 11:05–12:30 | −$3.0 (727.58 → 724.55) | 11:20 close under S2 and the day low on 1.5× volume; QQQ broke its low | E put | Skipped on R/R: no level within 1.5× the $1.83 risk. The move went $1.25 past entry, so it would have been an open winner without reaching an R/R target. |
+| 12:30–1:45 | +$4.1 (724.55 → 728.62) | A midday low, then a grind back to the PDL | none | After the 11:45 cutoff. |

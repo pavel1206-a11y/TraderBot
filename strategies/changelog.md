@@ -392,3 +392,13 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **Range width:** $3.61, over the ~$3.50 cap idea (owner decision pending). Wide ranges put the midpoint stop far from entry, which makes the loss at the stop larger.
 - **PDH/PDL defense:** a 3rd day of a level holding repeatedly and then reversing (12/16 PDL, 12/21 PDH). Sweep-and-reclaim stays queued.
 - **No playbook changes today.**
+
+## 2026-12-22 EOD observations
+- **#76 A2 break-and-retest put −$64:** the entry was $0.67 above S2 726.00; price swept it by $0.13 and reversed.
+  - That is the **4th break-and-retest loss in 5 counted**, and the 3rd with a level just beyond the entry.
+  - The "level within ~$1.25" filter would have skipped 12/14, 12/21 and 12/22 (−$289) and #74 (+$110). Tally: n = 7 signals (4 counted + 3 shadows), net +$179 for the filter. **Still under 20: no change.** It is the top replay priority.
+- **Retest on a scheduled-data minute (10:00 Consumer Confidence):** the entry bar was the data spike, and the reversal followed within 16 minutes. Candidate: ignore retests on the release minute.
+  - Queued with the filter study. **No change.**
+- **Sweep-and-reclaim:** the 4th instance in 6 sessions (12/16 PDL, 12/21 PDH, 12/22 S2 twice). It is now the most repeated untraded pattern. It stays queued (it would be a new setup, needing a replay first).
+- **E's R/R gate** skipped an 11:20 put that ran $1.25 more. That is the 5th R/R or band near-miss; it stays in the R/R study.
+- **No playbook changes today.**
