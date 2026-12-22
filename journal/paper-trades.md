@@ -12114,3 +12114,14 @@ Market data and analysis only, not investment advice.
   - **Consumer Confidence at 10:00** (inside the window; a volatility spike is possible, so treat the 9:55–10:05 bars with care).
   - PCE/GDP reported for Wed 12/23 (unconfirmed). Dec 24 half day.
 - **A2:** mark the 9:30–9:45 high, low and midpoint. The week has $152 left: A2 still counts ($152 ≥ $125), but one more A2 loss would make the rest of the week shadow-only.
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 727.04–728.95 (≈ $1.91, narrow; midpoint ≈ 727.99). Last 727.46.
+  - It opened 728.89, just over the PDL 728.35, then lost it within 2 minutes. It has held under the PDL since.
+- **QQQ:** 666.61–670.27, at new lows (666.6), well under its PDL 672.93. It confirms the downside.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 counts, the week has $152):
+  1. **A2 put:** a 1-min close under the range low (≈ 727.04), then a retest and a close back under → puts $1.25–1.75. Stop: midpoint + $0.10.
+     - Room: S2 726.00 is ≈ $1 below, a level in the way (log it).
+  2. **A2 call:** a 1-min close over the range high (≈ 728.95, also back over the PDL), then a retest and a close back over → calls. Stop: midpoint − $0.10.
+  3. **Swoop:** a poke past either edge that closes back inside → the other way (9:45–10:15; stop the wick ± $0.10).
+- **Consumer Confidence at 10:00:** expect a spike; one-sided breaks right at 10:00 are suspect.
