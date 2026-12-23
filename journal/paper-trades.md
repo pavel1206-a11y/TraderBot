@@ -12231,3 +12231,14 @@ Market data and analysis only, not investment advice.
   1. **A2 call:** a 1-min close over the range high (≈ 730.98), then a retest and a close back over → calls $1.25–1.75. Stop: midpoint − $0.10. R2 731.95 is ≈ $1 above (a level in the way; log it).
   2. **A2 put:** a 1-min close under the range low (≈ 726.95), then a retest and a close back under → puts. Stop: midpoint + $0.10. S1 725.81 ≈ $1.1 below.
   3. **Swoop (to 10:15):** a poke over the high that closes back inside → puts; a poke under the low that closes back inside → calls. Stop: wick ± $0.10.
+
+**9:57 check.**
+- **A2 range (final 9:30–9:45):** **726.95–731.57** ($4.62, wide; over the proposed $3.50 cap). Midpoint **729.26** → call stop 729.16 / put stop 729.36.
+  - The high was set at 9:44 (731.57). After 9:45: high 731.435 (9:48), low 730.15 (9:54). **No break either way, no swoop poke.** Nothing to replay.
+- **SPY** 730.67, over VWAP ≈ 729.8 (sloping up), over the PDH 729.06 and R1 730.32. QQQ 672.29, over its PDH 670.27; agrees.
+- **4H:** the 9:30 candle is in its first half hour (accumulation; context only). **F:** no 45-minute range yet.
+- **B/C/E/F:** no trigger. B needs a VWAP tag (low 730.15 vs VWAP ≈ 729.8); E has no fresh 5-min close through a level. No trade.
+- **ARMED to 10:12** (A2 shadow-only; B/C/E/F count only if premium ≤ $88):
+  1. **A2:** a 1-min close > 731.57, retest, close back over → calls (stop 729.16; R2 731.95 just above). Or a 1-min close < 726.95, retest → puts (stop 729.36).
+  2. **Swoop put (to 10:15):** a poke over 731.57 that closes back under → puts, stop wick + $0.10.
+  3. **B call:** 5-min low ≤ VWAP (≈ 729.9) and a close back over, VWAP still rising → calls.
