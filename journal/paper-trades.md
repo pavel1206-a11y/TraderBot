@@ -12301,3 +12301,8 @@ Market data and analysis only, not investment advice.
 - **Replay:** nothing fired (closes 729.10 / 729.35 / 729.35; highs ≤ 729.70, inside the F range).
 - **SPY** 729.35, volume drying up (55–75k bars). QQQ 671.8. **F:** 728.16–729.90 held ≈ 68 minutes. 4H: first candle, late. No B/C/E trigger.
 - **ARMED to 11:42:** the same two F lines (call: 5-min close 729.90–730.65, vol ≥ 1.0× or 0.7× with QQQ > 672.28; put: close 727.41–728.16, QQQ < 669.76 for 0.7×; bar ≤ $1; premium ≤ $88; stops/targets as at 11:12).
+
+**11:42 check (last entry check).**
+- **Replay:** nothing fired. Closes 729.63 / 729.83 / 729.79; the 11:35 bar wicked to 730.00 but closed inside. F range now **728.16–730.00** ($1.84), held ≈ 83 minutes.
+- **SPY** 729.8, back at VWAP; volume light (65–77k). QQQ 672.3 (over 672.28, so the 0.7× allowance applies). 4H: first candle, late.
+- **ARMED to 11:45 (the 11:40 bar only):** F call: a 5-min close 730.00–730.75 on volume ≥ 0.7× the 10-bar avg with QQQ > 672.28, bar ≤ $1 → calls ≤ $88. F put: close 727.41–728.16. After 11:45: no new entries.
