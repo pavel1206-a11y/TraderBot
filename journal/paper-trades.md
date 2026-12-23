@@ -12242,3 +12242,16 @@ Market data and analysis only, not investment advice.
   1. **A2:** a 1-min close > 731.57, retest, close back over → calls (stop 729.16; R2 731.95 just above). Or a 1-min close < 726.95, retest → puts (stop 729.36).
   2. **Swoop put (to 10:15):** a poke over 731.57 that closes back under → puts, stop wick + $0.10.
   3. **B call:** 5-min low ≤ VWAP (≈ 729.9) and a close back over, VWAP still rising → calls.
+
+**10:12 check.**
+- **Replay:** A2 no break (high 731.55 at 10:02, $0.02 shy of 731.57; low 729.99). No swoop poke.
+- **Armed B call fired (10:05 bar):** low 729.99 ≤ VWAP 730.04, close 730.40 back over; VWAP rising (730.02 → 730.04). Entry over the bar high 730.58 hit at 10:11.
+  - **Score card (B call): 6/10 = B.** VWAP ✓ (flat-rising), ADX 28.3 ✓, EMA stack 730.40 > 9 EMA 730.08 > 21 EMA 729.11 ✓, candles ✗ (10:05 low 729.99 under the 9:50 low 730.15, and the 10:00 high 731.55 under 731.57: lower high/lower low), key level ✓ (holding over the PDH 729.06), volume ✗ (111k vs 10-bar avg ≈ 241k), momentum ✓ (RSI 64.7, MACD 0.92 > 0.69), higher timeframe ✗ (daily under the 50-day 740.07), QQQ ✓ (673 over its VWAP), news ✗ (neutral).
+  - R/R: entry 730.58, stop 729.94 (bar low − $0.05; invalidation a 5-min close under VWAP), target 731.57 → 1.55. Passes.
+  - **0DTE checklist item 2 = NO** (5-min structure is a lower high/lower low, not higher highs/lows). Any "no" = no trade.
+  - **Logged as a shadow (not counted):** SPY 12/23 **732C @ $0.66** (10:11 bar close $0.65 + $0.01; ask was $0.65 at 10:13). Would have counted on budget ($66 ≤ $88). Track: stop SPY 729.94, half at $0.99, target SPY 731.57.
+- **4H:** first candle (9:30–13:30), early; context only. **F:** range 729.99–731.57 ($1.58) forming since 9:42; reaches 45 minutes at ≈ 10:27.
+- **ARMED to 10:27:**
+  1. **A2:** a 1-min close > 731.57, retest, close back over → calls (shadow; stop 729.16). Or a 1-min close < 726.95 → retest → puts (shadow; stop 729.36).
+  2. **E call:** a 5-min close 731.57–731.87 on volume ≥ 1.0× (≈ 241k), QQQ over 673.74 → calls ≤ $88; R/R ≥ 1.5 needs a target past R2 731.95 (likely fails; log it).
+  3. **B call (2nd pullback):** 5-min low ≤ VWAP (≈ 730.1) and a close back over, with the low holding over 729.99 (a higher low) → calls ≤ $88.
