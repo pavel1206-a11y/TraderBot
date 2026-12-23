@@ -12296,3 +12296,8 @@ Market data and analysis only, not investment advice.
 - **ARMED to 11:27:**
   1. **F call:** a 5-min close 729.90–730.65 on volume ≥ 1.0× the 10-bar avg (or ≥ 0.7× with QQQ over 672.28), bar range ≤ $1 → calls ≤ $88. Stop: midpoint 729.03 or bar low, whichever is closer, − $0.10 (≥ $0.40). Target 733.38.
   2. **F put:** a 5-min close 727.41–728.16, same volume rule (QQQ under 669.76 for 0.7×) → puts ≤ $88. Stop: midpoint or bar high + $0.10 (≥ $0.40). Target 724.68.
+
+**11:27 check.**
+- **Replay:** nothing fired (closes 729.10 / 729.35 / 729.35; highs ≤ 729.70, inside the F range).
+- **SPY** 729.35, volume drying up (55–75k bars). QQQ 671.8. **F:** 728.16–729.90 held ≈ 68 minutes. 4H: first candle, late. No B/C/E trigger.
+- **ARMED to 11:42:** the same two F lines (call: 5-min close 729.90–730.65, vol ≥ 1.0× or 0.7× with QQQ > 672.28; put: close 727.41–728.16, QQQ < 669.76 for 0.7×; bar ≤ $1; premium ≤ $88; stops/targets as at 11:12).
