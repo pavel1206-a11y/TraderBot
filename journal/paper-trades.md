@@ -12221,3 +12221,13 @@ Market data and analysis only, not investment advice.
   - **Watch:** a PDH 729.06 hold (calls) vs a lost PDH back toward the pivot 727.44; R1 730.32 overhead.
 - **Events:** PCE / Q3 GDP (3rd est.) / durable goods out at 8:30. New home sales likely 10:00 (inside the window; treat the 9:55–10:05 bars with care). Dec 24 half day (1 PM close); Dec 25 closed.
 - **A2:** mark the 9:30–9:45 high, low and midpoint. **Shadow-only** (week −$162, $88 left < $125 floor). B/C/E/F count only if premium ≤ $88.
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 726.95–730.98 (≈ $4.03, wide; midpoint ≈ 728.97). Last 730.97.
+  - Opened 728.48, dipped under the pivot to 726.95, then ran $2+ in 2 minutes (9:40–9:41, 2× volume) through the PDH 729.06 and R1 730.32.
+- **QQQ:** 666.40–671.77, last 671.67, over its PDH 670.27. It confirms the upside.
+- **Range note:** ≈ $4 is over the proposed $3.50 A2 range cap (owner decision pending); a midpoint stop sits ≈ $2 away.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 **shadow-only**, week $88 left):
+  1. **A2 call:** a 1-min close over the range high (≈ 730.98), then a retest and a close back over → calls $1.25–1.75. Stop: midpoint − $0.10. R2 731.95 is ≈ $1 above (a level in the way; log it).
+  2. **A2 put:** a 1-min close under the range low (≈ 726.95), then a retest and a close back under → puts. Stop: midpoint + $0.10. S1 725.81 ≈ $1.1 below.
+  3. **Swoop (to 10:15):** a poke over the high that closes back inside → puts; a poke under the low that closes back inside → calls. Stop: wick ± $0.10.
