@@ -12255,3 +12255,14 @@ Market data and analysis only, not investment advice.
   1. **A2:** a 1-min close > 731.57, retest, close back over → calls (shadow; stop 729.16). Or a 1-min close < 726.95 → retest → puts (shadow; stop 729.36).
   2. **E call:** a 5-min close 731.57–731.87 on volume ≥ 1.0× (≈ 241k), QQQ over 673.74 → calls ≤ $88; R/R ≥ 1.5 needs a target past R2 731.95 (likely fails; log it).
   3. **B call (2nd pullback):** 5-min low ≤ VWAP (≈ 730.1) and a close back over, with the low holding over 729.99 (a higher low) → calls ≤ $88.
+
+**10:27 check.**
+- **Shadow B call (732C @ $0.66) stopped 10:15:** SPY 729.61 at 10:15 hit the 729.94 stop. Option ≈ $0.50 at the stop (10:15 bar $0.57→$0.41; est.) → **≈ −$16 (shadow, not counted).** It went on to $0.23. The 0DTE checklist (item 2, structure) filtered a loser.
+- **Replay:** no armed line fired. A2 no break (range 726.95–731.57; day low since 9:45 is 728.155). The E call never got a close over 731.57; the 2nd B pullback broke the 729.99 higher low.
+- **SPY** 729.08 after a $2.4 slide (10:15–10:20) to 728.155; now **under VWAP 729.86, which has turned down** (730.06 → 729.86). QQQ 671.18, slid with it (low 669.73), still over its PDH 670.27.
+- **4H:** first candle, mid; context only. **F:** no range (9:42–10:27 spans 728.16–731.57, $3.41 > $2.50).
+- **B/C/E/F:** no trigger. The 10:15 5-min close (728.58) was $1.38 past VWAP on a $2.06 bar: past the band and over the $1 trigger-bar cap. Price has now crossed VWAP both ways (chop filter; checklist item 1 needs a clean side).
+- **ARMED to 10:42:**
+  1. **A2 (shadow):** a 1-min close < 726.95, retest, close back under → puts (stop 729.36). Or > 731.57 → retest → calls (stop 729.16).
+  2. **B put:** 5-min high ≥ VWAP (≈ 729.8) and a close back under, VWAP still falling, R/R ≥ 1.5 to 728.16 → puts ≤ $88.
+  3. **E put:** a 5-min close 727.14–727.44 (through the pivot 727.44) on volume ≥ 1.0× the 10-bar avg, bar range ≤ $1 → puts ≤ $88.
