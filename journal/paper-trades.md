@@ -12203,3 +12203,21 @@ Market data and analysis only, not investment advice.
 - **Day:** a chip-curb selloff open. Morning chop around the PDL 728.35, then a midday leg down to **724.55** (12:30), then a slow recovery to close ≈ 728.45, back at the PDL. QQQ 664.5 low.
 - **Scoreboard:** **75 trades, 32W/42L/1 scratch, −$395.02.** A2 counted 13 (1W/12L, −$656). A2 break-and-retest: 4 counted (1W/3L, −$179), 3 shadows (+$3.5).
   - Week: **−$162** ($88 left; A2 shadow-only Wed–Fri).
+
+## 2026-12-23 (Wed)
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **729.06** / PDL **724.55**, close 728.70.
+  - Pre-market 729.57: **over the PDH by $0.51**. Pre-market range 728.81–730.78 (high on the 8:30 data bar).
+- **QQQ:** PDH **670.27** / PDL **663.36**, close 669.19.
+  - Pre-market 668.75: **between, $1.52 under the PDH**. Pre-market range 668.34–670.10.
+- **Pivots:**
+  - SPY: P 727.44, R1 730.32, R2 731.95, S1 725.81, S2 722.93.
+  - QQQ: P 667.61, R1 671.85, R2 674.52, S1 664.94, S2 660.70.
+- **SMAs:**
+  - SPY: 20-day 720.49, 50-day 740.07.
+  - QQQ: 20-day 652.73, 50-day 675.13.
+- **Bias: none (neutral).** The 8:30 PCE / GDP / durable goods bar spiked SPY to 730.78, then faded to ≈ 729.5. SPY sits just over its PDH, QQQ under its PDH. Holiday-thin tape.
+  - **Watch:** a PDH 729.06 hold (calls) vs a lost PDH back toward the pivot 727.44; R1 730.32 overhead.
+- **Events:** PCE / Q3 GDP (3rd est.) / durable goods out at 8:30. New home sales likely 10:00 (inside the window; treat the 9:55–10:05 bars with care). Dec 24 half day (1 PM close); Dec 25 closed.
+- **A2:** mark the 9:30–9:45 high, low and midpoint. **Shadow-only** (week −$162, $88 left < $125 floor). B/C/E/F count only if premium ≤ $88.
