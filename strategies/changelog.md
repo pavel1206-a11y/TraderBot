@@ -402,3 +402,10 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **Sweep-and-reclaim:** the 4th instance in 6 sessions (12/16 PDL, 12/21 PDH, 12/22 S2 twice). It is now the most repeated untraded pattern. It stays queued (it would be a new setup, needing a replay first).
 - **E's R/R gate** skipped an 11:20 put that ran $1.25 more. That is the 5th R/R or band near-miss; it stays in the R/R study.
 - **No playbook changes today.**
+
+## 2026-12-23 EOD observations; change 8 review
+- **Change 8 (extended E/F band at 1.0×, 11/25): verdict KEEP, next review at 10 signals or 2027-01-08.** Since 12/9 there have been no new extended-band signals that passed the other gates. Tally: 3 (12/7 blocked by R/R, 12/8 would have lost, 12/11 failed ADX). Too few to show underperformance, so it is not reverted.
+- **Checklist item 2 (5-min structure) filtered the only scored trade today** (B call, ≈ −$16 shadow). No change.
+- **F after the cutoff:** the 12:00 F breakout passed every gate and ran +$3.3. This is the 2nd cutoff-blocked F winner. The 11:45 cutoff is an owner rule (CLAUDE.md), so this is a note for the owner, not a tuning change.
+- **A2 wide range (4.62):** no break, so the $3.50 cap idea had no effect today.
+- **No playbook changes today.**

@@ -12306,3 +12306,9 @@ Market data and analysis only, not investment advice.
 - **Replay:** nothing fired. Closes 729.63 / 729.83 / 729.79; the 11:35 bar wicked to 730.00 but closed inside. F range now **728.16–730.00** ($1.84), held ≈ 83 minutes.
 - **SPY** 729.8, back at VWAP; volume light (65–77k). QQQ 672.3 (over 672.28, so the 0.7× allowance applies). 4H: first candle, late.
 - **ARMED to 11:45 (the 11:40 bar only):** F call: a 5-min close 730.00–730.75 on volume ≥ 0.7× the 10-bar avg with QQQ > 672.28, bar ≤ $1 → calls ≤ $88. F put: close 727.41–728.16. After 11:45: no new entries.
+
+**EOD 12/23.** **No counted trades.** Day **$0**. Shadow: B call 732C $0.66 → ≈ $0.50 stop (≈ −$16, est.; filtered by checklist item 2).
+- **A2:** range 726.95–731.57 ($4.62, wide; over the proposed $3.50 cap). **No break either way** 9:45–11:00 (high 731.55 at 10:02, $0.02 shy; low 728.155). No swoop. No A2 trade.
+- **Day:** PCE/GDP at 8:30 spiked then faded. A 9:40 squeeze through the PDH to 731.57, a 10:15 slide to 728.16, a 10:19–12:00 squeeze (728.16–730.00), then an F-style breakout at 12:00 that ground up to ≈ 733.8 into the close (≈ +0.7%; QQQ 676, +1%). It was after the 11:45 cutoff.
+- **Scoreboard:** **75 trades, 32W/42L/1 scratch, −$395.02** (unchanged). A2 counted 13 (1W/12L, −$656). A2 break-and-retest: 4 counted (1W/3L, −$179), 3 shadows (+$3.5). Other shadows today: 1 B (≈ −$16).
+  - Week: **−$162** ($88 left; A2 shadow-only Thu). Dec 24 is a half day (1 PM close); Dec 25 closed.

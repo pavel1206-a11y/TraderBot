@@ -594,3 +594,9 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | 10:08–10:22 | +$2.9 (725.87 → 728.79) | S2 726.00 swept by $0.13, then a V-reversal back over VWAP and the PDL; QQQ V-bottomed too | sweep-and-reclaim (not in playbook) | We were short (#76). No setup buys a level sweep and reclaim. |
 | 11:05–12:30 | −$3.0 (727.58 → 724.55) | 11:20 close under S2 and the day low on 1.5× volume; QQQ broke its low | E put | Skipped on R/R: no level within 1.5× the $1.83 risk. The move went $1.25 past entry, so it would have been an open winner without reaching an R/R target. |
 | 12:30–1:45 | +$4.1 (724.55 → 728.62) | A midday low, then a grind back to the PDL | none | After the 11:45 cutoff. |
+
+### 2026-12-23
+| Time (ET) | Move | How it started | Setup that should have caught it | Why it didn't |
+|---|---|---|---|---|
+| 10:02–10:20 | −$3.4 (731.55 → 728.16) | A failed retest of the A2 high (731.55 vs 731.57), then the 10:15 5-min bar broke VWAP on 0.9× volume; QQQ slid off 673.7 | E put | The 10:15 close was $1.38 past VWAP (past the band) on a $2.06 bar (over the $1 cap). We were also in a shadow B call. No A2 break (low 728.16 never reached 726.95). |
+| 12:00–1:57 | +$3.3 (729.77 → 733.07), close ≈ 733.8 | The 12:00 5-min bar closed 730.21 over the 100-minute F range high 730.00 on ≈ 1.3× volume; QQQ over 672.28 | F call | After the 11:45 cutoff (owner rule). Every F condition passed; target 733.68 was nearly reached (733.83 at 3:40). |
