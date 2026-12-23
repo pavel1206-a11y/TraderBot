@@ -12276,3 +12276,14 @@ Market data and analysis only, not investment advice.
   1. **A2 (shadow, window to 11:00):** a 1-min close < 726.95 → retest → puts (stop 729.36). Or > 731.57 → retest → calls.
   2. **B put:** 5-min high ≥ VWAP (≈ 729.75) and a close back under, VWAP still falling, R/R ≥ 1.5 to 728.16 → puts ≤ $88.
   3. **E put:** a 5-min close 727.14–727.44 (through the pivot) on volume ≥ 1.0× the 10-bar avg, bar range ≤ $1 → puts ≤ $88.
+
+**10:57 check.**
+- **Replay:** A2 no break. E put: no close near the pivot.
+  - **B put line fired mechanically (10:45 bar):** high 729.90 ≥ VWAP 729.72, close 729.45 back under, VWAP down $0.005; entry under the bar low 729.31 hit at 10:50 (low 729.22). R/R ≈ 1.8 to 728.16.
+  - **Score card: 3/10 = C → no trade.** VWAP ✓ (flat, barely falling), ADX not needed, EMA stack ✗ (price over the 21 EMA), candles ✗ (higher lows since 10:20: 728.16 → 728.46 → 728.54 → 729.22), key level ✗ (over the PDH 729.06 and pivot), volume ✗ (95k vs ≈ 150k avg), momentum ✗, higher timeframe ✓ (daily under the 50-day), QQQ ✗ (over its VWAP), news ✗. Checklist item 1 also fails (price chopping across a flat VWAP).
+- **SPY** 729.3, pinned to a flat VWAP (729.72). QQQ 671.6.
+- **4H:** first candle, mid; context only. **F:** range **728.16–729.90** ($1.74) since 10:19; reaches 45 minutes at ≈ 11:04 (F window 11:00–11:45).
+- **ARMED to 11:12:**
+  1. **F call (from the 11:05 bar):** a 5-min close 729.90–730.65 on volume ≥ 1.0× the 10-bar avg (or ≥ 0.7× with QQQ over 672.28), bar range ≤ $1 → calls ≤ $88. Stop: the midpoint 729.03 or the bar low, whichever is closer, − $0.10 (≥ $0.40). Target 733.38.
+  2. **F put (from the 11:05 bar):** a 5-min close 727.41–728.16, same volume rule (QQQ under 670.41 for 0.7×) → puts ≤ $88. Stop: midpoint or bar high + $0.10 (≥ $0.40). Target 724.68.
+  3. **A2 (shadow, to 11:00):** a 1-min close < 726.95 or > 731.57 → retest. Unlikely; the window closes at 11:00.
