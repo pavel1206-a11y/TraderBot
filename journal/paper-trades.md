@@ -12407,3 +12407,10 @@ Market data and analysis only, not investment advice.
   - **Stop:** SPY 739.75 (bar low 739.85 − $0.10; closer than the midpoint 739.49; $0.53 from entry). **Target:** SPY 742.46 (edge + 2× range). Half at +50% ($0.84); trail one 5-min bar. Must be out well before the 1 PM close (plan: by 12:45).
   - Now: SPY 740.29, 740C ≈ $0.58.
 - **ARMED to 11:45:** no new entry lines (cutoff). Manage #77 (stop SPY ≤ 739.75; half at $0.84; trail) and close out the shadow runner at 11:30.
+
+**11:42 check.**
+- **#77 F call (740C @ $0.56): STOPPED 11:37.** SPY 739.675 at 11:37 hit the 739.75 stop after a quick flush from 740.43 (11:25). Option ≈ **$0.31** at the stop (11:37 bar $0.33 → $0.29; est.) → **−$25.** High after entry was $0.65 (11:31–11:32); the +50% half ($0.84) was never close.
+  - Lesson: the breakout came on 0.98× volume with RSI 76, on the third push into R2. It went $0.16 past the range edge and failed within 12 minutes.
+- **Shadow S2 (738C @ $1.51): closed.** Half at $2.27 (11:24); runner out at the 11:30 time exit ≈ $2.31 (11:30 open; the trail held). **≈ +$78 (shadow, not counted).**
+- **SPY** 739.49, back inside the old F range. No open trades. No new entries after 11:45.
+- **Scoreboard:** **76 trades, 32W/43L/1 scratch, −$420.02.** Day −$25. Week **−$187** ($63 left; weekly limit $250).
