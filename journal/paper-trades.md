@@ -12330,3 +12330,12 @@ Market data and analysis only, not investment advice.
   - **Watch:** a PDH 734.82 hold (calls toward R1 737.19) vs a gap fill back under the PDH.
 - **Events:** half day, **close 1 PM ET** (all 0DTE exits well before then). Weekly jobless claims for 2026 not confirmed (may be 8:30 today). Dec 25 closed.
 - **A2:** mark the 9:30–9:45 high, low and midpoint. **Shadow-only** (week −$162, $88 left). B/C/E/F count only if premium ≤ $88. Entry cutoff stays 11:45.
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 736.28–738.75 (≈ $2.47; midpoint ≈ 737.51). Last 738.65. A steady grind up from the open, through R1 737.19; every bar since 9:36 made a higher high.
+- **QQQ:** 678.54–681.98, last 681.82, over its R1 681.20. Confirms the upside.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 **shadow-only**):
+  1. **A2 call:** a 1-min close over the range high (≈ 738.75), retest, close back over → calls $1.25–1.75. Stop: midpoint − $0.10. R2 739.95 ≈ $1.2 above (a level in the way; log it).
+  2. **A2 put:** a 1-min close under the range low (≈ 736.28), retest, close back under → puts. Stop: midpoint + $0.10. The PDH 734.82 is the gap-fill target.
+  3. **Swoop (to 10:15):** a poke over the high that closes back inside → puts; a poke under the low that closes back inside → calls. Stop: wick ± $0.10.
+- Half day: all exits by 11:30 (A2) and well before the 1 PM close.
