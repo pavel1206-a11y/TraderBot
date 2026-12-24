@@ -12381,3 +12381,13 @@ Market data and analysis only, not investment advice.
   1. **Shadow S2:** stop SPY ≤ 737.57; half at $2.27; then trail one 5-min bar; out by 11:30.
   2. **E call (pullback entry):** a 5-min bar with low ≤ 9 EMA that closes back over 739.95 → calls ≤ $88 (740C ≈ $0.54). Stop: the swing stop 739.06 (≥ $0.40). Target R3 745.08.
   3. **B call:** 5-min low ≤ VWAP (≈ 738.8) and a close back over, VWAP rising, R/R ≥ 1.5 to 740.17 → calls ≤ $88.
+
+**10:57 check.**
+- **Shadow S2 (738C @ $1.51):** high $2.16 (10:45) — still short of the $2.27 half target. Now ≈ $2.04 (+35%). Stop 737.57 safe. Hard exit by 11:30.
+- **Replay:** E pullback line no (5-min lows 739.51 / 739.68 / 739.81 stayed over the 9 EMA 739.46 / 739.55 / 739.64). The 10:40 bar re-closed 740.04 over R2 but on 0.7× volume (≈ 118k vs ≈ 170k avg): not an E trigger. B call no (no VWAP tag).
+- **SPY** 739.97, pinned at R2 739.95. VWAP 738.85 rising. 4H: the only candle, mid.
+- **F:** range **739.02–740.165** ($1.15), held ≈ 55 minutes (since 10:02). Valid from 11:00.
+- **ARMED to 11:12:**
+  1. **Shadow S2:** stop SPY ≤ 737.57; half at $2.27; trail one 5-min bar; out by 11:30.
+  2. **F call:** a 5-min close 740.17–740.92 on volume ≥ 1.0× the 10-bar avg (≈ 155k; or ≥ 0.7× with QQQ over its 682.63 high), bar ≤ $1 → calls ≤ $88 (740C/741C). Stop: midpoint 739.59 or bar low, whichever is closer, − $0.10 (≥ $0.40). Target 742.46.
+  3. **F put:** a 5-min close 738.27–739.02, same volume rule → puts ≤ $88. Stop: midpoint or bar high + $0.10 (≥ $0.40). Target 736.73.
