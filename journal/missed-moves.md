@@ -599,4 +599,4 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 | Time (ET) | Move | How it started | Setup that should have caught it | Why it didn't |
 |---|---|---|---|---|
 | 10:02–10:20 | −$3.4 (731.55 → 728.16) | A failed retest of the A2 high (731.55 vs 731.57), then the 10:15 5-min bar broke VWAP on 0.9× volume; QQQ slid off 673.7 | E put | The 10:15 close was $1.38 past VWAP (past the band) on a $2.06 bar (over the $1 cap). We were also in a shadow B call. No A2 break (low 728.16 never reached 726.95). |
-| 12:00–1:57 | +$3.3 (729.77 → 733.07), close ≈ 733.8 | The 12:00 5-min bar closed 730.21 over the 100-minute F range high 730.00 on ≈ 1.3× volume; QQQ over 672.28 | F call | After the 11:45 cutoff (owner rule). Every F condition passed; target 733.68 was nearly reached (733.83 at 3:40). |
+| 12:00–1:57 | +$3.3 (729.77 → 733.07), close 734.44 | The 12:00 5-min bar closed 730.21 over the 100-minute F range high 730.00 on ≈ 1.3× volume; QQQ over 672.28 | F call | After the 11:45 cutoff (owner rule). Every F condition passed; target 733.68 was reached late (high 734.82, close 734.44). |

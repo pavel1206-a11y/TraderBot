@@ -12309,6 +12309,24 @@ Market data and analysis only, not investment advice.
 
 **EOD 12/23.** **No counted trades.** Day **$0**. Shadow: B call 732C $0.66 → ≈ $0.50 stop (≈ −$16, est.; filtered by checklist item 2).
 - **A2:** range 726.95–731.57 ($4.62, wide; over the proposed $3.50 cap). **No break either way** 9:45–11:00 (high 731.55 at 10:02, $0.02 shy; low 728.155). No swoop. No A2 trade.
-- **Day:** PCE/GDP at 8:30 spiked then faded. A 9:40 squeeze through the PDH to 731.57, a 10:15 slide to 728.16, a 10:19–12:00 squeeze (728.16–730.00), then an F-style breakout at 12:00 that ground up to ≈ 733.8 into the close (≈ +0.7%; QQQ 676, +1%). It was after the 11:45 cutoff.
+- **Day:** PCE/GDP at 8:30 spiked then faded. A 9:40 squeeze through the PDH to 731.57, a 10:15 slide to 728.16, a 10:19–12:00 squeeze (728.16–730.00), then an F-style breakout at 12:00 that ground up to close 734.44 (high 734.82; +0.8%; QQQ 677.26, +1.2%). It was after the 11:45 cutoff.
 - **Scoreboard:** **75 trades, 32W/42L/1 scratch, −$395.02** (unchanged). A2 counted 13 (1W/12L, −$656). A2 break-and-retest: 4 counted (1W/3L, −$179), 3 shadows (+$3.5). Other shadows today: 1 B (≈ −$16).
   - Week: **−$162** ($88 left; A2 shadow-only Thu). Dec 24 is a half day (1 PM close); Dec 25 closed.
+
+## 2026-12-24 (Thu) — half day, 1 PM close
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **734.82** / PDL **726.94**, close 734.44.
+  - Pre-market 736.58: **over the PDH by $1.76**. Pre-market range 735.77–736.98.
+- **QQQ:** PDH **677.74** / PDL **666.39**, close 677.26.
+  - Pre-market 679.35: **over the PDH by $1.61**, and over its 50-day (673.80). Pre-market range 677.94–680.59.
+- **Pivots:**
+  - SPY: P 732.07, R1 737.19, R2 739.95, S1 729.31, S2 724.19.
+  - QQQ: P 673.80, R1 681.20, R2 685.15, S1 669.85, S2 662.45.
+- **SMAs:**
+  - SPY: 20-day 721.27, 50-day 739.20.
+  - QQQ: 20-day 654.68, 50-day 673.80 (reclaimed).
+- **Bias: bullish (thin).** A gap over both PDHs after yesterday's +0.8% close at the high. Holiday volume: expect thin, choppy tape and fades.
+  - **Watch:** a PDH 734.82 hold (calls toward R1 737.19) vs a gap fill back under the PDH.
+- **Events:** half day, **close 1 PM ET** (all 0DTE exits well before then). Weekly jobless claims for 2026 not confirmed (may be 8:30 today). Dec 25 closed.
+- **A2:** mark the 9:30–9:45 high, low and midpoint. **Shadow-only** (week −$162, $88 left). B/C/E/F count only if premium ≤ $88. Entry cutoff stays 11:45.
