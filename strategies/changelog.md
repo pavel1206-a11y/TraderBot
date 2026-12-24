@@ -409,3 +409,14 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **F after the cutoff:** the 12:00 F breakout passed every gate and ran +$3.3. The 11:45 cutoff is an owner rule (CLAUDE.md), so this is a note for the owner, not a tuning change.
 - **A2 wide range (4.62):** no break, so the $3.50 cap idea had no effect today.
 - **No playbook changes today.**
+
+## 2026-12-24 EOD observations + weekly review (Friday 12/25 closed)
+- **#77 F call −$25 (A-grade, 8/10):** a breakout on the 3rd push into R2 at 0.98× volume (passed via QQQ's 0.7× allowance) with RSI 76. It failed within 12 minutes. A single signal: **no change.** Note for the F study: breakouts into a level already tagged 3+ times, with RSI > 75.
+- **A2 shadow +$78 with R2 $0.78 above the entry:** a level in the way that the half target still reached. **Level-in-the-way filter tally (n = 8):** it would skip 3 losers (12/14, 12/21, 12/22: −$289) and 2 winners (#74 +$110, 12/24 shadow +$78) → net +$101 for the filter, shrinking. Still under 20: no change.
+- **Weekly review (12/21–12/24, 4 sessions):**
+  - Counted: 3 trades, 0W/3L, **−$187** (A2 B&R −$98 and −$64; F −$25). Shadows: A2 +$78, B −$16.
+  - A2 break-and-retest since 12/11: 4 counted (1W/3L, −$179) plus 4 shadows (+$81.5) → 8 signals, net −$97.5.
+  - Changelog this week: change 8 kept (12/23, next review at 10 signals or 2027-01-08). No Claude tuning changes.
+  - Owner decisions still open: swoop stop = wick ± $0.10; A2 range cap ~$3.50; budget vs premium floor (the A2 floor made today's best signal a shadow); trimming the afternoon checks.
+- **Graduation check:** 76 paper trades (≥ 10 ✓). A-grade trades: 2 (10/6 +$13.50; #77 −$25) → net −$11.50, **not profitable**. Overall 32W/43L, −$420.02. **NOT PASSED.** Keep paper trading.
+- **No playbook changes today.**

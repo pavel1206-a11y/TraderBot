@@ -12414,3 +12414,9 @@ Market data and analysis only, not investment advice.
 - **Shadow S2 (738C @ $1.51): closed.** Half at $2.27 (11:24); runner out at the 11:30 time exit ≈ $2.31 (11:30 open; the trail held). **≈ +$78 (shadow, not counted).**
 - **SPY** 739.49, back inside the old F range. No open trades. No new entries after 11:45.
 - **Scoreboard:** **76 trades, 32W/43L/1 scratch, −$420.02.** Day −$25. Week **−$187** ($63 left; weekly limit $250).
+
+**EOD 12/24 (half day, 1 PM close).** 1 counted trade: **#77 F call −$25** (est.). Day **−$25**. Shadow: A2 call 738C $1.51 → half $2.27 / runner $2.31 = **≈ +$78 (not counted)**.
+- **A2:** range 736.28–739.06 ($2.78). Call break 10:02 (739.155), retest 10:03 (low 739.02, close 739.17) → 738C @ $1.51 (shadow; week budget under the $125 floor). R2 739.95 capped it for 80 minutes; the half filled at 11:24, the runner went out at the 11:30 time exit. A clean A2 win that could not count.
+- **Day:** a gap over both PDHs, a grind to 740.47 against R2 (≈ 6 tags), and a close of 740.11 (+0.8%; QQQ 680.77, +0.5%). #77, the F breakout over the 739.02–740.165 squeeze, failed in 12 minutes on 0.98× volume with RSI 76.
+- **Scoreboard:** **76 trades, 32W/43L/1 scratch, −$420.02.** A2 counted 13 (1W/12L, −$656). A2 break-and-retest: 4 counted (1W/3L, −$179), 4 shadows (+$81.5). Other shadows this week: 12/23 B (≈ −$16).
+  - **Week 12/21–12/24: −$187** (0W/3L: #75 −$98, #76 −$64, #77 −$25). Weekly limit $250 not hit. Dec 25 closed.
