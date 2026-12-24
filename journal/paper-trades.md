@@ -12396,3 +12396,14 @@ Market data and analysis only, not investment advice.
 - **Shadow S2 (738C @ $1.51):** faded with SPY to 739.30 (11:00 bar); now ≈ $1.68 (+11%). Stop 737.57 safe. **Time exit at 11:30.**
 - **Replay:** no F trigger (closes 739.90 / 739.67 / 739.59 inside 739.02–740.165). SPY 739.6, VWAP ≈ 738.9. F range intact (≈ 70 min).
 - **ARMED to 11:27:** (1) Shadow S2: stop SPY ≤ 737.57, half at $2.27, else exit at the 11:30 price. (2) F call: a 5-min close 740.17–740.92, volume ≥ 1.0× (or 0.7× with QQQ over 682.94), bar ≤ $1 → calls ≤ $88; stop midpoint 739.59 or bar low − $0.10 (≥ $0.40); target 742.46. (3) F put: a 5-min close 738.27–739.02, same volume rule → puts ≤ $88; target 736.73.
+
+**11:27 check.**
+- **Shadow S2 (738C @ $1.51): half sold at $2.27** (11:24, bar high $2.29) = +$38 on the half. The runner trails one 5-min bar (stop under the 11:20 bar low 739.85); time exit at 11:30.
+- **#77 F call (armed, replayed) — COUNTED.**
+  - **Trigger (11:20 bar):** close **740.275** over the F range high 740.165 (inside the 740.17–740.92 band), bar range $0.42. Volume 136.6k vs 10-bar avg 139.1k = 0.98×. QQQ closed 682.98 over its 682.94 edge on the same bar, so the 0.7× allowance applies ✓. Window 11:00–11:45 ✓.
+  - **Score card: 8/10 = A.** VWAP ✓ (738.9 rising), ADX ✓, EMA stack ✓, candles ✓ (higher lows 739.30 → 739.54 → 739.85, new high), key level ✓ (over R2 and the range), volume ✗ (0.98×), momentum ✗ (RSI 76.4), higher timeframe ✓ (over the 50-day 739.20), QQQ ✓, news ✓ (bullish gap, no event before exit).
+  - **0DTE checklist:** 1 ✓ above a rising VWAP; 2 ✓ HH/HL plus a close through the range; 3 ✓ no event before exit (half day); 4 ✓ $56 premium ≤ $100 max and ≤ $88 week budget.
+  - **Contract:** SPY 12/24 **740C @ $0.56** (11:24 bar close $0.55 + $0.01). Risk $56.
+  - **Stop:** SPY 739.75 (bar low 739.85 − $0.10; closer than the midpoint 739.49; $0.53 from entry). **Target:** SPY 742.46 (edge + 2× range). Half at +50% ($0.84); trail one 5-min bar. Must be out well before the 1 PM close (plan: by 12:45).
+  - Now: SPY 740.29, 740C ≈ $0.58.
+- **ARMED to 11:45:** no new entry lines (cutoff). Manage #77 (stop SPY ≤ 739.75; half at $0.84; trail) and close out the shadow runner at 11:30.
