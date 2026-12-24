@@ -12370,3 +12370,14 @@ Market data and analysis only, not investment advice.
 - **Replay:** E call no (5-min closes 739.86 / 739.56, under 739.95). A2 put no.
 - **SPY** 739.5, R2 capping; VWAP ≈ 738.5. **F:** no 45-minute range yet (high 739.97 at 10:15). No B/C/E trigger. No counted trade.
 - **ARMED to 10:42:** (1) Shadow S2: stop SPY ≤ 737.57, half at $2.27, then trail one 5-min bar. (2) E call: a 5-min close 739.97–740.27 on volume ≥ 1.0×, bar ≤ $1, R/R ≥ 1.5 → calls ≤ $88. (3) B call: 5-min low ≤ VWAP (≈ 738.5) and a close back over, VWAP rising, R/R ≥ 1.5 to 739.97 → calls ≤ $88.
+
+**10:42 check.**
+- **Shadow S2 (738C @ $1.51):** high $2.20 at 10:30–10:35 ($0.07 short of the $2.27 half target) as SPY hit 740.165. Now ≈ $1.89 (+25%). Stop SPY 737.57 not threatened. Still open.
+- **Armed E call line, replayed:** the 10:30 bar closed **740.04** through R2 739.95 (inside the band). Volume 212.6k vs 10-bar avg ≈ 196k = **1.08×** ✓. Bar range $0.56 ✓. ADX 67.6 rising ✓, QQQ up ✓.
+  - **No entry.** Playbook E entry is the close of the **next** 5-min bar *if it holds beyond the level*. The 10:35 bar closed 739.79, back under 739.95. The alternative entry (a pullback to the 9 EMA that holds) is still open.
+  - Score card would have been 8/10 (RSI 85.9 overbought ✗, news neutral ✗). R2 is acting as a lid: 3 tags (739.97, 740.165, 740.145) and no hold.
+- **SPY** 739.80; VWAP 738.72 rising. QQQ 682.5. **F:** no 45-minute range (≈ $1.0 range since 10:02, but highs keep printing). No counted trade.
+- **ARMED to 10:57:**
+  1. **Shadow S2:** stop SPY ≤ 737.57; half at $2.27; then trail one 5-min bar; out by 11:30.
+  2. **E call (pullback entry):** a 5-min bar with low ≤ 9 EMA that closes back over 739.95 → calls ≤ $88 (740C ≈ $0.54). Stop: the swing stop 739.06 (≥ $0.40). Target R3 745.08.
+  3. **B call:** 5-min low ≤ VWAP (≈ 738.8) and a close back over, VWAP rising, R/R ≥ 1.5 to 740.17 → calls ≤ $88.
