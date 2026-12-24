@@ -12350,3 +12350,17 @@ Market data and analysis only, not investment advice.
   1. **A2 call:** a 1-min close > 739.06, retest, close back over → calls (stop 737.57; R2 739.95 $0.89 above, log it).
   2. **A2 put:** a 1-min close < 736.28, retest, close back under → puts (stop 737.77).
   3. **Swoop (to 10:15):** a poke over 739.06 closing back under → puts; a poke under 736.28 closing back over → calls. Stop: wick ± $0.10.
+
+**10:12 check.**
+- **A2 call break and retest (shadow; week budget $88 < $125 floor):**
+  - **Break 10:02:** a 1-min close 739.155 over the range high 739.06.
+  - **Retest 10:03:** low 739.02 touched the level; the close 739.17 held back over → **entry at the 10:03 close.**
+  - **Shadow S2:** SPY 12/24 **738C @ $1.51** (10:03 bar close $1.50 + $0.01). Stop SPY 737.57 (midpoint − $0.10). Half at +50% = $2.27; trail one 5-min bar; out by 11:30.
+  - Level in the way: R2 739.95 was $0.78 above the entry (log for the filter study).
+  - Now: SPY 739.43 (high 739.63 at 10:07), 738C ≈ $1.68 (+11%).
+- **Context:** SPY over VWAP 738.27 (rising); QQQ 681.9 over its VWAP 681.42. 4H: the only candle today, early. **F:** no 45-minute range yet.
+- **B/C/E:** no fresh trigger. No counted trade.
+- **ARMED to 10:27:**
+  1. **Shadow S2 management:** stop on SPY ≤ 737.57; sell half at $2.27; then trail one 5-min bar.
+  2. **E call:** a 5-min close 739.95–740.25 (through R2) on volume ≥ 1.0× the 10-bar avg, bar ≤ $1, R/R ≥ 1.5 → calls ≤ $88.
+  3. **A2 put:** a 1-min close < 736.28 → retest → puts (shadow; stop 737.77).
