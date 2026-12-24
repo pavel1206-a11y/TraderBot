@@ -12391,3 +12391,8 @@ Market data and analysis only, not investment advice.
   1. **Shadow S2:** stop SPY ≤ 737.57; half at $2.27; trail one 5-min bar; out by 11:30.
   2. **F call:** a 5-min close 740.17–740.92 on volume ≥ 1.0× the 10-bar avg (≈ 155k; or ≥ 0.7× with QQQ over its 682.63 high), bar ≤ $1 → calls ≤ $88 (740C/741C). Stop: midpoint 739.59 or bar low, whichever is closer, − $0.10 (≥ $0.40). Target 742.46.
   3. **F put:** a 5-min close 738.27–739.02, same volume rule → puts ≤ $88. Stop: midpoint or bar high + $0.10 (≥ $0.40). Target 736.73.
+
+**11:12 check.**
+- **Shadow S2 (738C @ $1.51):** faded with SPY to 739.30 (11:00 bar); now ≈ $1.68 (+11%). Stop 737.57 safe. **Time exit at 11:30.**
+- **Replay:** no F trigger (closes 739.90 / 739.67 / 739.59 inside 739.02–740.165). SPY 739.6, VWAP ≈ 738.9. F range intact (≈ 70 min).
+- **ARMED to 11:27:** (1) Shadow S2: stop SPY ≤ 737.57, half at $2.27, else exit at the 11:30 price. (2) F call: a 5-min close 740.17–740.92, volume ≥ 1.0× (or 0.7× with QQQ over 682.94), bar ≤ $1 → calls ≤ $88; stop midpoint 739.59 or bar low − $0.10 (≥ $0.40); target 742.46. (3) F put: a 5-min close 738.27–739.02, same volume rule → puts ≤ $88; target 736.73.
