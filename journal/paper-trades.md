@@ -12364,3 +12364,9 @@ Market data and analysis only, not investment advice.
   1. **Shadow S2 management:** stop on SPY ≤ 737.57; sell half at $2.27; then trail one 5-min bar.
   2. **E call:** a 5-min close 739.95–740.25 (through R2) on volume ≥ 1.0× the 10-bar avg, bar ≤ $1, R/R ≥ 1.5 → calls ≤ $88.
   3. **A2 put:** a 1-min close < 736.28 → retest → puts (shadow; stop 737.77).
+
+**10:27 check.**
+- **Shadow S2 (738C @ $1.51):** high $2.10 at 10:15 ($0.17 short of the $2.27 half target) as SPY tagged 739.97, $0.02 over R2 739.95, then faded to 739.11. Now ≈ $1.80 (+19%). Stop SPY 737.57 not threatened. Still open.
+- **Replay:** E call no (5-min closes 739.86 / 739.56, under 739.95). A2 put no.
+- **SPY** 739.5, R2 capping; VWAP ≈ 738.5. **F:** no 45-minute range yet (high 739.97 at 10:15). No B/C/E trigger. No counted trade.
+- **ARMED to 10:42:** (1) Shadow S2: stop SPY ≤ 737.57, half at $2.27, then trail one 5-min bar. (2) E call: a 5-min close 739.97–740.27 on volume ≥ 1.0×, bar ≤ $1, R/R ≥ 1.5 → calls ≤ $88. (3) B call: 5-min low ≤ VWAP (≈ 738.5) and a close back over, VWAP rising, R/R ≥ 1.5 to 739.97 → calls ≤ $88.
