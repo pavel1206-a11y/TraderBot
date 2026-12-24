@@ -12339,3 +12339,14 @@ Market data and analysis only, not investment advice.
   2. **A2 put:** a 1-min close under the range low (≈ 736.28), retest, close back under → puts. Stop: midpoint + $0.10. The PDH 734.82 is the gap-fill target.
   3. **Swoop (to 10:15):** a poke over the high that closes back inside → puts; a poke under the low that closes back inside → calls. Stop: wick ± $0.10.
 - Half day: all exits by 11:30 (A2) and well before the 1 PM close.
+
+**9:57 check.**
+- **A2 range (final 9:30–9:45):** **736.28–739.06** ($2.78). Midpoint **737.67** → call stop 737.57 / put stop 737.77.
+  - After 9:45: high 738.92, low 737.895. **No break, no swoop poke.** Nothing to replay.
+- **SPY** 738.77, over VWAP 737.99 (rising). QQQ 681.8, over its VWAP 681.10; agrees.
+- **B call check (unarmed, scored fresh):** the 9:45 bar's low 737.895 tagged VWAP (≈ 737.9) and closed back over. Entry over 738.755 → stop 737.85 (risk $0.91) → target R2 739.95 (reward $1.19) = **R/R 1.3 < 1.5: fails.** Also a lower high (738.92 vs 739.06). No trade.
+- **4H:** first candle (half day: the only candle), early. **F:** no 45-minute range yet.
+- **ARMED to 10:12** (A2 shadow-only; others count only if premium ≤ $88):
+  1. **A2 call:** a 1-min close > 739.06, retest, close back over → calls (stop 737.57; R2 739.95 $0.89 above, log it).
+  2. **A2 put:** a 1-min close < 736.28, retest, close back under → puts (stop 737.77).
+  3. **Swoop (to 10:15):** a poke over 739.06 closing back under → puts; a poke under 736.28 closing back over → calls. Stop: wick ± $0.10.
