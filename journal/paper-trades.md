@@ -12505,3 +12505,7 @@ Market data and analysis only, not investment advice.
 - **Replay:** nothing fired. A2 window closed at 11:00 (no put break; low since 9:45 is 735.47). F: closes 736.10 / 735.85 / 735.75, inside 735.47–737.69.
 - **SPY** 735.75, drifting under a flat VWAP (≈ 736.1). F range intact (≈ 72 minutes). No B/C/E trigger. No open trades.
 - **ARMED to 11:27:** (1) F call: a 5-min close 737.69–738.44, volume ≥ 1.0× (or 0.7× with QQQ through its range high), bar ≤ $1 → calls ≤ $96; stop midpoint 736.58 or bar low − $0.10 (≥ $0.40); target 742.13. (2) F put: a 5-min close 734.72–735.47, same volume rule → puts ≤ $96; stop midpoint or bar high + $0.10 (≥ $0.40); target 731.03.
+
+**11:27 check.**
+- **Replay:** no F trigger (closes 736.22 / 736.31 / 736.18, inside 735.47–737.69). SPY 736.2 on VWAP; QQQ 674.4 flat. No open trades.
+- **ARMED to 11:42:** the same two F lines (call: a 5-min close 737.69–738.44; put: a 5-min close 734.72–735.47; volume ≥ 1.0×; bar ≤ $1; premium ≤ $96; stops/targets as at 10:57).
