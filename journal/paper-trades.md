@@ -12467,3 +12467,17 @@ Market data and analysis only, not investment advice.
   1. **A2 call:** a 1-min close > 737.34, retest, close back over → calls $1.25–1.75 (stop 735.96). S1 737.51 just above (log it).
   2. **E call:** a 5-min close 737.51–737.81 (through S1) on volume ≥ 1.0× the 10-bar avg, ADX ≥ 20 rising, QQQ over its VWAP, bar ≤ $1, R/R ≥ 1.5 to the pivot 738.99 → calls ≤ $100.
   3. **A2 put:** a 1-min close < 734.78, retest, close back under → puts (stop 736.16).
+
+**10:27 check.**
+- **#78 A2 call break and retest (armed, replayed) — COUNTED.**
+  - **Break 10:14:** a 1-min close 737.53 over the range high 737.34 (also over S1 737.51; high 737.69 at 10:15).
+  - **Retest:** 10:16–10:19 dipped back under the level (lows 737.09–737.26, closes 737.19–737.33; no close past the 735.96 stop, so the break stood). **10:20:** low 737.22 wicked through 737.34, close **737.46** back over → entry at the 10:20 close.
+  - **0DTE checklist:** 1 ✓ over VWAP 735.94 (flat, turning up), QQQ back over its VWAP; 2 ✓ higher lows since 9:45 (734.78 → 735.47 → 736.21) plus the close through the range high; 3 ✓ no scheduled event; 4 ✓ $129 ≤ $175 A2 cap, day/week budgets $175/$250.
+  - **Contract:** SPY 12/28 **737C @ $1.29** (10:20 bar close $1.28 + $0.01). Risk $129.
+  - **Stop:** SPY 735.96 (midpoint 736.06 − $0.10). **Half at +50% = $1.94**; trail the rest one 5-min bar; out by 11:30.
+  - **Levels in the way:** S1 737.51 ($0.05 above; already tagged 737.69) and the pivot 738.99 ($1.53 above). Log for the filter study.
+  - **Now:** SPY 736.8 (low 736.68 at 10:24), 737C ≈ $1.05 (−19%). Stop not threatened.
+- **SPY** over a flat VWAP ≈ 736.0. **F:** no squeeze range yet.
+- **ARMED to 10:42:**
+  1. **#78:** stop SPY ≤ 735.96; half at $1.94; then trail one 5-min bar; out by 11:30.
+  2. **A2 put (other direction):** a 1-min close < 734.78, retest, close back under → puts (one per direction; stop 736.16).
