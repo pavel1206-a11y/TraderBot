@@ -12500,3 +12500,8 @@ Market data and analysis only, not investment advice.
   1. **F call:** a 5-min close 737.69–738.44 on volume ≥ 1.0× the 10-bar avg (or 0.7× with QQQ through its own range high), bar ≤ $1 → calls ≤ $96. Stop: midpoint 736.58 or bar low, whichever is closer, − $0.10 (≥ $0.40). Target 742.13.
   2. **F put:** a 5-min close 734.72–735.47, same volume rule → puts ≤ $96. Stop: midpoint or bar high + $0.10 (≥ $0.40). Target 731.03.
   3. **A2 put (shadow only, to 11:00):** a 1-min close < 734.78, retest → puts.
+
+**11:12 check.**
+- **Replay:** nothing fired. A2 window closed at 11:00 (no put break; low since 9:45 is 735.47). F: closes 736.10 / 735.85 / 735.75, inside 735.47–737.69.
+- **SPY** 735.75, drifting under a flat VWAP (≈ 736.1). F range intact (≈ 72 minutes). No B/C/E trigger. No open trades.
+- **ARMED to 11:27:** (1) F call: a 5-min close 737.69–738.44, volume ≥ 1.0× (or 0.7× with QQQ through its range high), bar ≤ $1 → calls ≤ $96; stop midpoint 736.58 or bar low − $0.10 (≥ $0.40); target 742.13. (2) F put: a 5-min close 734.72–735.47, same volume rule → puts ≤ $96; stop midpoint or bar high + $0.10 (≥ $0.40); target 731.03.
