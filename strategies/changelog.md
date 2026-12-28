@@ -420,3 +420,9 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - Owner decisions still open: swoop stop = wick ± $0.10; A2 range cap ~$3.50; budget vs premium floor (the A2 floor made today's best signal a shadow); trimming the afternoon checks.
 - **Graduation check:** 76 paper trades (≥ 10 ✓). A-grade trades: 2 (10/6 +$13.50; #77 −$25) → net −$11.50, **not profitable**. Overall 32W/43L, −$420.02. **NOT PASSED.** Keep paper trading.
 - **No playbook changes today.**
+
+## 2026-12-28 EOD observations
+- **#78 A2 break-and-retest call −$79:** the break closed only $0.02 through S1 737.51, and S1 then capped the trade. That is the 4th break-and-retest loss with a level at or just beyond the entry (12/14, 12/21, 12/22, 12/28).
+  - **Level-in-the-way filter tally (n = 9):** it would skip 4 losers (12/14, 12/21, 12/22, 12/28: −$368) and 2 winners (#74 +$110, 12/24 shadow +$78) → net +$180 for the filter. Still under 20: **no change.** It stays the top replay priority.
+- **A2 break-and-retest record:** 5 counted (1W/4L, −$258) plus 4 shadows (+$81.5). 9 signals, net −$176.5. Worth an owner review alongside the level filter.
+- **No playbook changes today.**

@@ -12513,3 +12513,9 @@ Market data and analysis only, not investment advice.
 **11:42 check (last entry check).**
 - **Replay:** no F trigger (closes 736.23 / 736.75 / 736.39). Range 735.47–737.69 intact (≈ 100 min). SPY 736.4. No open trades.
 - **ARMED to 11:45 (the 11:40 bar only):** F call: a 5-min close 737.69–738.44; F put: a 5-min close 734.72–735.47 (volume ≥ 1.0×, bar ≤ $1, premium ≤ $96). After 11:45: no new entries.
+
+**EOD 12/28.** 1 counted trade: **#78 A2 call −$79** (est.). Day **−$79**. No shadows.
+- **A2:** range 734.78–737.34 ($2.56; the low tagged S2 734.79). Call break 10:14 (737.53, through S1 737.51 by $0.02), retest 10:20 (low 737.22, close 737.46) → 737C @ $1.29. S1 capped it (737.40 at 10:30); a slow fade stopped it at 10:46 (735.955) → ≈ $0.50. No put break.
+- **Day:** a gap down to the PDL, an S2 tag at 9:43 that held, then a 734.78–739.12 grind, tight until 1:20 and then up to a 739.12 high (2:20), closing ≈ 737.75 (−0.3%; QQQ 677.44, −0.5%). The F squeeze 735.47–737.69 broke up at ≈ 1:20, after the cutoff.
+- **Scoreboard:** **77 trades, 32W/44L/1 scratch, −$499.02.** A2 counted 14 (1W/13L, −$735). A2 break-and-retest: 5 counted (1W/4L, −$258), 4 shadows (+$81.5).
+  - Week (12/28–12/31): **−$79** ($171 left). Jan 1 closed.

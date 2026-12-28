@@ -603,3 +603,6 @@ Pattern: two C-grade F shadows in a row have won (11/10 +0.96R, 11/12 +2.7R), bo
 
 ### 2026-12-24 (half day)
 No move of $2.50+ within an hour between 9:45 and 1:00 (post-9:45 range 737.90–740.47, $2.57 over three hours). Nothing to log.
+
+### 2026-12-28
+No move of $2.50+ within an hour between 9:45 and 2:30 (post-9:45 range 734.78–739.12, a slow grind; the largest one-hour swing was ≈ $1.5). Nothing to log.
