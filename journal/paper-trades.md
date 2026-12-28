@@ -12509,3 +12509,7 @@ Market data and analysis only, not investment advice.
 **11:27 check.**
 - **Replay:** no F trigger (closes 736.22 / 736.31 / 736.18, inside 735.47–737.69). SPY 736.2 on VWAP; QQQ 674.4 flat. No open trades.
 - **ARMED to 11:42:** the same two F lines (call: a 5-min close 737.69–738.44; put: a 5-min close 734.72–735.47; volume ≥ 1.0×; bar ≤ $1; premium ≤ $96; stops/targets as at 10:57).
+
+**11:42 check (last entry check).**
+- **Replay:** no F trigger (closes 736.23 / 736.75 / 736.39). Range 735.47–737.69 intact (≈ 100 min). SPY 736.4. No open trades.
+- **ARMED to 11:45 (the 11:40 bar only):** F call: a 5-min close 737.69–738.44; F put: a 5-min close 734.72–735.47 (volume ≥ 1.0×, bar ≤ $1, premium ≤ $96). After 11:45: no new entries.
