@@ -12457,3 +12457,13 @@ Market data and analysis only, not investment advice.
   1. **A2 put:** a 1-min close < 734.78 (through S2 too), retest, close back under → puts $1.25–1.75 (stop 736.16).
   2. **A2 call:** a 1-min close > 737.34, retest, close back over → calls $1.25–1.75 (stop 735.96). S1 737.51 is $0.17 above (log it).
   3. **Swoop (to 10:15):** a poke under 734.78 that closes back inside → calls; a poke over 737.34 that closes back inside → puts. Stop: wick ± $0.10.
+
+**10:12 check.**
+- **Replay:** nothing fired. A2: no 1-min close past 734.78 / 737.34 (range since 9:45: 735.47–737.16). No swoop.
+- **SPY** 737.16, lifting off a flat VWAP 735.94 (10:10–10:11: +$1 on rising volume), $0.18 under the A2 high and $0.35 under S1 737.51. QQQ ≈ 675, back over its VWAP 674.40 (now agreeing).
+- **B/C/E:** the 10:05 bar's VWAP reclaim (close 736.19) came on light volume with VWAP flat: no E. No trade.
+- **4H:** first candle, early. **F:** 734.78–737.34 is the day range so far; no 45-minute squeeze under $2.50 yet.
+- **ARMED to 10:27:**
+  1. **A2 call:** a 1-min close > 737.34, retest, close back over → calls $1.25–1.75 (stop 735.96). S1 737.51 just above (log it).
+  2. **E call:** a 5-min close 737.51–737.81 (through S1) on volume ≥ 1.0× the 10-bar avg, ADX ≥ 20 rising, QQQ over its VWAP, bar ≤ $1, R/R ≥ 1.5 to the pivot 738.99 → calls ≤ $100.
+  3. **A2 put:** a 1-min close < 734.78, retest, close back under → puts (stop 736.16).
