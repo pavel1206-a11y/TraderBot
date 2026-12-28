@@ -12481,3 +12481,11 @@ Market data and analysis only, not investment advice.
 - **ARMED to 10:42:**
   1. **#78:** stop SPY ≤ 735.96; half at $1.94; then trail one 5-min bar; out by 11:30.
   2. **A2 put (other direction):** a 1-min close < 734.78, retest, close back under → puts (one per direction; stop 736.16).
+
+**10:42 check.**
+- **#78 A2 call (737C @ $1.29):** still open. SPY stalled under S1 (high 737.40 at 10:30) and slipped to 736.56; 737C ≈ **$0.72 (−44%)**, mostly decay plus the fade. Stop SPY 735.96 not hit (low since entry 736.56). Time exit 11:30.
+- **Replay:** A2 put no (low 736.56).
+- **F (context):** 735.47–737.69 ($2.22) since 10:00; 45 minutes at ≈ 10:45, F window from 11:00.
+- **ARMED to 10:57:**
+  1. **#78:** stop SPY ≤ 735.96; half at $1.94; trail one 5-min bar; out by 11:30.
+  2. **A2 put:** a 1-min close < 734.78, retest, close back under → puts (stop 736.16).
