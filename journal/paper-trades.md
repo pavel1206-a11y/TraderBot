@@ -12420,3 +12420,21 @@ Market data and analysis only, not investment advice.
 - **Day:** a gap over both PDHs, a grind to 740.47 against R2 (≈ 6 tags), and a close of 740.11 (+0.8%; QQQ 680.77, +0.5%). #77, the F breakout over the 739.02–740.165 squeeze, failed in 12 minutes on 0.98× volume with RSI 76.
 - **Scoreboard:** **76 trades, 32W/43L/1 scratch, −$420.02.** A2 counted 13 (1W/12L, −$656). A2 break-and-retest: 4 counted (1W/3L, −$179), 4 shadows (+$81.5). Other shadows this week: 12/23 B (≈ −$16).
   - **Week 12/21–12/24: −$187** (0W/3L: #75 −$98, #76 −$64, #77 −$25). Weekly limit $250 not hit. Dec 25 closed.
+
+## 2026-12-28 (Mon)
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **740.47** / PDL **736.27**, close 740.23.
+  - Pre-market 736.25: **at the PDL ($0.02 under)**. Pre-market range 735.09–736.65.
+- **QQQ:** PDH **683.49** / PDL **678.54**, close 680.84.
+  - Pre-market 675.52: **under the PDL by $3.02** and under its S2. Pre-market range 672.76–675.00.
+- **Pivots:**
+  - SPY: P 738.99, R1 741.71, R2 743.19, S1 737.51, S2 734.79.
+  - QQQ: P 680.96, R1 683.37, R2 685.91, S1 678.42, S2 676.01.
+- **SMAs:**
+  - SPY: 20-day 722.45, 50-day 738.61 (pre-market under it).
+  - QQQ: 20-day 657.03, 50-day 672.84.
+- **Bias: bearish (mild).** A gap down of ≈ 0.5% (SPY) / 0.8% (QQQ); QQQ leads, already under its PDL. Holiday-week volume likely thin.
+  - **Watch:** a PDL 736.27 sweep-and-reclaim (calls back toward S1 737.51 / the pivot) vs a breakdown toward S2 734.79.
+- **Events:** no scheduled release confirmed for today (the search found no 2026 calendar for this week). Jan 1 closed.
+- **New week:** loss budget resets to $250, so A2 counts again (≥ $125 floor). Daily limit $175. Mark the 9:30–9:45 high, low and midpoint.
