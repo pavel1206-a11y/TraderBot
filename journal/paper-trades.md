@@ -12447,3 +12447,13 @@ Market data and analysis only, not investment advice.
   1. **A2 put:** a 1-min close under the range low (≈ 735.11), retest, close back under → puts $1.25–1.75. Stop: midpoint + $0.10. S2 734.79 is ≈ $0.32 below (a level in the way; log it).
   2. **A2 call:** a 1-min close over the range high (≈ 737.34, also back over the PDL), retest, close back over → calls. Stop: midpoint − $0.10.
   3. **Swoop (to 10:15):** a poke under the low (or through S2) that closes back inside → calls; a poke over the high closing back inside → puts. Stop: wick ± $0.10.
+
+**9:57 check.**
+- **A2 range (final 9:30–9:45):** **734.78–737.34** ($2.56). Midpoint **736.06** → put stop 736.16 / call stop 735.96.
+  - The low was set at 9:43–9:44 (734.78, **S2 734.79 tagged** and held). After 9:45: low 734.78 (9:45, an exact retest of the low, closed 735.36), high 736.21. **No break, no swoop.** Nothing to replay.
+- **SPY** 735.95, sitting on VWAP 735.94 (flat). QQQ ≈ 674, under its VWAP 674.25. Mixed: no B/C/E trigger (price on VWAP = chop filter).
+- **4H:** first candle, early. **F:** no 45-minute range yet.
+- **ARMED to 10:12** (A2 counts; week budget $250):
+  1. **A2 put:** a 1-min close < 734.78 (through S2 too), retest, close back under → puts $1.25–1.75 (stop 736.16).
+  2. **A2 call:** a 1-min close > 737.34, retest, close back over → calls $1.25–1.75 (stop 735.96). S1 737.51 is $0.17 above (log it).
+  3. **Swoop (to 10:15):** a poke under 734.78 that closes back inside → calls; a poke over 737.34 that closes back inside → puts. Stop: wick ± $0.10.
