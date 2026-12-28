@@ -12489,3 +12489,14 @@ Market data and analysis only, not investment advice.
 - **ARMED to 10:57:**
   1. **#78:** stop SPY ≤ 735.96; half at $1.94; trail one 5-min bar; out by 11:30.
   2. **A2 put:** a 1-min close < 734.78, retest, close back under → puts (stop 736.16).
+
+**10:57 check.**
+- **#78 A2 call (737C @ $1.29): STOPPED 10:46.** SPY 735.955 (10:46 low) touched the 735.96 stop, then 735.89 at 10:47. Option ≈ **$0.50** at the stop (10:46 bar $0.58 → $0.50; est.) → **−$79.** Best after entry was $1.28 (10:20); never near the $1.94 half.
+  - Lesson: the break came through S1 737.51 by only $0.02 on the close, then S1 capped every bounce (737.40 at 10:30). Another A2 entry with a level right at the entry.
+- **Day:** −$79. **Week:** −$79 ($171 left of $250). **Daily limit:** $175 − $79 = **$96 left**, so a new A2 ($125–175 premium) can only be a shadow today; B/C/E/F count only if premium ≤ $96.
+- **Scoreboard:** **77 trades, 32W/44L/1 scratch, −$499.02.** A2 counted 14 (1W/13L, −$735). A2 break-and-retest: 5 counted (1W/4L, −$258).
+- **SPY** 736.0 on VWAP (≈ 736.1, flat). **F:** range **735.47–737.69** ($2.22), held ≈ 57 minutes (since 10:00). Valid from 11:00.
+- **ARMED to 11:12:**
+  1. **F call:** a 5-min close 737.69–738.44 on volume ≥ 1.0× the 10-bar avg (or 0.7× with QQQ through its own range high), bar ≤ $1 → calls ≤ $96. Stop: midpoint 736.58 or bar low, whichever is closer, − $0.10 (≥ $0.40). Target 742.13.
+  2. **F put:** a 5-min close 734.72–735.47, same volume rule → puts ≤ $96. Stop: midpoint or bar high + $0.10 (≥ $0.40). Target 731.03.
+  3. **A2 put (shadow only, to 11:00):** a 1-min close < 734.78, retest → puts.
