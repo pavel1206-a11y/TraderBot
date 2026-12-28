@@ -12438,3 +12438,12 @@ Market data and analysis only, not investment advice.
   - **Watch:** a PDL 736.27 sweep-and-reclaim (calls back toward S1 737.51 / the pivot) vs a breakdown toward S2 734.79.
 - **Events:** no scheduled release confirmed for today (the search found no 2026 calendar for this week). Jan 1 closed.
 - **New week:** loss budget resets to $250, so A2 counts again (≥ $125 floor). Daily limit $175. Mark the 9:30–9:45 high, low and midpoint.
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 735.11–737.34 (≈ $2.23; midpoint ≈ 736.23). Last 735.30, at the low.
+  - Opened 736.53 at the PDL 736.27, poked to 737.34 (short of S1 737.51), then lost the PDL at 9:35 and has stepped lower since.
+- **QQQ:** 673.15–676.44, last 673.25 at its low, $5.4 under its PDL. Confirms the downside.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 **counts**, week budget $250):
+  1. **A2 put:** a 1-min close under the range low (≈ 735.11), retest, close back under → puts $1.25–1.75. Stop: midpoint + $0.10. S2 734.79 is ≈ $0.32 below (a level in the way; log it).
+  2. **A2 call:** a 1-min close over the range high (≈ 737.34, also back over the PDL), retest, close back over → calls. Stop: midpoint − $0.10.
+  3. **Swoop (to 10:15):** a poke under the low (or through S2) that closes back inside → calls; a poke over the high closing back inside → puts. Stop: wick ± $0.10.
