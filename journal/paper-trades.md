@@ -12598,3 +12598,7 @@ Market data and analysis only, not investment advice.
 - **Day:** +$55. **Week:** −$24 ($226 left).
 - **Scoreboard:** **78 trades, 33W/44L/1 scratch, −$444.02.** A2 counted 15 (2W/13L, −$680). A2 break-and-retest: 6 counted (2W/4L, −$203), 4 shadows (+$81.5).
 - No open trades. No new entries armed (A2 used both ways: the put filled; the call is void). The 11:42 check is the last entry check.
+
+**11:42 check (last entry check).**
+- No open trades. SPY 736.44, holding a 736.22–736.80 box since 10:55 (F: ≈ 47 minutes, $0.58 wide).
+- **ARMED to 11:45 (the 11:40 bar only):** F call: a 5-min close 736.80–737.55; F put: a 5-min close 735.47–736.22 (volume ≥ 1.0×, bar ≤ $1, premium ≤ $175 day budget). After 11:45: no new entries.
