@@ -12586,3 +12586,7 @@ Market data and analysis only, not investment advice.
   - **Runner:** trails one 5-min bar. Stop = over the last completed 5-min bar's high (10:50 bar: 737.11). SPY low 736.25 (10:56); 738P ≈ $1.63 now. Time exit 11:30.
 - **SPY** 736.63, under a falling VWAP. S1 735.87 next.
 - **ARMED to 11:12:** #79 runner: stop SPY > the prior 5-min bar's high (737.11 now; it moves down with each new bar); out by 11:30. No new A2 (one per direction; the call side is void after the put broke).
+
+**11:12 check.**
+- **#79 runner (738P, half already sold at $1.82):** trail held. 5-min highs stepped down (10:55 736.63 → 11:00 736.61 → 11:05 736.595); no bar traded over the prior bar's high. SPY 736.35 (low 736.22), 738P ≈ **$1.85 (+53%)**. Trail stop now SPY > 736.595. **Time exit 11:30.**
+- **SPY** coiling 736.22–736.63 over S1 735.87, under VWAP. No new entries (A2 used; nothing else armed).
