@@ -12563,3 +12563,15 @@ Market data and analysis only, not investment advice.
 - **ARMED to 10:27:**
   1. **A2 put retest:** a 1-min bar whose high is ≥ 737.50 and that closes back < 737.50 → puts $1.25–1.75 (stop 738.19; S1 735.87 is $1.6 below, the first target zone). Void on a 1-min close > 738.19.
   2. **A2 call:** no longer live unless the put is voided (a close > 738.67 would also void the put).
+
+**10:27 check.**
+- **#79 A2 put break and retest (armed, replayed) — COUNTED.**
+  - **Break 10:11:** a 1-min close 737.23 under the range low / pivot 737.50.
+  - **Retest:** 10:16 high 737.57 wicked over the level but closed 737.515 (over it, so no entry). **10:17:** high 737.52 touched the level and closed **737.41** back under → entry at the 10:17 close. No 1-min close over the 738.19 stop before it.
+  - **0DTE checklist:** 1 ✓ under VWAP ≈ 738.1, now sloping down; 2 ✓ lower highs/lows since 9:59 (738.63 → 738.44 → 737.57) plus the close through the range low; 3 ✓ no scheduled event; 4 ✓ $121 ≤ $175 cap, the day $175 and week $171 budgets.
+  - **Contract:** SPY 12/29 **738P @ $1.21** (10:17 bar close $1.20 + $0.01). **Flag:** $0.04 under the owner's $1.25–1.75 band. 739P was $1.91 (over the band), so no strike sat inside it; I took the nearer, cheaper one (less risk than the band allows). Risk $121.
+  - **Stop:** SPY 738.19 (midpoint 738.09 + $0.10). **Half at +50% = $1.82**; trail the rest one 5-min bar; out by 11:30.
+  - **Level ahead:** S1 735.87 ($1.54 below the entry).
+  - **Play-forward:** SPY fell to 736.655 (10:22); 738P high **$1.72** (10:22), $0.10 short of the half. Now SPY 737.26, 738P ≈ $1.27 (+5%). Stop not threatened.
+- **ARMED to 10:42:**
+  1. **#79:** stop SPY ≥ 738.19; half at $1.82; then trail one 5-min bar; out by 11:30.
