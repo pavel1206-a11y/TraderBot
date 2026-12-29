@@ -12519,3 +12519,21 @@ Market data and analysis only, not investment advice.
 - **Day:** a gap down to the PDL, an S2 tag at 9:43 that held, then a 734.78–739.12 grind, tight until 1:20 and then up to a 739.12 high (2:20), closing ≈ 737.75 (−0.3%; QQQ 677.44, −0.5%). The F squeeze 735.47–737.69 broke up at ≈ 1:20, after the cutoff.
 - **Scoreboard:** **77 trades, 32W/44L/1 scratch, −$499.02.** A2 counted 14 (1W/13L, −$735). A2 break-and-retest: 5 counted (1W/4L, −$258), 4 shadows (+$81.5).
   - Week (12/28–12/31): **−$79** ($171 left). Jan 1 closed.
+
+## 2026-12-29 (Tue)
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **739.12** / PDL **734.78**, close 738.58.
+  - Pre-market 738.24: **between, $0.88 under the PDH**. Pre-market range 737.43–738.80.
+- **QQQ:** PDH **679.38** / PDL **672.19**, close 678.67.
+  - Pre-market 677.46: **between, $1.92 under the PDH**. Pre-market range 676.09–679.48.
+- **Pivots:**
+  - SPY: P 737.49, R1 740.21, R2 741.83, S1 735.87, S2 733.15.
+  - QQQ: P 676.75, R1 681.30, R2 683.94, S1 674.11, S2 669.56.
+- **SMAs:**
+  - SPY: 20-day 722.96, 50-day 737.95 (just over it).
+  - QQQ: 20-day 658.41, 50-day 671.86.
+- **Bias: none.** A small dip from yesterday's close; SPY is over its pivot and 50-day, under the PDH. Thin year-end tape.
+  - **Watch:** a PDH 739.12 break (calls toward R1 740.21) vs a loss of the pivot 737.49 (puts toward S1 735.87).
+- **Events:** none confirmed for today (the searches returned only 2025 coverage). Jan 1 closed.
+- **A2:** mark the 9:30–9:45 high, low and midpoint. Counts (week −$79, $171 left; daily $175).
