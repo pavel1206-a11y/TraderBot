@@ -12602,3 +12602,9 @@ Market data and analysis only, not investment advice.
 **11:42 check (last entry check).**
 - No open trades. SPY 736.44, holding a 736.22–736.80 box since 10:55 (F: ≈ 47 minutes, $0.58 wide).
 - **ARMED to 11:45 (the 11:40 bar only):** F call: a 5-min close 736.80–737.55; F put: a 5-min close 735.47–736.22 (volume ≥ 1.0×, bar ≤ $1, premium ≤ $175 day budget). After 11:45: no new entries.
+
+**EOD 12/29.** 1 counted trade: **#79 A2 put +$55** (est.; half $1.82, runner ≈ $1.70). Day **+$55**.
+- **A2:** range 737.50–738.67 ($1.17, narrow; the low was the pivot). Put break 10:11 (737.23), retest 10:17 (high 737.52, close 737.41) → 738P @ $1.21 ($0.04 under the band; flagged). Half filled 10:54 at $1.82 as SPY reached 736.39; the runner trailed out at 11:15 ≈ $1.70. The call side never broke.
+- **Day:** a slow bleed from the 738.67 high to 734.55 (1:40), closing ≈ 736.2 (−0.3%; QQQ 674.28, −0.6%). S1 735.87 gave way after the cutoff.
+- **Scoreboard:** **78 trades, 33W/44L/1 scratch, −$444.02.** A2 counted 15 (2W/13L, −$680). A2 break-and-retest: 6 counted (2W/4L, −$203), 4 shadows (+$81.5).
+  - Week (12/28–12/31): **−$24** ($226 left).

@@ -606,3 +606,6 @@ No move of $2.50+ within an hour between 9:45 and 1:00 (post-9:45 range 737.90�
 
 ### 2026-12-28
 No move of $2.50+ within an hour between 9:45 and 2:30 (post-9:45 range 734.78–739.12, a slow grind; the largest one-hour swing was ≈ $1.5). Nothing to log.
+
+### 2026-12-29
+No move of $2.50+ within an hour between 9:45 and 2:30 (a slow bleed 738.67 → 734.55 over four hours; the largest one-hour swing was ≈ $2.0). Nothing to log.

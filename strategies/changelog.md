@@ -426,3 +426,9 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - **Level-in-the-way filter tally (n = 9):** it would skip 4 losers (12/14, 12/21, 12/22, 12/28: −$368) and 2 winners (#74 +$110, 12/24 shadow +$78) → net +$180 for the filter. Still under 20: **no change.** It stays the top replay priority.
 - **A2 break-and-retest record:** 5 counted (1W/4L, −$258) plus 4 shadows (+$81.5). 9 signals, net −$176.5. Worth an owner review alongside the level filter.
 - **No playbook changes today.**
+
+## 2026-12-29 EOD observations
+- **#79 A2 break-and-retest put +$55:** the break was through the pivot (the range low), with $1.54 of room to S1. There was **no level in the way**. It counts on the filter's side: the level-in-the-way tally is now n = 10, with entries where no level was in the way winning (#79) and those with one losing 4 of 6.
+  - Filter tally: skip 4 losers (−$368) and 2 winners (+$188) → net +$180. Still under 20: **no change**.
+- **Contract band:** 738P was $1.21, $0.04 under the owner's $1.25–1.75 band, and the next strike was $1.91. The band is narrower than one strike step on low-volatility days. Owner question: allow the nearest strike when no strike sits inside the band?
+- **No playbook changes today.**
