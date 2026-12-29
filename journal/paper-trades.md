@@ -12590,3 +12590,11 @@ Market data and analysis only, not investment advice.
 **11:12 check.**
 - **#79 runner (738P, half already sold at $1.82):** trail held. 5-min highs stepped down (10:55 736.63 → 11:00 736.61 → 11:05 736.595); no bar traded over the prior bar's high. SPY 736.35 (low 736.22), 738P ≈ **$1.85 (+53%)**. Trail stop now SPY > 736.595. **Time exit 11:30.**
 - **SPY** coiling 736.22–736.63 over S1 735.87, under VWAP. No new entries (A2 used; nothing else armed).
+
+**11:27 check.**
+- **#79 A2 put (738P @ $1.21): CLOSED.** The runner's trail (over the 11:10 bar high 736.50) was hit at 11:15 (SPY 736.67). Option ≈ **$1.70** at the trail (11:15 bar $1.86 → $1.60; est.).
+  - Half $1.82 (+$30.50) + runner ≈ $1.70 (+$24.50) = **≈ +$55.**
+  - Lesson: a clean break and retest under a level (the pivot), on rising volume, with S1 well below as room. The opposite of the 4 "level at the entry" losses.
+- **Day:** +$55. **Week:** −$24 ($226 left).
+- **Scoreboard:** **78 trades, 33W/44L/1 scratch, −$444.02.** A2 counted 15 (2W/13L, −$680). A2 break-and-retest: 6 counted (2W/4L, −$203), 4 shadows (+$81.5).
+- No open trades. No new entries armed (A2 used both ways: the put filled; the call is void). The 11:42 check is the last entry check.
