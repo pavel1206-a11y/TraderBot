@@ -12555,3 +12555,11 @@ Market data and analysis only, not investment advice.
   1. **A2 call:** a 1-min close > 738.67, retest, close back over → calls $1.25–1.75 (stop 737.99). PDH 739.12 is $0.45 above (log it).
   2. **A2 put:** a 1-min close < 737.50 (the pivot), retest, close back under → puts $1.25–1.75 (stop 738.19).
   3. **Swoop (to 10:15):** a poke past 738.67 / 737.50 (or a PDH sweep) closing back inside → the other way; stop wick ± $0.10.
+
+**10:12 check.**
+- **A2 put BREAK at 10:11:** a 1-min close **737.23** under the range low / pivot 737.50 (54k volume, the heaviest minute since 9:41). **No retest yet**, so no entry. A 1-min close over the 738.19 stop before a retest voids it.
+  - The call side never broke (high since 9:45 738.63, under 738.67). No swoop.
+- **SPY** 737.23, now under VWAP ≈ 738.1. QQQ slipping with it.
+- **ARMED to 10:27:**
+  1. **A2 put retest:** a 1-min bar whose high is ≥ 737.50 and that closes back < 737.50 → puts $1.25–1.75 (stop 738.19; S1 735.87 is $1.6 below, the first target zone). Void on a 1-min close > 738.19.
+  2. **A2 call:** no longer live unless the put is voided (a close > 738.67 would also void the put).
