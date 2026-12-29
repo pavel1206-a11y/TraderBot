@@ -12580,3 +12580,9 @@ Market data and analysis only, not investment advice.
 - **#79 A2 put (738P @ $1.21):** still open. SPY stalled at 737.14–737.59, pinned just under the 737.50 break level; 738P ≈ **$1.14 (−6%)**. Stop 738.19 not threatened (high since entry 737.59). Half $1.82 not hit. Time exit 11:30.
 - **SPY** 737.36, under a now-flat VWAP. No other trigger.
 - **ARMED to 10:57:** #79: stop SPY ≥ 738.19; half at $1.82; trail one 5-min bar; out by 11:30.
+
+**10:57 check.**
+- **#79 A2 put (738P @ $1.21): HALF SOLD at $1.82** (10:54, bar high $1.83) as SPY broke to 736.39 → **+$30.50 on the half.**
+  - **Runner:** trails one 5-min bar. Stop = over the last completed 5-min bar's high (10:50 bar: 737.11). SPY low 736.25 (10:56); 738P ≈ $1.63 now. Time exit 11:30.
+- **SPY** 736.63, under a falling VWAP. S1 735.87 next.
+- **ARMED to 11:12:** #79 runner: stop SPY > the prior 5-min bar's high (737.11 now; it moves down with each new bar); out by 11:30. No new A2 (one per direction; the call side is void after the put broke).
