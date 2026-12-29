@@ -12545,3 +12545,13 @@ Market data and analysis only, not investment advice.
   1. **A2 call:** a 1-min close over the range high (≈ 738.67), retest, close back over → calls $1.25–1.75. Stop: midpoint − $0.10. The PDH 739.12 is ≈ $0.45 above (a level in the way; log it).
   2. **A2 put:** a 1-min close under the range low (≈ 737.50, also the pivot), retest, close back under → puts. Stop: midpoint + $0.10.
   3. **Swoop (to 10:15):** a poke past either mark (or a PDH 739.12 sweep) that closes back inside → the other way. Stop: wick ± $0.10.
+
+**9:57 check.**
+- **A2 range (final 9:30–9:45):** **737.50–738.67** ($1.17, very narrow). Midpoint **738.09** → call stop 737.99 / put stop 738.19 (the stops sit only ≈ $0.60 from the edges).
+  - After 9:45: 737.58–738.45. **No break, no swoop.** Nothing to replay.
+- **SPY** 738.20 on VWAP 738.17 (flat): chop, no B/C/E. QQQ 678-ish, around its VWAP 678.16.
+- **4H:** first candle, early. **F:** no 45-minute range yet (the whole day is $1.17 wide; it qualifies at ≈ 10:15).
+- **ARMED to 10:12:**
+  1. **A2 call:** a 1-min close > 738.67, retest, close back over → calls $1.25–1.75 (stop 737.99). PDH 739.12 is $0.45 above (log it).
+  2. **A2 put:** a 1-min close < 737.50 (the pivot), retest, close back under → puts $1.25–1.75 (stop 738.19).
+  3. **Swoop (to 10:15):** a poke past 738.67 / 737.50 (or a PDH sweep) closing back inside → the other way; stop wick ± $0.10.
