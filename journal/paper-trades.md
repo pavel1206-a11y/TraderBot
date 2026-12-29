@@ -12537,3 +12537,11 @@ Market data and analysis only, not investment advice.
   - **Watch:** a PDH 739.12 break (calls toward R1 740.21) vs a loss of the pivot 737.49 (puts toward S1 735.87).
 - **Events:** none confirmed for today (the searches returned only 2025 coverage). Jan 1 closed.
 - **A2:** mark the 9:30–9:45 high, low and midpoint. Counts (week −$79, $171 left; daily $175).
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 737.50–738.67 (≈ $1.17, very narrow; midpoint ≈ 738.09). Last 738.53. The open tagged the pivot 737.49 and held.
+- **QQQ:** 676.38–679.30, last 678.95, right under its PDH 679.38. Leaning up.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 counts):
+  1. **A2 call:** a 1-min close over the range high (≈ 738.67), retest, close back over → calls $1.25–1.75. Stop: midpoint − $0.10. The PDH 739.12 is ≈ $0.45 above (a level in the way; log it).
+  2. **A2 put:** a 1-min close under the range low (≈ 737.50, also the pivot), retest, close back under → puts. Stop: midpoint + $0.10.
+  3. **Swoop (to 10:15):** a poke past either mark (or a PDH 739.12 sweep) that closes back inside → the other way. Stop: wick ± $0.10.
