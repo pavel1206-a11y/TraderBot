@@ -12680,3 +12680,12 @@ Market data and analysis only, not investment advice.
 - **ARMED to 11:12:**
   1. **B put:** a 5-min high ≥ 9 EMA (≈ 734.4) and a close back under, VWAP falling, R/R ≥ 1.5 to 732.97 → puts ≤ $175.
   2. **E put:** a 5-min close 732.67–732.97 (under the double low) on volume ≥ 1.0×, bar ≤ $1, QQQ under 671.74 → puts ≤ $175.
+
+**11:12 check.**
+- **Replay:**
+  - **E put (11:05 bar):** closed **732.67**, at the edge of the band under the double low, on 1.13× volume (168.7k vs ≈ 149.5k avg), bar $0.92. **Did not fire as written:** QQQ closed 671.83, not under 671.74. R/R also fails: S2 732.38 is only $0.29 below the close against a ≥ $0.40 stop. No trade.
+  - **B put:** highs 733.76 / 733.79 / 733.50 stayed under the 9 EMA (734.24 → 733.79). No.
+- **SPY** 732.67, at new lows, under a falling VWAP 735.15. QQQ 671.83. No open trades.
+- **ARMED to 11:27:**
+  1. **E put:** a 5-min close 732.08–732.38 (through S2) on volume ≥ 1.0×, bar ≤ $1, QQQ also lower, R/R ≥ 1.5 to S3 730.21 → puts ≤ $175.
+  2. **B put:** a 5-min high ≥ 9 EMA (≈ 733.6) and a close back under, VWAP falling → puts ≤ $175.
