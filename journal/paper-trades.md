@@ -12626,3 +12626,11 @@ Market data and analysis only, not investment advice.
   - **Watch:** the 50-day 737.41 and the PDH 738.67 / R1 738.44 overhead (calls on a break and retest) vs a fade back under the pivot 736.50.
 - **Events:** **FOMC minutes at 2:00 PM ET** (previews: markets price ≈ 85% odds of a January hike). That is after the 11:45 cutoff and the 11:30 A2 exit, so it doesn't rule out the morning. Jan 1 closed.
 - **A2:** mark the 9:30–9:45 high, low and midpoint. Counts (week −$24, $226 left; daily $175).
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:41:** 735.76–736.87 (≈ $1.11, very narrow; midpoint ≈ 736.32). Last 736.36, on the pivot 736.50. The pre-market bounce (737.17) faded at the open.
+- **QQQ:** 675.03–677.36, last 675.62, fading from its open. Mildly soft.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 counts):
+  1. **A2 call:** a 1-min close over the range high (≈ 736.87), retest, close back over → calls $1.25–1.75. Stop: midpoint − $0.10. The 50-day 737.41 is ≈ $0.54 above (a level in the way; log it).
+  2. **A2 put:** a 1-min close under the range low (≈ 735.76), retest, close back under → puts. Stop: midpoint + $0.10. S1 734.32 is $1.44 below (room).
+  3. **Swoop (to 10:15):** a poke past either mark that closes back inside → the other way. Stop: wick ± $0.10.
