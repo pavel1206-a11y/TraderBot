@@ -12634,3 +12634,17 @@ Market data and analysis only, not investment advice.
   1. **A2 call:** a 1-min close over the range high (≈ 736.87), retest, close back over → calls $1.25–1.75. Stop: midpoint − $0.10. The 50-day 737.41 is ≈ $0.54 above (a level in the way; log it).
   2. **A2 put:** a 1-min close under the range low (≈ 735.76), retest, close back under → puts. Stop: midpoint + $0.10. S1 734.32 is $1.44 below (room).
   3. **Swoop (to 10:15):** a poke past either mark that closes back inside → the other way. Stop: wick ± $0.10.
+
+**9:57 check.**
+- **A2 range (final 9:30–9:45):** **735.76–736.87** ($1.11, very narrow). Midpoint **736.32** → call stop 736.22 / put stop 736.42.
+- **Replay (1-min):**
+  - **Swoop put signal at 9:45:** high 736.88 poked $0.01 over the range high and closed back inside (736.815).
+    - **Logged as a SHADOW, not counted.** The poke was one cent, tick noise rather than a real sweep. The next bar (9:46) then closed over the high, which conflicts with the read. And the contract was outside the band again: 737P $1.16; 738P ≈ $1.85.
+    - Shadow: **737P @ $1.16**, stop SPY 736.98 (wick + $0.10; the 9:48 high 736.976 missed it by $0.004). Its high was $1.69 (9:53), short of the $1.74 half. Now ≈ $1.23. Tracking to 11:30.
+  - **A2 call break at 9:46** (close 736.94), then **voided at 9:51** (a 1-min close 736.09 under the 736.22 stop before any retest closed back over). The 9:47–9:49 bars dipped to the level but closed under it.
+  - **A2 put:** no break (low 735.83 at 9:53 vs 735.76).
+- **SPY** 736.49 on VWAP 736.34 (flat). QQQ 675-ish under its VWAP 676.24. Chop: no B/C/E.
+- **ARMED to 10:12:**
+  1. **A2 put:** a 1-min close < 735.76, retest, close back under → puts $1.25–1.75 (stop 736.42). S1 734.32 below (room).
+  2. **Swoop call (to 10:15):** a poke under 735.76 that closes back inside → calls; stop wick − $0.10.
+  3. **Shadow 737P:** stop SPY ≥ 736.98; half at $1.74; out by 11:30.
