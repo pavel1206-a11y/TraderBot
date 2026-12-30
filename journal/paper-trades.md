@@ -12663,3 +12663,12 @@ Market data and analysis only, not investment advice.
 - **Replay:** A2 put no break (low 735.80; no 1-min close under 735.76). SPY 735.92, chopping 735.59–736.60 on a flat VWAP. No B/C/E (chop filter). No trades open.
 - **F:** range 735.59–736.98 since 9:45 ($1.39), ≈ 42 minutes; it qualifies at ≈ 10:30 (F window from 11:00).
 - **ARMED to 10:42:** (1) A2 put: a 1-min close < 735.76, retest, close back under → puts $1.25–1.75 (stop 736.42).
+
+**10:42 check.**
+- **A2 put BREAK at 10:28** (a 1-min close 735.47 under 735.76), then a straight run: 734.75 (10:31), through S1 734.32 (10:34), low **733.11** (10:37). **No retest**: every high since the break has stayed under 735.76 (max 735.47). No entry under the break-and-retest rule (the move left without us).
+- **E put check (10:35 bar):** the close 734.00 went through S1 734.32 on ≈ 2.4× volume, but the **bar range was $1.36 (> the $1 cap)** and the close was $0.32 past the level. Skipped under the no-chase rules.
+- **SPY** 733.56, well under VWAP; QQQ weak. A ≈ $2.9 drop since 10:24 (log for missed moves).
+- **ARMED to 10:57:**
+  1. **A2 put retest (window to 11:00):** a 1-min bar with high ≥ 735.76 that closes back under → puts $1.25–1.75 (stop 736.42). Far away now.
+  2. **E put:** a 5-min close 732.08–732.38 (through S2 732.38) on volume ≥ 1.0×, bar ≤ $1, QQQ also breaking, R/R ≥ 1.5 → puts ≤ $175.
+  3. **B put:** 5-min high ≥ 9 EMA (low ≤ EMA reversed: high ≥ EMA) and a close back under, VWAP falling → puts.
