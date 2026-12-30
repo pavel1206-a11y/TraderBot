@@ -12689,3 +12689,13 @@ Market data and analysis only, not investment advice.
 - **ARMED to 11:27:**
   1. **E put:** a 5-min close 732.08–732.38 (through S2) on volume ≥ 1.0×, bar ≤ $1, QQQ also lower, R/R ≥ 1.5 to S3 730.21 → puts ≤ $175.
   2. **B put:** a 5-min high ≥ 9 EMA (≈ 733.6) and a close back under, VWAP falling → puts ≤ $175.
+
+**11:27 check.**
+- **Replay, E put:**
+  - **Trigger met (11:10 bar):** close **732.22** through S2 732.38. Volume 145.3k is 0.93× the ≈ 156.5k average, but QQQ closed 671.31 through its own range low (≈ 671.69) on the same bar, so the 0.7× allowance applies ✓. Bar range $0.58 ✓.
+  - **No entry.** E enters at the close of the next 5-min bar *if it holds beyond the level*. The 11:15 bar closed **732.42, back over S2 by $0.04**. The 9 EMA pullback entry never came either (high 732.75 < EMA 733.27).
+- **B put:** no (highs under the 9 EMA).
+- **SPY** 731.90 (the 11:20 bar so far), pushing new lows under S2; QQQ 670.99 at lows. No open trades.
+- **ARMED to 11:42 (last; entries until 11:45):**
+  1. **E put (re-trigger):** a 5-min close 731.63–732.38 (S2, extended band) on volume ≥ 1.0× (no 0.7× allowance in the extended band) with QQQ closing under 671.16, bar ≤ $1; entry at the next bar's close if it holds under 732.38. Stop: the swing stop (≥ $0.40). Target S3 730.21; R/R ≥ 1.5 → puts ≤ $175.
+  2. **B put:** a 5-min high ≥ 9 EMA (≈ 733.0) and a close back under → puts ≤ $175.
