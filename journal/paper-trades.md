@@ -12648,3 +12648,13 @@ Market data and analysis only, not investment advice.
   1. **A2 put:** a 1-min close < 735.76, retest, close back under → puts $1.25–1.75 (stop 736.42). S1 734.32 below (room).
   2. **Swoop call (to 10:15):** a poke under 735.76 that closes back inside → calls; stop wick − $0.10.
   3. **Shadow 737P:** stop SPY ≥ 736.98; half at $1.74; out by 11:30.
+
+**10:12 check.**
+- **Shadow 737P (swoop put, @ $1.16):** half at **$1.74** filled at 10:02 (bar high $1.82) as SPY hit 735.59. The runner trailed out at 10:10 (SPY 736.13 over the 10:05 bar high 735.98) ≈ **$1.46**. **Shadow ≈ +$44** ($29 + $15). Not counted.
+- **Replay:**
+  - **A2 put:** no break. The low was 735.59 (10:02), but no 1-min close came under 735.76 (closest 735.765 at 10:04).
+  - **Swoop call signal at 10:02:** low 735.59 poked under 735.76 and closed back inside (735.865). **0DTE checklist item 2 = NO.** The 5-min structure is lower highs and lower lows (9:45 736.98 → 9:50 736.67 → 9:55 736.54 → 10:00 736.31); the swoop is exempt only from item 1. **No trade.**
+- **SPY** 735.88, under a flat VWAP ≈ 736.3, pinned to the range low. QQQ soft.
+- **ARMED to 10:27:**
+  1. **A2 put:** a 1-min close < 735.76, retest, close back under → puts $1.25–1.75 (stop 736.42). S1 734.32 below.
+  2. **A2 call:** voided earlier today (one per direction; no re-arm).
