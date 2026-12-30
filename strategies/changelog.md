@@ -432,3 +432,10 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
   - Filter tally: skip 4 losers (−$368) and 2 winners (+$188) → net +$180. Still under 20: **no change**.
 - **Contract band:** 738P was $1.21, $0.04 under the owner's $1.25–1.75 band, and the next strike was $1.91. The band is narrower than one strike step on low-volatility days. Owner question: allow the nearest strike when no strike sits inside the band?
 - **No playbook changes today.**
+
+## 2026-12-30 EOD observations
+- **A2 break with no retest (10:28 put):** the clean, high-volume break ran $3.5 without returning to the level. This is the "runaway break" case the break-and-retest rule gives up by design (owner rule, 12/11).
+  - Logged as a data point for an owner question: allow a second entry type, a "continuation" entry on the first 1-min pullback that holds under the level within N minutes? It needs a replay first (≥ 20 signals).
+- **E next-bar hold rule:** the 11:10 trigger failed the hold by $0.04 and the move then went on to 731.23 (−$1.0 more). That is 2 E near-misses in the last 3 days on the hold/band rules; it stays in the E study. **No change.**
+- **Swoop with a one-cent poke:** logged as a shadow (+$44). Candidate rule: a minimum poke of $0.05 past the mark. Too few signals: **no change**.
+- **No playbook changes today.**

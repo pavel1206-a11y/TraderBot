@@ -609,3 +609,9 @@ No move of $2.50+ within an hour between 9:45 and 2:30 (post-9:45 range 734.78�
 
 ### 2026-12-29
 No move of $2.50+ within an hour between 9:45 and 2:30 (a slow bleed 738.67 → 734.55 over four hours; the largest one-hour swing was ≈ $2.0). Nothing to log.
+
+### 2026-12-30
+| Time (ET) | Move | How it started | Setup that should have caught it | Why it didn't |
+|---|---|---|---|---|
+| 10:21–10:37 | −$3.5 (736.60 → 733.11) | The A2 range low 735.76 broke at 10:28 (1-min close 735.47); S1 734.32 broke on the 10:35 bar at 2.4× volume; QQQ broke too | A2 put / E put | A2: no retest (it never came back to 735.76). E: the 10:35 trigger bar was $1.36 (over the $1 cap). |
+| 1:50–2:40 | −$2.6 (729.49 → 726.93) | A grind lower into the 2:00 FOMC minutes; QQQ weak | none | After the 11:45 cutoff. |

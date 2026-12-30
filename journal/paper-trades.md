@@ -12704,3 +12704,9 @@ Market data and analysis only, not investment advice.
 - **Replay, E put re-trigger:** no. Closes 731.90 / 731.90 / 732.17 sat in the band, but volume was under 1.0× (0.91×) or QQQ held over 671.16 (671.25 / 671.92). B put: no.
 - **SPY** 732.0, basing 731.68–732.36 just under S2; QQQ 671.5. No open trades.
 - **Nothing armed:** an E entry needs the *next* bar's close, which would land after 11:45. No new entries today.
+
+**EOD 12/30.** **No counted trades.** Day **$0**. Shadow: swoop put 737P $1.16 → half $1.74 / runner ≈ $1.46 = **≈ +$44 (not counted)**.
+- **A2:** range 735.76–736.87 ($1.11, very narrow). The call broke at 9:46 but was voided at 9:51 (a close under the midpoint stop before any retest). The put broke at 10:28 and **never retested**: SPY ran straight to 733.11 (10:37) and on to 731.23 by 11:40. No A2 trade.
+- **Day:** a steady sell-off from the 736.98 high to **726.93** (2:40, around the 2:00 FOMC minutes), then a bounce to close ≈ 730.3 (−0.8%; QQQ 669.72, −0.7%). E puts at S1/S2 were blocked by the $1 bar cap, the next-bar hold rule (by $0.04) and the QQQ/volume gates.
+- **Scoreboard:** **78 trades, 33W/44L/1 scratch, −$444.02** (unchanged). A2 counted 15 (2W/13L, −$680). Shadows this week: 12/30 swoop put +$44.
+  - Week (12/28–12/31): **−$24** ($226 left). Jan 1 closed.
