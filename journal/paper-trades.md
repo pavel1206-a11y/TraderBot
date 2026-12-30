@@ -12658,3 +12658,8 @@ Market data and analysis only, not investment advice.
 - **ARMED to 10:27:**
   1. **A2 put:** a 1-min close < 735.76, retest, close back under → puts $1.25–1.75 (stop 736.42). S1 734.32 below.
   2. **A2 call:** voided earlier today (one per direction; no re-arm).
+
+**10:27 check.**
+- **Replay:** A2 put no break (low 735.80; no 1-min close under 735.76). SPY 735.92, chopping 735.59–736.60 on a flat VWAP. No B/C/E (chop filter). No trades open.
+- **F:** range 735.59–736.98 since 9:45 ($1.39), ≈ 42 minutes; it qualifies at ≈ 10:30 (F window from 11:00).
+- **ARMED to 10:42:** (1) A2 put: a 1-min close < 735.76, retest, close back under → puts $1.25–1.75 (stop 736.42).
