@@ -12608,3 +12608,21 @@ Market data and analysis only, not investment advice.
 - **Day:** a slow bleed from the 738.67 high to 734.55 (1:40), closing ≈ 736.2 (−0.3%; QQQ 674.28, −0.6%). S1 735.87 gave way after the cutoff.
 - **Scoreboard:** **78 trades, 33W/44L/1 scratch, −$444.02.** A2 counted 15 (2W/13L, −$680). A2 break-and-retest: 6 counted (2W/4L, −$203), 4 shadows (+$81.5).
   - Week (12/28–12/31): **−$24** ($226 left).
+
+## 2026-12-30 (Wed)
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **738.67** / PDL **734.55**, close 736.27.
+  - Pre-market 737.17: **between, $1.50 under the PDH**. Pre-market range 736.09–738.00.
+- **QQQ:** PDH **679.33** / PDL **673.30**, close 674.72.
+  - Pre-market 677.99: **between, $1.34 under the PDH** (+0.5%). Pre-market range 674.21–679.01.
+- **Pivots:**
+  - SPY: P 736.50, R1 738.44, R2 740.62, S1 734.32, S2 732.38.
+  - QQQ: P 675.78, R1 678.27, R2 681.82, S1 672.23, S2 669.75.
+- **SMAs:**
+  - SPY: 20-day 723.13, 50-day 737.41 (pre-market just under it).
+  - QQQ: 20-day 659.24, 50-day 671.15.
+- **Bias: mildly bullish.** A bounce after yesterday's slow bleed; QQQ leads (+0.5%) and sits at its R1.
+  - **Watch:** the 50-day 737.41 and the PDH 738.67 / R1 738.44 overhead (calls on a break and retest) vs a fade back under the pivot 736.50.
+- **Events:** **FOMC minutes at 2:00 PM ET** (previews: markets price ≈ 85% odds of a January hike). That is after the 11:45 cutoff and the 11:30 A2 exit, so it doesn't rule out the morning. Jan 1 closed.
+- **A2:** mark the 9:30–9:45 high, low and midpoint. Counts (week −$24, $226 left; daily $175).
