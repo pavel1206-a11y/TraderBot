@@ -12672,3 +12672,11 @@ Market data and analysis only, not investment advice.
   1. **A2 put retest (window to 11:00):** a 1-min bar with high ≥ 735.76 that closes back under → puts $1.25–1.75 (stop 736.42). Far away now.
   2. **E put:** a 5-min close 732.08–732.38 (through S2 732.38) on volume ≥ 1.0×, bar ≤ $1, QQQ also breaking, R/R ≥ 1.5 → puts ≤ $175.
   3. **B put:** 5-min high ≥ 9 EMA (low ≤ EMA reversed: high ≥ EMA) and a close back under, VWAP falling → puts.
+
+**10:57 check.**
+- **Replay:** nothing fired. E put: closes 733.12 / 733.72 / 733.72 (no close in 732.08–732.38). B put: highs 734.02 / 733.81 / 734.16 stayed under the 9 EMA (734.90 → 734.48). A2 put retest: no (high since the break 735.47, under 735.76).
+- **SPY** 733.72, a double low at 732.97 / 732.965 (10:40–10:45), basing under a falling 9 EMA. QQQ 673.3, bouncing off 671.74. No open trades.
+- **F:** no 45-minute range under $2.50 since the drop (the post-10:24 range is 732.97–736.47).
+- **ARMED to 11:12:**
+  1. **B put:** a 5-min high ≥ 9 EMA (≈ 734.4) and a close back under, VWAP falling, R/R ≥ 1.5 to 732.97 → puts ≤ $175.
+  2. **E put:** a 5-min close 732.67–732.97 (under the double low) on volume ≥ 1.0×, bar ≤ $1, QQQ under 671.74 → puts ≤ $175.
