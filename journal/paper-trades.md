@@ -12699,3 +12699,8 @@ Market data and analysis only, not investment advice.
 - **ARMED to 11:42 (last; entries until 11:45):**
   1. **E put (re-trigger):** a 5-min close 731.63–732.38 (S2, extended band) on volume ≥ 1.0× (no 0.7× allowance in the extended band) with QQQ closing under 671.16, bar ≤ $1; entry at the next bar's close if it holds under 732.38. Stop: the swing stop (≥ $0.40). Target S3 730.21; R/R ≥ 1.5 → puts ≤ $175.
   2. **B put:** a 5-min high ≥ 9 EMA (≈ 733.0) and a close back under → puts ≤ $175.
+
+**11:42 check (last entry check).**
+- **Replay, E put re-trigger:** no. Closes 731.90 / 731.90 / 732.17 sat in the band, but volume was under 1.0× (0.91×) or QQQ held over 671.16 (671.25 / 671.92). B put: no.
+- **SPY** 732.0, basing 731.68–732.36 just under S2; QQQ 671.5. No open trades.
+- **Nothing armed:** an E entry needs the *next* bar's close, which would land after 11:45. No new entries today.
