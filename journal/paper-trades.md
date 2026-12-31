@@ -12813,3 +12813,26 @@ Market data and analysis only, not investment advice.
   - **Entry rule:** the next bar must close beyond the level. The 11:30 bar closed **721.43**, back over S2 → **no entry**. That's the 3rd E next-bar-hold miss in 3 days. SPY held 720.78–721.75 after.
 - **B put:** no bar reached the 9 EMA (722.43 → 722.07; highs 721.85, 721.76, 721.50).
 - **SPY** 721.44. Nothing armed: no new trigger can complete before 11:45. **No new entries today.**
+
+**EOD 12/31.** **1 counted trade, #80, +$60.00 (est.).** Nothing open.
+- **A2:** range 725.23–729.18 ($3.95, wide).
+  - The swoop call at 9:45 was blocked by checklist item 2.
+  - The first put break (9:53, by $0.002) was voided at 9:59.
+  - **The second put break (10:22) and retest (10:23)** → 724P @ $1.41. Half $2.12 at 10:40, runner trailed out ≈ $1.90 at 10:54. **+$60.**
+- **Day:** a steady sell-off from 729.18 to **718.71** (12:50), then a bounce to close ≈ 722.1 (−1.0%). The E put at 11:25 under S2 failed its next-bar hold.
+- **Scoreboard:** **79 trades, 34W/44L/1 scratch, −$384.02.**
+  - A2 counted 16 (3W/13L, −$620); A2 break-and-retest 7 (3W/4L, −$143); B&R shadows 4 (+$81.5) plus the 12/30 swoop +$44.
+
+### Weekly review — week of 12/28–12/31 (holiday-short; Jan 1 closed)
+- **Trades:** #78 A2 call −$79 (S1 in the way), #79 A2 put +$55, #80 A2 put +$60. **Week +$36** (3 trades, 2W/1L); first green week since the break-and-retest switch.
+  - All 3 were A2 break-and-retest. **The puts worked in a falling week** (SPY 738 → 722).
+- **What worked:** break-and-retest puts with VWAP falling. Half at +50% filled both times.
+- **What didn't:**
+  - A2 "runaway" breaks with no retest (12/30, −$3.5 missed).
+  - E's next-bar hold rule: 3 misses in 3 days (12/29, 12/30, 12/31). Each move went on another $0.5–1.0.
+  - Contract band gaps (12/29, 12/30).
+- **Changelog this week:**
+  - No playbook changes.
+  - Change 8 (extended E/F band) is still KEPT. Its review is due at 10 signals or 2027-01-08.
+  - Candidates under study (each needs ≥ 20 signals): an A2 continuation entry, a swoop minimum poke, and the E hold rule.
+- **Graduation check:** **NOT PASSED** (A-grade trades still too few: 2 graded A, net −$11.50). Keep paper trading.

@@ -439,3 +439,9 @@ Owner's decisions (CLAUDE.md and playbook), on 8 weeks of paper results:
 - **E next-bar hold rule:** the 11:10 trigger failed the hold by $0.04 and the move then went on to 731.23 (−$1.0 more). That is 2 E near-misses in the last 3 days on the hold/band rules; it stays in the E study. **No change.**
 - **Swoop with a one-cent poke:** logged as a shadow (+$44). Candidate rule: a minimum poke of $0.05 past the mark. Too few signals: **no change**.
 - **No playbook changes today.**
+
+## 2026-12-31 EOD observations + weekly review
+- **#80 A2 put +$60:** the second break after a voided first break. Logged as a rule interpretation: a void cancels the break, not the direction. **Owner to confirm.**
+- **E next-bar hold:** 3 misses in 3 sessions. Each time, the trigger closed through the level and the next bar closed back by $0.04–0.31, then the move continued.
+  - Tally starts here (n = 3, all would-have-won). Candidate: allow the next-bar entry if it closes within $0.30 of the level, or enter on a 1-min retest. **No change** until ≥ 20 signals.
+- **No playbook changes this week.** Change 8: KEPT; review at 10 signals or 2027-01-08.
