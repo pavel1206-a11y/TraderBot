@@ -12788,3 +12788,13 @@ Market data and analysis only, not investment advice.
 - **ARMED to 11:12:**
   1. **B put:** a 5-min bar with high ≥ 9 EMA that closes back under it, VWAP still falling, QQQ under its VWAP.
   2. **E put:** a 5-min close < S2 721.12 within the band, on ≥ 1.0× volume, trigger bar ≤ $1.
+
+**11:12 check.**
+- **Replay:**
+  - B put: no 5-min high reached the 9 EMA (724.34 → 723.57; highs 723.66, 723.51, 723.47, 722.89).
+  - E put: no close under S2 721.12.
+  - Nothing fired.
+- **SPY** 722.41, a slow grind lower (new low 722.34), under a falling VWAP. No pullback entry.
+- **ARMED to 11:27:**
+  1. **B put:** a 5-min bar with high ≥ 9 EMA (≈ 723.4) that closes back under it.
+  2. **E put:** a 5-min close < S2 721.12 within the band, on ≥ 1.0× volume, trigger bar ≤ $1.
