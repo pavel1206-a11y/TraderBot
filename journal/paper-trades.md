@@ -12757,3 +12757,15 @@ Market data and analysis only, not investment advice.
 - **SPY** 727.11, mid-range, chopping 726.40–727.62 around VWAP. QQQ ≈ flat. No B/C/E. No trades open.
 - **ARMED to 10:27:**
   1. **A2 call:** a 1-min close > 729.18, retest, close back over → calls $1.25–1.75 (stop 727.11). The pivot 731.17 is $2 above (room).
+
+**10:27 check.**
+- **#80 A2 put break and retest (second break, armed, replayed) — COUNTED.**
+  - **Context:** the first put break (9:53, by $0.002) was voided at 9:59 with no trade. The rule voids *the break*, not the direction, and the call side never fired, so a fresh break is valid. "One trade per direction": none taken yet.
+  - **Break 10:22:** a 1-min close 725.22 under the range low 725.23 (sitting on S1 725.37 / the 9:45 sweep low 724.81 below).
+  - **Retest 10:23:** high 725.33 wicked back over the level; close **724.95** back under → entry at the 10:23 close.
+  - **0DTE checklist:** 1 ✓ under VWAP ≈ 726.3 (flat to falling); 2 ✓ lower highs on 5-min (727.62 → 727.28 → 727.11 → 726.70 → 726.09) plus the close through the range low; 3 ✓ claims are past, no event before the exit; 4 ✓ $141 ≤ $175 cap, day $175 / week $226 budgets.
+  - **Contract:** SPY 12/31 **724P @ $1.41** (10:23 bar close $1.40 + $0.01; inside the band; 725P was $1.83). Risk $141.
+  - **Stop:** SPY 727.31 (midpoint 727.21 + $0.10). **Half at +50% = $2.12**; trail one 5-min bar; out by 11:30.
+  - **Levels:** the 9:45 sweep low 724.81 is $0.14 below the entry (a level in the way; log it), then S2 721.12.
+  - **Play-forward:** SPY hit 724.55 (10:24); 724P high $1.59 (10:24). Then a bounce to 725.53 (10:26); 724P ≈ **$1.09 (−23%)**. Stop not threatened.
+- **ARMED to 10:42:** #79's sequel #80: stop SPY ≥ 727.31; half at $2.12; trail; out by 11:30. A2 call: a 1-min close > 729.18, retest → calls (stop 727.11).
