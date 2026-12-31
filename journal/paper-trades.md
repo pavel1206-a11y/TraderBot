@@ -12768,4 +12768,4 @@ Market data and analysis only, not investment advice.
   - **Stop:** SPY 727.31 (midpoint 727.21 + $0.10). **Half at +50% = $2.12**; trail one 5-min bar; out by 11:30.
   - **Levels:** the 9:45 sweep low 724.81 is $0.14 below the entry (a level in the way; log it), then S2 721.12.
   - **Play-forward:** SPY hit 724.55 (10:24); 724P high $1.59 (10:24). Then a bounce to 725.53 (10:26); 724P ≈ **$1.09 (−23%)**. Stop not threatened.
-- **ARMED to 10:42:** #79's sequel #80: stop SPY ≥ 727.31; half at $2.12; trail; out by 11:30. A2 call: a 1-min close > 729.18, retest → calls (stop 727.11).
+- **ARMED to 10:42:** #80: stop SPY ≥ 727.31; half at $2.12; trail; out by 11:30. A2 call: a 1-min close > 729.18, retest → calls (stop 727.11).
