@@ -12769,3 +12769,10 @@ Market data and analysis only, not investment advice.
   - **Levels:** the 9:45 sweep low 724.81 is $0.14 below the entry (a level in the way; log it), then S2 721.12.
   - **Play-forward:** SPY hit 724.55 (10:24); 724P high $1.59 (10:24). Then a bounce to 725.53 (10:26); 724P ≈ **$1.09 (−23%)**. Stop not threatened.
 - **ARMED to 10:42:** #80: stop SPY ≥ 727.31; half at $2.12; trail; out by 11:30. A2 call: a 1-min close > 729.18, retest → calls (stop 727.11).
+
+**10:42 check.**
+- **#80 724P:** SPY fell 725.67 → 722.82 (10:41). The option traded **$2.33 high at 10:40**, so the **half filled at $2.12 (+50%) = +$35.50** (est., 1-min option bars).
+  - Runner: the trail sits over the prior completed 5-min bar (10:35–10:39) high, **SPY 724.35** (the stop moves down only, as the trade goes our way). 724P ≈ $1.95; SPY 723.49.
+  - Next: trail each completed 5-min bar's high; out by 11:30. Next level: S2 721.12.
+- **Other:** A2 call not in play (SPY $6 under 729.18). No new setups (short of the E pullback rules).
+- **ARMED to 10:57:** #80 runner: exit on SPY > 724.35 (tightens to each completed 5-min bar's high), else out 11:30.
