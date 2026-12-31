@@ -12737,4 +12737,4 @@ Market data and analysis only, not investment advice.
 - **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 counts):
   1. **A2 put:** a 1-min close under the range low (≈ 725.23, under S1 725.37 too), retest, close back under → puts $1.25–1.75. Stop: midpoint + $0.10.
   2. **A2 call:** a 1-min close over the range high (≈ 729.18), retest, close back over → calls. Stop: midpoint − $0.10.
-  3. **Swoop (to 10:15):** a poke under the low (S1 sweep) that closes back inside → calls; a poke over the high closing back inside → puts. Stop: wick ± $0.10 (a poke of ≥ $0.05 to count, per yesterday's note).
+  3. **Swoop (to 10:15):** a poke under the low (S1 sweep) that closes back inside → calls; a poke over the high closing back inside → puts. Stop: wick ± $0.10. (The $0.05 minimum-poke idea is only a candidate, not a rule; a one-cent poke is still logged and flagged.)
