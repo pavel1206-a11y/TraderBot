@@ -12807,3 +12807,9 @@ Market data and analysis only, not investment advice.
 - **ARMED to 11:42:**
   1. **B put:** a 5-min bar with high ≥ 9 EMA (≈ 722.7) that closes back under it.
   2. **E put:** a 5-min close < S2 721.12 within the band, on ≥ 1.0× volume, trigger bar ≤ $1. An E entry needs the next bar's close before 11:45, so it must trigger on the 11:35 bar at the latest.
+
+**11:42 check (the last entry check).**
+- **E put trigger at 11:25:** a 5-min close **721.01** under S2 721.12 ($0.11 past, inside the band). Volume 279.7k = **1.33×** the prior-10 average (209.9k). Bar range exactly $1.00 (at the cap).
+  - **Entry rule:** the next bar must close beyond the level. The 11:30 bar closed **721.43**, back over S2 → **no entry**. That's the 3rd E next-bar-hold miss in 3 days. SPY held 720.78–721.75 after.
+- **B put:** no bar reached the 9 EMA (722.43 → 722.07; highs 721.85, 721.76, 721.50).
+- **SPY** 721.44. Nothing armed: no new trigger can complete before 11:45. **No new entries today.**
