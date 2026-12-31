@@ -12728,3 +12728,13 @@ Market data and analysis only, not investment advice.
   - **Watch:** a PDL 726.93 sweep-and-reclaim (calls back toward the pivot) vs a breakdown toward S1 725.37.
 - **Events:** weekly jobless claims likely at 8:30 (unconfirmed; the search found no 2026 coverage). Last trading day of the year (holiday-thin, rebalancing flows possible). Jan 1 closed.
 - **A2:** mark the 9:30–9:45 high, low and midpoint. Counts (week −$24, $226 left; daily $175).
+
+**9:42 check (the opening range is still forming).**
+- **SPY 9:30–9:42:** 725.23–729.18 (≈ $3.95, wide; midpoint ≈ 727.21). Last 725.46, at the low, just over S1 725.37.
+  - Opened 728.29, tagged 729.18, then sold off straight through the PDL 726.93 (9:35).
+- **QQQ:** 664.93–669.53, last 665.31, under its PDL 665.42. Confirms the downside.
+- **Range note:** ≈ $3.95 is over the proposed $3.50 A2 cap (owner decision pending); the midpoint stop is ≈ $1.75–2 from either edge.
+- **WATCH 9:45–10:12** (final levels from the completed 9:45 candle; A2 counts):
+  1. **A2 put:** a 1-min close under the range low (≈ 725.23, under S1 725.37 too), retest, close back under → puts $1.25–1.75. Stop: midpoint + $0.10.
+  2. **A2 call:** a 1-min close over the range high (≈ 729.18), retest, close back over → calls. Stop: midpoint − $0.10.
+  3. **Swoop (to 10:15):** a poke under the low (S1 sweep) that closes back inside → calls; a poke over the high closing back inside → puts. Stop: wick ± $0.10 (a poke of ≥ $0.05 to count, per yesterday's note).
