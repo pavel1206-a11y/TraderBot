@@ -12738,3 +12738,14 @@ Market data and analysis only, not investment advice.
   1. **A2 put:** a 1-min close under the range low (≈ 725.23, under S1 725.37 too), retest, close back under → puts $1.25–1.75. Stop: midpoint + $0.10.
   2. **A2 call:** a 1-min close over the range high (≈ 729.18), retest, close back over → calls. Stop: midpoint − $0.10.
   3. **Swoop (to 10:15):** a poke under the low (S1 sweep) that closes back inside → calls; a poke over the high closing back inside → puts. Stop: wick ± $0.10. (The $0.05 minimum-poke idea is only a candidate, not a rule; a one-cent poke is still logged and flagged.)
+
+**9:57 check.**
+- **A2 range (final 9:30–9:45):** **725.23–729.18** ($3.95, wide; over the proposed $3.50 cap). Midpoint **727.21** → put stop 727.31 / call stop 727.11.
+- **Replay (1-min):**
+  - **Swoop call signal at 9:45:** low 724.81 poked $0.42 under the range low (S1 725.37 swept too) and closed back inside (725.53). **0DTE checklist item 2 = NO:** the 5-min structure is lower lows (725.89 → 725.33 → 725.23 → 724.81), and the swoop is exempt only from item 1. **No trade** (same call as 12/30's swoop).
+  - **A2 put "break" at 9:53:** a 1-min close 725.2279, under 725.23 by **$0.002**. It counts as a break under the rule as written, so it is flagged as a hair-line break. **No retest yet:** 9:54 wicked to 726.07 but closed 725.98, over the level, so no entry.
+- **SPY** 726.56, back over VWAP 726.37 (bouncing off the S1 sweep). QQQ ≈ VWAP 665.92. Chop near VWAP: no B/C/E.
+- **ARMED to 10:12:**
+  1. **A2 put retest:** a 1-min bar with high ≥ 725.23 that closes < 725.23 → puts $1.25–1.75 (stop 727.31). Void on a 1-min close > 727.31.
+  2. **Swoop put (to 10:15):** a poke over 729.18 that closes back inside → puts; stop wick + $0.10 (still needs checklist item 2).
+  3. **A2 call:** a 1-min close > 729.18, retest → calls (stop 727.11).
