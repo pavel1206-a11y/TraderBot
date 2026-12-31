@@ -12710,3 +12710,21 @@ Market data and analysis only, not investment advice.
 - **Day:** a steady sell-off from the 736.98 high to **726.93** (2:40, around the 2:00 FOMC minutes), then a bounce to close ≈ 730.3 (−0.8%; QQQ 669.72, −0.7%). E puts at S1/S2 were blocked by the $1 bar cap, the next-bar hold rule (by $0.04) and the QQQ/volume gates.
 - **Scoreboard:** **78 trades, 33W/44L/1 scratch, −$444.02** (unchanged). A2 counted 15 (2W/13L, −$680). Shadows this week: 12/30 swoop put +$44.
   - Week (12/28–12/31): **−$24** ($226 left). Jan 1 closed.
+
+## 2026-12-31 (Thu) — last session of 2026
+
+**Pre-market brief (8:35).**
+- **SPY:** PDH **736.98** / PDL **726.93**, close 729.61.
+  - Pre-market 727.18: **between, $0.25 over the PDL**. Pre-market range 726.16–728.28 (it already swept the PDL by $0.77).
+- **QQQ:** PDH **677.92** / PDL **665.42**, close 669.63.
+  - Pre-market 666.29: **between, $0.87 over the PDL**, and under its 50-day (670.18). Pre-market range 664.74–668.59 (it swept its PDL too).
+- **Pivots:**
+  - SPY: P 731.17, R1 735.42, R2 741.22, S1 725.37, S2 721.12.
+  - QQQ: P 670.99, R1 676.56, R2 683.49, S1 664.06, S2 658.49.
+- **SMAs:**
+  - SPY: 20-day 722.66, 50-day 736.67 (under it).
+  - QQQ: 20-day 659.22, 50-day 670.18 (under it).
+- **Bias: bearish.** It follows through on yesterday's −0.9% (the FOMC-minutes day); QQQ leads lower.
+  - **Watch:** a PDL 726.93 sweep-and-reclaim (calls back toward the pivot) vs a breakdown toward S1 725.37.
+- **Events:** weekly jobless claims likely at 8:30 (unconfirmed; the search found no 2026 coverage). Last trading day of the year (holiday-thin, rebalancing flows possible). Jan 1 closed.
+- **A2:** mark the 9:30–9:45 high, low and midpoint. Counts (week −$24, $226 left; daily $175).
