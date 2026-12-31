@@ -12798,3 +12798,12 @@ Market data and analysis only, not investment advice.
 - **ARMED to 11:27:**
   1. **B put:** a 5-min bar with high ≥ 9 EMA (≈ 723.4) that closes back under it.
   2. **E put:** a 5-min close < S2 721.12 within the band, on ≥ 1.0× volume, trigger bar ≤ $1.
+
+**11:27 check.**
+- **Replay:**
+  - B put: no fill (5-min highs 722.53, 722.29, 722.25, all under the 9 EMA 723.27 → 722.78).
+  - E put: no close under S2 721.12 (low 721.64).
+- **SPY** 721.80, still grinding lower, under the 9 EMA and VWAP.
+- **ARMED to 11:42:**
+  1. **B put:** a 5-min bar with high ≥ 9 EMA (≈ 722.7) that closes back under it.
+  2. **E put:** a 5-min close < S2 721.12 within the band, on ≥ 1.0× volume, trigger bar ≤ $1. An E entry needs the next bar's close before 11:45, so it must trigger on the 11:35 bar at the latest.
