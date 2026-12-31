@@ -12749,3 +12749,11 @@ Market data and analysis only, not investment advice.
   1. **A2 put retest:** a 1-min bar with high ≥ 725.23 that closes < 725.23 → puts $1.25–1.75 (stop 727.31). Void on a 1-min close > 727.31.
   2. **Swoop put (to 10:15):** a poke over 729.18 that closes back inside → puts; stop wick + $0.10 (still needs checklist item 2).
   3. **A2 call:** a 1-min close > 729.18, retest → calls (stop 727.11).
+
+**10:12 check.**
+- **Replay:**
+  - **A2 put VOIDED at 9:59:** a 1-min close 727.32 over the 727.31 stop (by $0.01) before any retest closed back under 725.23. (It never retested: lows since 9:54 stayed ≥ 726.04.)
+  - Swoop put: no poke over 729.18. A2 call: no break.
+- **SPY** 727.11, mid-range, chopping 726.40–727.62 around VWAP. QQQ ≈ flat. No B/C/E. No trades open.
+- **ARMED to 10:27:**
+  1. **A2 call:** a 1-min close > 729.18, retest, close back over → calls $1.25–1.75 (stop 727.11). The pivot 731.17 is $2 above (room).
