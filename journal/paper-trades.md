@@ -12776,3 +12776,15 @@ Market data and analysis only, not investment advice.
   - Next: trail each completed 5-min bar's high; out by 11:30. Next level: S2 721.12.
 - **Other:** A2 call not in play (SPY $6 under 729.18). No new setups (short of the E pullback rules).
 - **ARMED to 10:57:** #80 runner: exit on SPY > 724.35 (tightens to each completed 5-min bar's high), else out 11:30.
+
+**10:57 check.**
+- **#80 CLOSED.** The trail tightened with each completed 5-min bar: 724.00 (10:40–10:44 high), then **723.465** (10:45–10:49 high).
+  - The 10:54 bar traded 723.66, over the trail, so the **runner stopped at ≈ $1.90** (724P 10:54 bar 1.81–2.11, close 1.89; est.).
+  - Runner +$24.50 + half +$35.50 = **#80 +$60.00 (est.)**. A2 put done for the day (one per direction).
+- **Scoreboard:** **79 trades, 34W/44L/1 scratch, −$384.02**.
+  - A2 counted 16 (3W/13L, −$620); A2 break-and-retest 7 (3W/4L, −$143).
+  - Day **+$60**; week (12/28–12/31) **+$36**.
+- **SPY** 723.16, under a falling VWAP; holding 722.77–724.00 since 10:40. QQQ weak too. No fresh close through a strong level (S2 721.12 is $2 away); no B pullback yet.
+- **ARMED to 11:12:**
+  1. **B put:** a 5-min bar with high ≥ 9 EMA that closes back under it, VWAP still falling, QQQ under its VWAP.
+  2. **E put:** a 5-min close < S2 721.12 within the band, on ≥ 1.0× volume, trigger bar ≤ $1.
